@@ -1,0 +1,1 @@
+This software package is a Proof of Concept to demonstrate that it is possible to perform specific queries to the Reactome database based on specific post-translational modifications of the proteins.
