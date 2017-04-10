@@ -21,5 +21,4 @@ The available configuration variables are the following.
 | `username` | username | String | The username to access the database.  |
 | `password` | password | String | The password associated to the username specified.  |
 
-* Notes:
-- If the new value specified to a variable does not match the expected type (integer, boolean or string) then the value is ignored and the default value is used in the execution.
+* Notes:If the new value specified to a variable does not match the expected type (integer, boolean or string) then the value is ignored and the default value is used in the execution.
