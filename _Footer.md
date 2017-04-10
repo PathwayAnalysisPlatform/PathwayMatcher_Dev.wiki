@@ -1,1 +1,1 @@
-This is the custom footer.
+Wish you a comfortable Pathway Search!
