@@ -12,6 +12,7 @@ The available configuration variables are the following.
 | --- | --- | --- | --- |
 | `verboseConsole` | true \| false | Boolean | Output messages during the execution of the program. |
 | `inputListFile` | ./path/to/input/file.type | String | Path to the input file.  |
+| `ignoreMisformatedRows` | true \| false | Boolean | When the input file has rows not following the expected format. If the variable is set to "true" then the row is skiped and the program continues with the execution. If value is "false" then the execution of PathwayMatcher stops in the first misformatted row. |
 
 ### Neo4j database access
 | Variable | Values | Type | Description |
