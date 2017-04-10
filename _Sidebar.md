@@ -2,21 +2,21 @@
 
 ***
 
-### [**Features**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Features)
-
-***
-
 ### [**How to install**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/How-to-install)
 
 ***
 
-### [**How to use**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/How-to-use)
-* [How to run](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/How-to-run)
+### [**Features**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Features)
 * [Types of input](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Types-of-input)
 * [Types of output](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Types-of-output)
 * [Configuration](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Configuration)
 
 *** 
+
+### [**How to use**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/How-to-use)
+
+***
+
 ### [**License**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/License)
 
 ***
