@@ -9,7 +9,7 @@ It is possible to specify the value of none, some or all variables. PathwayMatch
 The available configuration variables are the following:
 
 | Variable | Values | Type | Description |
-| --- | --- |
+| --- | --- | --- | --- |
 | `verboseConsole` | true \| false | Boolean | Output messages during the execution of the program. |
 | `inputListFile` | ./path/to/input/file.type | String | Path to the input file.  |
 
