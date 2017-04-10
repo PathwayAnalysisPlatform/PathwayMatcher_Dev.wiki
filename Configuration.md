@@ -13,5 +13,12 @@ The available configuration variables are the following.
 | `verboseConsole` | true \| false | Boolean | Output messages during the execution of the program. |
 | `inputListFile` | ./path/to/input/file.type | String | Path to the input file.  |
 
+### Neo4j database access
+| Variable | Values | Type | Description |
+| --- | --- | --- | --- |
+| `host` | bolt://localhost | String| The url where Neo4j is accessible with Reactome knowledgebase loaded. |
+| `username` | username | String | The username to access the database.  |
+| `password` | password | String | The password associated to the username specified.  |
+
 * Notes:
 - If the new value specified to a variable does not match the expected type (integer, boolean or string) then the value is ignored and the default value is used in the execution.
