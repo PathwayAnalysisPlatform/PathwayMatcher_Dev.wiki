@@ -12,9 +12,7 @@ The available configuration variables are the following.
 | --- | --- | --- | --- |
 | `verboseConsole` | `true` \| `false`| Boolean | Output messages during the execution of the program. |
 | `inputListFile` | ./path/to/input/file.type | String | Path to the input file.  |
-| `ignoreMisformatedRows` | `true` \| `false` | Boolean | When the input file has a row with wrong format: 
-If `true` the row is skiped and the program continues with the execution. 
-If `false` the execution stops at the first misformatted row. |
+| `ignoreMisformatedRows` | `true` \| `false` | Boolean | When the input file has a row with wrong format: If `true` the row is skiped and the program continues with the execution. If `false` the execution stops at the first misformatted row. |
 
 ### Neo4j database access
 | Variable | Values | Type | Description |
