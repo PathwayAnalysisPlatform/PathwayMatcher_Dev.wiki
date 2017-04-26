@@ -9,4 +9,21 @@ inputListFile=./path/to/input/file.txt
 ~~~~
 java -jar PathwayQuery-X.X.jar
 ~~~~
-* The result ".sif" file will be in the same location as the ".jar" file by default, or in the folder specified in the configuration file. 
+
+Example 2:
+~~~~
+java -jar PathwayMatcher-1.0.jar -c ../conf.txt
+~~~~
+
+For more congfiguration options check the [Configuration page](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Configuration).
+
+### Command line options 
+
+|        Parameter names     | Type | Required | Description |
+| ------- | --- | --- |--- |
+| `-i,--input` | String | Yes | Input file path and name relative to the location of the jar file. |
+| `-o,--output` | String | Yes | Output file path and name (relative) |
+| `-c,--conf` | String | No|  config.txt file path and name (relative) |
+| `-h,--host` | String | No|  Url of the Neo4j database with Reactome |
+| `-u,--username` | String | No|  Username to access the database with Reactome |
+| `-p,--password` | String | No|  Password related to the username provided to access the database with Reactome |
