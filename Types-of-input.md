@@ -7,3 +7,6 @@
     * Simple list
     * List with PTM sites
     * List with PTM types and sites
+1. SNPs
+    * single SNP rsId
+    * SNP rsId list
