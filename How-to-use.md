@@ -35,7 +35,7 @@ For more congfiguration options check the [Configuration page](https://github.co
 ### SNPs
 * Single rsId
 ~~~~
-java -jar PathwayMatcher-1.0.jar -t rsid -i rsidXXXXXX -v ./vep_tables/ -o ./output.csv
+java -jar PathwayMatcher-1.0.jar -t rsid -i rs531692 -v ./vep_tables/ -o ./output.csv
 ~~~~
 * List of rsId
 ~~~~
