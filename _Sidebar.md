@@ -17,6 +17,10 @@
 
 ***
 
+### [**Tools**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Tools)
+
+***
+
 ### [**License**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/License)
 
 ***
