@@ -11,5 +11,5 @@ java -cp target/PathwayMatcher-1.0/PathwayMatcher-1.0.jar no.uib.pathwaymatcher.
 | ------- | --- | --- |--- |
 | `-i,--input` | Yes | (empty) | File to parse |
 | `-o,--output` | No | "./output.csv" | Output file path and name |
-| `-c,--column` | No | 2 | Index of the desired column. Count starting with 0,1,2... |
+| `-c,--column` | No | 1 | Index of the desired column. Count starting with 0,1,2... |
 | `-s,--separator` | No | " " | The string used as field separator. For example: "\t", " ", "," |
