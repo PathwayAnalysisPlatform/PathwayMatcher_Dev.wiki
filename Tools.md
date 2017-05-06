@@ -3,7 +3,7 @@ Receives a file with several columns and writes one of the columns to another fi
 
 ### Execution
 ~~~~
-java -cp target/PathwayMatcher-1.0/PathwayMatcher-1.0.jar no.uib.pathwaymatcher.tools.ColumnExtractor -i ../ERC/zBMI3-autosome.result [-pvc 18 -pvt 0.005]
+java -cp target/PathwayMatcher-1.0/PathwayMatcher-1.0.jar no.uib.pathwaymatcher.tools.ColumnExtractor -i ../ERC/zBMI3-autosome.result [other options] [-pvc 18 -pvt 0.005]
 ~~~~
 
 ### Command line parameters
