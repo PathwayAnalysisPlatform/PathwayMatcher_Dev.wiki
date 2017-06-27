@@ -1,5 +1,5 @@
-Welcome to the PathwayMatcher wiki!
+# PathwayMatcher
 
-This guide will explain what is the purpose of this software package, how to use it and how it works.
+**PathwayMatcher** is a standalone tool to query the [Reactome](http://www.reactome.org/) database. Its advanced mapping functions allow query using lists of variants from genomics datasets and lists of peptides including post-translational modifications from proteomics datasets. Importantly, PathwayMatcher maps experimental data to the functional database in an exhaustive and unbiased fashion, it does not compute any pathway analyses, filtering, or statistics.
 
-This software package is a Proof of Concept to demonstrate that it is possible to perform pathway search in the Reactome database based on specific post-translational modifications of the proteins.
+@LuisFranciscoHS please extend on the how it is built and give examples of results.
