@@ -2,7 +2,7 @@
 
 ***
 
-### [**How to install**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/How-to-install)
+### [**Installation**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Installation)
 
 ***
 
