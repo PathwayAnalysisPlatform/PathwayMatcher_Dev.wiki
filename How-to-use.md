@@ -29,15 +29,25 @@ For more congfiguration options check the [Configuration page](https://github.co
 | `-password` | String | No|  Password related to the username provided to access the database with Reactome |
 | `-t,--type` | String | No | The type of input: "maxQuantMatrix", "snpList", "peptideLis"...
 | `-v,--vepTablesPath` | String | Depends | The path of the folder containing the vep mapping tables. If the type of input is "snpList" then the parameter is required. It is not required otherwise.
+* Note: If no user and password are specified, either in the config file or the command line, then it tries to connect to Neo4j without authentication.
 
 # Use cases
+
+### Uniprot list
+~~~~
+java -jar PathwayMatcher-1.0.jar -t uniprotList -i <path/file_name> -v <path/> -o <path/file_name>
+~~~~
+Example:
+~~~~
+java -jar PathwayMatcher-1.0.jar -t uniprotList -i <path/file_name> -o <path/file_name> -u neo4j -p neo4j
+~~~~
 
 ### SNPs
 * Single rsId
 ~~~~
-java -jar PathwayMatcher-1.0.jar -t rsid -i rs531692 -v ./vep_tables/ -o ./output.csv
+java -jar PathwayMatcher-1.0.jar -t rsid -i rs531692 -v ./vep_tables/ -o ./output.csv [options]
 ~~~~
 * List of rsId
 ~~~~
-java -jar PathwayMatcher-1.0.jar -t rsidList -i ./snpList.txt -v ./vep_tables/ -o ./output.csv
+java -jar PathwayMatcher-1.0.jar -t rsidList -i ./snpList.txt -v <path/> -o ./output.csv
 ~~~~
