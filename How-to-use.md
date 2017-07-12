@@ -35,7 +35,7 @@ For more congfiguration options check the [Configuration page](https://github.co
 
 ### Uniprot list
 ~~~~
-java -jar PathwayMatcher-1.0.jar -t uniprotList -i <path/file_name> -v <path/> -o <path/file_name>
+java -jar PathwayMatcher-1.0.jar -t uniprotList [options]
 ~~~~
 Example:
 ~~~~
