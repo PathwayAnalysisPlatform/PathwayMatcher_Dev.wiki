@@ -42,6 +42,39 @@ Example:
 java -jar PathwayMatcher-1.0.jar -t uniprotList -i <path/file_name> -o <path/file_name> -u neo4j -p neo4j
 ~~~~
 
+### Uniprot list with PTM sites
+List of proteins identified by Uniprot Accession number with associated post-translational modifications indicating the sites in the protein sequence.
+~~~~
+java -jar PathwayMatcher-1.0.jar -t uniprotListAndSites [options]
+~~~~
+
+### Uniprot list with PTM types and sites
+List of proteins identified by Uniprot Accession number with associated post-translational modifications indicating the the MOD onthology ids and sites in the protein sequence.
+~~~~
+java -jar PathwayMatcher-1.0.jar -t uniprotListAndModSites [options]
+~~~~
+
+### Peptide list
+~~~~
+java -jar PathwayMatcher-1.0.jar -t peptideList [options]
+~~~~
+Example:
+~~~~
+java -jar PathwayMatcher-1.0.jar -t peptideList -i <path/file_name> -o <path/file_name> -u neo4j -p neo4j
+~~~~
+
+### Peptide list with PTM sites
+List of peptides with associated post-translational modifications indicating the sites in the protein sequence.
+~~~~
+java -jar PathwayMatcher-1.0.jar -t peptideListAndSites [options]
+~~~~
+
+### Peptide list with PTM types and sites
+List of peptides with associated post-translational modifications indicating the the MOD onthology ids and sites in the protein sequence.
+~~~~
+java -jar PathwayMatcher-1.0.jar -t peptideListAndModSites [options]
+~~~~
+
 ### SNPs
 * Single rsId
 ~~~~
@@ -50,4 +83,9 @@ java -jar PathwayMatcher-1.0.jar -t rsid -i rs531692 -v ./vep_tables/ -o ./outpu
 * List of rsId
 ~~~~
 java -jar PathwayMatcher-1.0.jar -t rsidList -i ./snpList.txt -v <path/> -o ./output.csv
+~~~~
+
+### MaxQuant expression matrix
+~~~~
+java -jar PathwayMatcher-1.0.jar -t maxQuantMatrix [options]
 ~~~~
