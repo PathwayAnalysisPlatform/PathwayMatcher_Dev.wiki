@@ -6,10 +6,11 @@
 
 ***
 
-### [**Features**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Features)
-* [Types of input](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Types-of-input)
-* [Types of output](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Types-of-output)
-* [Configuration](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Configuration)
+### [Types of input](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Types-of-input)
+***
+### [Types of output](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Types-of-output)
+***
+### [Configuration](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Configuration)
 
 *** 
 
