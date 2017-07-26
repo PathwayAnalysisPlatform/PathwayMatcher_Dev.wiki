@@ -11,22 +11,14 @@
 
 ### [Configuration](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Configuration)
 
-*** 
-
 ### [**How to use**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/How-to-use)
 
 ***
 
-### [**Tools**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Tools)
-
-***
+### [**Additional Tools**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Tools)
 
 ### [**License**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/License)
 
-***
-
 ### [**Implementation**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Implementation)
-
-***
 
 ### [**Acknowledgements**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Acknowledgements)
