@@ -1,6 +1,6 @@
-1. Max Quant matrix file.
-1. Peptide list
-    * Simple list
+# Protein lists
+### Simple Protein list
+File with a one Uniprot Accession [\[1\]](#references) in each line. Example:
 ~~~~
 P00519
 P31749
@@ -12,21 +12,21 @@ P46109
 P27361
 Q9UQC2
 ~~~~
-    * List with PTM sites
+### List of Proteins with PTM sites
 Each line of the file corresponds to a single protein and has two fields: Uniprot accession and a set of PTM sites. This is used in case the type of the modifications is not known. Each line must follow any of these formats:
-- A row with a single uniprot accession
+- A protein without modifications.
 ~~~~
 P00519
 ~~~~
-- A row with a uniprot accession and a PTM site. The two fields are separated by a ','.
+- A protein with an unkown PTM at a specific site. The two fields are separated by a ','.
 ~~~~
 P11274,177
 ~~~~
-- A row with a uniprot accession and a set of PTM sites separated by ';'.
+- A protein with unkonwn type of PTMs at spefici sites separated by ';'. The sites can be ordered randomly.
 ~~~~
-P31749,473;308
+P31749,473;308;201;203
 ~~~~
-Example file: 
+Example: 
 ~~~~
 P00519,245;412
 P31749,473;308
@@ -44,31 +44,56 @@ P12931,419
 P40763,705;727
 P42229,694
 ~~~~
-    * List with PTM types and sites
-Each line of the file corresponds to a single protein and has two fields: Uniprot accession and a set of PTMs. The PTMs are specified using the 
+### List with PTM types and sites
+Each line of the file corresponds to a single protein and a set of PTMs. Each PTM is specified using a modification identifier and a site, separated by ':'(semicolon). For example: "00046:133". The identifier is a 5 digit id from the Protein Modification Onthology [\[2\]](#references), which corresponds to [O-phospho-L-serine](https://www.ebi.ac.uk/ols/ontologies/mod/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMOD_00046). The site is an integer number specifying the position of the modified amino acid in the canonical protein sequence defined in Uniprot. Each line must follow any of these formats:
+- A single protein with no modifications
+~~~~
+P00519
+~~~~
+- A protein with one PTM. The two fields are separated by a ','
+~~~~
+P16220,00046:133
+~~~~
+- A protein and a set of PTMs separated by ';'. The PTMs can be ordered randomly
+~~~~
+P62753,00000:235;00000:236;00000:240
+~~~~
+In case the PTM type is not known, the modification id used is "00000". For example: "00000:245".
+
+<br>Example:
 ~~~~
 P00519,00000:245;00000:412
 P31749,00000:473;00000:308
 P11274,00000:177
 P22681,00000:774
 P22681
-P16220,00000:133
+P16220,00046:133
 P46109,00000:207
-P27361,00000:202;00000:204
+P27361,00047:202;00048:204
 Q9UQC2,00000:452
-Q15759,00000:180;00000:182
+Q15759,00048:182;00047:180
 O15530,00000:241
 P62753,00000:235;00000:236;00000:240
-P12931,00000:419
+P12931,00048:419
 P40763,00000:705;00000:727
-P42229,00000:694
+P42229,00048:694
 ~~~~
 
-1. Gene/Protein list
-    * Simple list
+# Peptide list
+### Simple list
+
+
     * List with PTM sites
+
     * List with PTM types and sites
-1. SNPs
-    * single SNP rsId
-    * SNP rsId list:
+
+### Max Quant matrix file.
+
+# Genetic variants list
+### SNP rsId list:
 The list must be ordered by chromosome and position. The list must not have duplicates. All rsids must appear in the build 37 of the genome.
+
+# References
+\[1\] [UniProt: the universal protein knowledgebase. Nucleic Acids Res. 45: D158-D169 (2017)](http://dx.doi.org/doi:10.1093/nar/gkw1099) <br>
+\[2\] [The PSI-MOD community standard for representation of protein modification data. Nature Biotechnology 26, 864 - 866 (2008)](http://www.nature.com/nbt/journal/v26/n8/full/nbt0808-864.html)
+
