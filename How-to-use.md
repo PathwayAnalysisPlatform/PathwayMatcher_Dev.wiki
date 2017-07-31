@@ -1,3 +1,5 @@
+# Standalone application
+
 * Start Neo4j with the Reactome database loaded.
 * Open a command prompt located in the folder that contains the "PathwayQuery-X.X.jar" file.
 * (optionally) Create a file called "config.txt" in the same folder, and set the desired values for the configuration parameters. If the configuration file is not found, then the default values of the configuration will be used.
@@ -75,3 +77,6 @@ java -jar PathwayMatcher-1.0.jar -t rsidList -i ./snpList.txt -v <path/> -o ./ou
 ~~~~
 java -jar PathwayMatcher-1.0.jar -t maxQuantMatrix [options]
 ~~~~
+
+# Docker container
+
