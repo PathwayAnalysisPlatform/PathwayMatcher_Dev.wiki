@@ -19,7 +19,7 @@ java -jar PathwayMatcher-1.0.jar -c ../conf.txt
 
 For the congfiguration options check the [Configuration page](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Configuration).
 
-# Use cases
+## Use cases
 
 ### Uniprot list
 ~~~~
@@ -80,3 +80,40 @@ java -jar PathwayMatcher-1.0.jar -t maxQuantMatrix [options]
 
 # Docker container
 
+Assuming that Docker is installed, you can follow these steps to run a query in PathwayMatcher using a docker container:
+
+* Start the "Docker Quickstart Terminal".
+* Run the PathwayMatcher image:
+~~~~
+docker run \
+    --volume /c/Users/Username/<path_to_shared_directory>:/data/ \
+    --name pathwaymatcher_container \
+    lfhs/pathwaymatcher
+~~~~
+This will start a new container called pathwaymatcher_container with the necessary processes to receive queries. The directory specified for the volume will contain the input files to perform queries to Reactome and also get the result files.
+
+* Execute a query using the container:
+### Uniprot list
+~~~~
+docker exec pathwaymatcher_container \
+     java -d64 -Xmx10g -Xmx10g \
+     -jar /var/lib/PathwayMatcher-1.2/PathwayMatcher-1.2.jar \
+     -t uniprotList -i data/uniprotList.txt \
+     -o data/output.csv \
+~~~~
+### Uniprot list with sites
+~~~~
+docker exec pathwaymatcher_container \
+     java -d64 -Xmx10g -Xmx10g \
+     -jar /var/lib/PathwayMatcher-1.2/PathwayMatcher-1.2.jar \
+     -t uniprotListAndSites -i data/inut/uniprotListAndSites.txt \
+     -o data/output.csv
+~~~~
+### Uniprot list with PTM sites and types
+~~~~
+docker exec pathwaymatcher_container \
+     java -d64 -Xmx10g -Xmx10g \
+     -jar /var/lib/PathwayMatcher-1.2/PathwayMatcher-1.2.jar \
+     -t uniprotListAndModSites -i data/input/uniprotListAndModSites.txt \
+     -o data/output.csv
+~~~~
