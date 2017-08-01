@@ -1,12 +1,10 @@
-PathwayMatcher is a java standalone application that interacts with the Neo4j Reactome database [\[1\]](#references). It can be used on a locally installed instance of Reactome or using a Docker container [\[2\]](#references).
+PathwayMatcher is a java standalone application that interacts with the Reactome graph database <sup>[\[1\]](#references)</sup> set up in Neo4j <sup>[\[3\]](#references)</sup>. It can be used on a locally as any other java program or as an executable Docker container <sup>[\[2\]](#references)</sup> containing it.
 
 # Docker Container
 
+The only requirement is to [install Docker](https://docs.docker.com/engine/installation/) and then the environment is ready to [execute PathwayMatcher](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/How-to-use#docker-container). 
+
 The Docker image of PathwayMatcher contains the latest version PathwayMatcher and the Reactome graph database set up in Neo4j. They are latest versions at the moment of creation of the Docker image.
-
-The only requirement is to [install Docker](https://docs.docker.com/engine/installation/) and then the environment is ready to execute PathwayMatcher. 
-
-The first time you try to run PathwayMatcher, Docker will download the image and create an executable container for you. If you use PathwayMatcher again, Docker will use the image downloaded to your computer.
 
 # Local installation
 Pathwaymatcher can be executed as a standalone Java application as a command line program. In order to set up follow these steps:
@@ -18,3 +16,4 @@ Pathwaymatcher can be executed as a standalone Java application as a command lin
 # References
 \[1\] [Fabregat et al., _BMC Bioinformatics_, 2017](https://www.ncbi.nlm.nih.gov/pubmed/28249561)<br>
 \[2\] [Docker](https://www.docker.com/what-docker)<br>
+\[3\] [Neo4j](https://neo4j.com/)
