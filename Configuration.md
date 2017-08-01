@@ -38,9 +38,12 @@ The available configuration variables are the following.
 | `-v,--vepTablesPath` | String | Depends | The path of the folder containing the vep mapping tables. If the type of input is "snpList" then the parameter is required. It is not required otherwise. |
 | `-f,--fastaFile` | String | Depends | Path and name of the FASTA file with the possible protein sequences to search the peptides. |
 * Note: If no user and password are specified, either in the config file or the command line, then it tries to connect to Neo4j without authentication.
-* If the type of input is related to peptide files, then it is necessary to specify a fasta file containing the reference sequences where to search the peptides. Here is an [example]() on how to create a fasta file for human proteins.
+* If the type of input is related to peptide files, then it is necessary to specify a fasta file containing the reference sequences where to search the peptides. Here is an [example](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Create-a-FASTA-file-for-Human-proteins) on how to create a fasta file for human proteins.
 * If the type of input is genetic variants ("snpList") then it is necessary to specify the path to the folder with the VEP tables.
 
 ### Java configuration
 
-In order to execute bigger queries in PathwayMatcher and expand the 
+In order to execute bigger queries in PathwayMatcher, it is recommended to use the following flags when executing the jar file.
+| Argument | Description |
+| --- | --- |
+| `-d64` | use a 64-bit data model if available |
