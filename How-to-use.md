@@ -1,3 +1,7 @@
+PathwayMatcher can be used in two ways:
+* [Standalone application](# Standalone application)
+* [Docker container](# Docker container)
+
 # Standalone application
 
 * Start Neo4j with the Reactome database loaded.
