@@ -4,14 +4,13 @@
 
 ### [**Installation**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Installation)
 
-
 ### [Types of input](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Types-of-input)
 
 ### [Types of output](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Types-of-output)
 
-### [Configuration](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Configuration)
+### [**How to run**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/How-to-use)
 
-### [**How to use**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/How-to-use)
+### [Configuration](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Configuration)
 
 ***
 
