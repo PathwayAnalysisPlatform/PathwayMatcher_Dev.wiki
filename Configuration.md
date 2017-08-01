@@ -44,6 +44,14 @@ The available configuration variables are the following.
 ### Java configuration
 
 In order to execute bigger queries in PathwayMatcher, it is recommended to use the following flags when executing the jar file.
+
 | Argument | Description |
 | --- | --- |
 | `-d64` | use a 64-bit data model if available |
+| `-Xmx<size>` | set maximum Java heap size |
+
+For example: 
+~~~~
+java -d64 -Xmx10g -jar PathwayMatcher-1.2.jar -t uniprotList -i data/uniprotList.txt -o data/output.csv
+~~~~
+This will make sure that you use the 64-bit data model instead of the 32-bit model if possible. And will set the maximum Java heap size memory to 10 GB so that the program does not run out of memory during the execution. 
