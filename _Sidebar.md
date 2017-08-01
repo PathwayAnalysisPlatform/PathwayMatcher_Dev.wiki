@@ -18,6 +18,4 @@
 
 ### [**License**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/License)
 
-### [**Implementation**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Implementation)
-
 ### [**Acknowledgements**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Acknowledgements)
