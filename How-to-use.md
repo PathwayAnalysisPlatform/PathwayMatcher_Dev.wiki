@@ -92,6 +92,8 @@ docker run \
 ~~~~
 This will start a new container called pathwaymatcher_container with the necessary processes to receive queries. The directory specified for the volume will contain the input files to perform queries to Reactome and also get the result files.
 
+The first time you try to run PathwayMatcher, Docker will download the image and create an executable container for you. If you use PathwayMatcher again, Docker will use the image downloaded to your computer.
+
 * Execute a query using the container:
 ### Uniprot list
 ~~~~
