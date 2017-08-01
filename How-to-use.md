@@ -1,6 +1,6 @@
 PathwayMatcher can be used in two ways:
-* [Standalone application](# Standalone application)
-* [Docker container](# Docker container)
+* [Standalone application](#standalone-application)
+* [Docker container](#docker-container)
 
 # Standalone application
 
