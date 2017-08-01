@@ -1,32 +1,12 @@
-It is possible to customize the functions of PathwayMatcher editing configuration variables present in a configuration file.
+It is possible to customize the functions of PathwayMatcher using command line arguments or editing configuration variables in a configuration file. 
 
-The configuration file is called "config.txt" and it must be located in the same folder as the executable "PathwayQuery-X.X.jar". 
+In case you decide a configuration file, it will be called "config.txt" and must be located in the same folder as the executable "PathwayQuery-X.X.jar". 
 
 It is possible to specify the value of none, some or all variables. PathwayMatcher has internal default values for each of the configuration variables. If a new value is specified in the configuration file, then the default value is replaced. If a variable is not specified in the configuration file, then the default value is preserved.
 
+### Command line arguments
 
-
-The available configuration variables are the following.
-### General configuration
-| Variable | Values | Type | Description |
-| --- | --- | --- | --- |
-| `verboseConsole` | `true` \| `false`| Boolean | Output messages during the execution of the program. |
-| `inputListFile` | ./path/to/input/file.type | String | Path to the input file.  |
-| `ignoreMisformatedRows` | `true` \| `false` | Boolean | When the input file has a row with wrong format: If `true` the row is skiped and the program continues with the execution. If `false` the execution stops at the first misformatted row. |
-| `maxNumberOfProteins` | 0-21000 | Integer | Tells the PathwayMatcher to use the first `n` proteins specified in the input list. |
-
-### Neo4j database access
-| Variable | Values | Type | Description |
-| --- | --- | --- | --- |
-| `host` | bolt://localhost | String| The url where Neo4j is accessible with Reactome knowledgebase loaded. |
-| `username` | username | String | The username to access the database.  |
-| `password` | password | String | The password associated to the username specified.  |
-
-* Notes:If the new value specified to a variable does not match the expected type (integer, boolean or string) then the value is ignored and the default value is used in the execution.
-
-### Command line options 
-
-|        Parameter names     | Type | Required | Description |
+|        Argument     | Type | Required | Description |
 | ------- | --- | --- |--- |
 | `-i,--input` | String | Yes | Input file path and name relative to the location of the jar file. |
 | `-o,--output` | String | Yes | Output file path and name (relative) |
@@ -55,3 +35,19 @@ For example:
 java -d64 -Xmx10g -jar PathwayMatcher-1.2.jar -t uniprotList -i data/uniprotList.txt -o data/output.csv
 ~~~~
 This will make sure that you use the 64-bit data model instead of the 32-bit model if possible. And will set the maximum Java heap size memory to 10 GB so that the program does not run out of memory during the execution. 
+
+### Other configuration options
+
+The following options can be specified in the configuration file:
+
+| Variable | Values | Type | Description |
+| --- | --- | --- | --- |
+| `verboseConsole` | `true` \| `false`| Boolean | Output more messages during the execution of the program. |
+| `inputListFile` | ./path/to/input/file.type | String | Path to the input file.  |
+| `ignoreMisformatedRows` | `true` \| `false` | Boolean | When the input file has a row with wrong format: If `true` the row is skiped and the program continues with the execution. If `false` the execution stops at the first misformatted row. |
+| `maxNumberOfProteins` | 0-21000 | Integer | Tells the PathwayMatcher to use the first `n` proteins specified in the input list. |
+| `host` | bolt://localhost | String| The url where Neo4j is accessible with Reactome knowledgebase loaded. |
+| `username` | username | String | The username to access the database.  |
+| `password` | password | String | The password associated to the username specified.  |
+
+* Notes:If the new value specified to a variable does not match the expected type (integer, boolean or string) then the value is ignored and the default value is used in the execution.
