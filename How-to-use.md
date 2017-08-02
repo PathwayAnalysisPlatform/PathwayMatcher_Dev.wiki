@@ -23,8 +23,6 @@ java -jar PathwayMatcher-1.0.jar -c ../conf.txt
 
 For the congfiguration options check the [Configuration page](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Configuration).
 
-## Use cases
-
 ### Uniprot list
 ~~~~
 java -jar PathwayMatcher-1.0.jar -t uniprotList [options]
@@ -102,24 +100,21 @@ The first time you try to run PathwayMatcher, Docker will download the image and
 ### Uniprot list
 ~~~~
 docker exec pathwaymatcher_container \
-     java -d64 -Xmx10g -Xmx10g \
-     -jar /var/lib/PathwayMatcher-1.2/PathwayMatcher-1.2.jar \
+     java -jar /var/lib/PathwayMatcher-1.2/PathwayMatcher-1.2.jar \
      -t uniprotList -i data/uniprotList.txt \
      -o data/output.csv \
 ~~~~
 ### Uniprot list with sites
 ~~~~
 docker exec pathwaymatcher_container \
-     java -d64 -Xmx10g -Xmx10g \
-     -jar /var/lib/PathwayMatcher-1.2/PathwayMatcher-1.2.jar \
+     java -jar /var/lib/PathwayMatcher-1.2/PathwayMatcher-1.2.jar \
      -t uniprotListAndSites -i data/inut/uniprotListAndSites.txt \
      -o data/output.csv
 ~~~~
 ### Uniprot list with PTM sites and types
 ~~~~
 docker exec pathwaymatcher_container \
-     java -d64 -Xmx10g -Xmx10g \
-     -jar /var/lib/PathwayMatcher-1.2/PathwayMatcher-1.2.jar \
+     java -jar /var/lib/PathwayMatcher-1.2/PathwayMatcher-1.2.jar \
      -t uniprotListAndModSites -i data/input/uniprotListAndModSites.txt \
      -o data/output.csv
 ~~~~
