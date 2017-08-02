@@ -13,7 +13,7 @@ It is possible to specify the value of none, some or all variables. PathwayMatch
 | `-username <user>` | Username to access Neo4j with Reactome |
 | `-password <pass>` | Password to access Neo4j with Reactome |
 | `-t,--type <type>` | The type of input: uniprotList, snpList, peptideList...|
-| `-v,--vepTablesPath <path>` | The path of the folder containing the vep mapping tables.  |
+| `-vep,--vepTablesPath <path>` | The path of the folder containing the vep mapping tables.  |
 | `-f,--fastaFile <file>` | Path and name of the FASTA file with the possible protein sequences to search the peptides. |
 | `-r,--siteRange <int>` | Plus minus positions for the same PTM site |
 | `-pf, --pathwaysFile <file>` | If set, create the file with pathways |
