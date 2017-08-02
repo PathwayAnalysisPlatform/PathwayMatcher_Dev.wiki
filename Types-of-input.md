@@ -1,7 +1,7 @@
 The input can be:
-* Protein lists, with or without post-translational modifications (PTMs).
-* Peptide lists, with or without post-translational modifications (PTMs).
-* List of Genetic variant identifiers.
+* [Protein lists](#protein-lists), with or without post-translational modifications (PTMs).
+* [Peptide lists](#peptide-lists), with or without post-translational modifications (PTMs).
+* [List of Genetic variant identifiers](#genetic-variants-list).
 
 # Protein lists
 ### Simple Protein list
@@ -176,9 +176,23 @@ Command line argument:
 
 # Genetic variants list
 ### SNP rsId list:
-The list must be ordered by chromosome and position. The list must not have duplicates. All rsids must appear in the build 37 of the genome.
+The file contains one rsid identifier as defined in [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/)<sup>[\[3\]](#references)</sup> on each row. The list must be ordered by chromosome and base pair (bp). The list must not have duplicates. All rsids must appear in the build 37 of the genome.
+
+Command line argument:
+~~~~
+-t rsidList
+~~~~
+
+Example:
+~~~~
+rs187174427
+rs182321900
+rs566371895
+rs375798137
+~~~~
 
 # References
 \[1\] [UniProt: the universal protein knowledgebase. Nucleic Acids Res. 45: D158-D169 (2017)](http://dx.doi.org/doi:10.1093/nar/gkw1099) <br>
-\[2\] [The PSI-MOD community standard for representation of protein modification data. Nature Biotechnology 26, 864 - 866 (2008)](http://www.nature.com/nbt/journal/v26/n8/full/nbt0808-864.html)
+\[2\] [The PSI-MOD community standard for representation of protein modification data. Nature Biotechnology 26, 864 - 866 (2008)](http://www.nature.com/nbt/journal/v26/n8/full/nbt0808-864.html) <br>
+\[3\] [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/)
 
