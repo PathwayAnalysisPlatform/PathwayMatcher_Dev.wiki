@@ -5,7 +5,14 @@ The input can be:
 
 # Protein lists
 ### Simple Protein list
-File with a one Uniprot Accession [\[1\]](#references) in each line. Example:
+File with a one Uniprot Accession [\[1\]](#references) in each line.
+ 
+Command line argument:
+~~~~
+-t uniprotList
+~~~~
+
+Example:
 ~~~~
 P00519
 P31749
@@ -17,8 +24,16 @@ P46109
 P27361
 Q9UQC2
 ~~~~
+
 ### Protein list of Proteins with PTM sites
-Each line of the file corresponds to a single protein and has two fields: Uniprot accession and a set of PTM sites. This is used in case the type of the modifications is not known. Each line must follow any of these formats:
+Each line of the file corresponds to a single protein and has two fields: Uniprot accession and a set of PTM sites. This is used in case the type of the modifications is not known. 
+
+Command line argument:
+~~~~
+-t uniprotListAndSites
+~~~~
+
+Each line must follow any of these formats:
 - A protein without modifications.
 ~~~~
 P00519
@@ -31,6 +46,7 @@ P11274,177
 ~~~~
 P31749,473;308;201;203
 ~~~~
+
 Example: 
 ~~~~
 P00519,245;412
@@ -49,8 +65,15 @@ P12931,419
 P40763,705;727
 P42229,694
 ~~~~
+
 ### Protein list with PTM types and sites
-Each line of the file corresponds to a single protein and a set of PTMs. Each PTM is specified using a modification identifier and a site, separated by ':'(semicolon). For example: "00046:133". The identifier is a 5 digit id from the Protein Modification Onthology [\[2\]](#references), which corresponds to [O-phospho-L-serine](https://www.ebi.ac.uk/ols/ontologies/mod/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMOD_00046). The site is an integer number specifying the position of the modified amino acid in the canonical protein sequence defined in Uniprot. Each line must follow any of these formats:
+Each line of the file corresponds to a single protein and a set of PTMs. Each PTM is specified using a modification identifier and a site, separated by ':'(semicolon). For example: "00046:133". The identifier is a 5 digit id from the Protein Modification Onthology [\[2\]](#references), which corresponds to [O-phospho-L-serine](https://www.ebi.ac.uk/ols/ontologies/mod/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMOD_00046). The site is an integer number specifying the position of the modified amino acid in the canonical protein sequence defined in Uniprot. 
+
+Command line argument:
+~~~~
+-t uniprotListAndModSites
+~~~~
+Each line must follow any of these formats:
 - A single protein with no modifications
 ~~~~
 P00519
@@ -86,7 +109,14 @@ P42229,00048:694
 
 # Peptide lists
 ### Simple list
-File with a one peptide in each line. Example:
+File with a one peptide in each line. 
+
+Command line argument:
+~~~~
+-t peptideList
+~~~~
+
+Example:
 ~~~~
 VGENHLVKVA
 MSDVAIVKEG
@@ -104,32 +134,44 @@ MGSNKSKPKDASQRRRSLEPAENVHGAGGG
 WDQVAEVLSWQFSSTTKRGLSIEQLTTLAEKLLGPGVNYSGCQITWAKFC
 CVMEYHQATGTLSAHFRNMSLKRIKRADRRGAESVTEEKF
 ~~~~
+
 ### Peptide List with PTM sites
-Each line of the file corresponds to a single protein and has two fields: Uniprot accession and a set of PTM sites. This is used in case the type of the modifications is not known. Each line must follow any of these formats:
+Each line of the file corresponds to a single peptide and has two fields: peptide sequence and a set of PTM sites. This is used in case we want to indicate a PTM in a specific position of the peptide, but don not know the type of modification.
+
+Command line argument:
+~~~~
+-t peptideListAndSites
+~~~~
+
+Each line must follow any of these formats:
 - A protein without modifications.
 ~~~~
 KDGATMKTFC
 ~~~~
-- A protein with an unkown PTM at a specific site. The two fields are separated by a ','.
+- A protein with an unknown PTM at a specific site. The two fields are separated by a ','.
 ~~~~
 KDGATMKTFC,7
 ~~~~
-- A protein with unkonwn type of PTMs at spefici sites separated by ';'. The sites can be ordered randomly.
+- A protein with unknown type of PTMs at specific sites separated by ';'. The sites can be ordered randomly.
 ~~~~
 LTEYVATRWY,1;3
 ~~~~
 Example: 
 ~~~~
-DITMKHKLGGGQYGEVYEGVWKKYSLTVAVKTLKEDTMEVEEFLKEAAVMKEIKHPNLVQLLGVCTREPPFYIITEFMTYGNLLDYLRECNRQEVNAVVLLYMATQISSAMEYLEKKNFIHRDLAARNCLVGENHLVKVADFGLSRLMTGDTYTAHAGAKFPIKWTAPESLAYNKFSIKSDVWAFGVLLWEIATYGMSPYPGIDLSQVYE,4;182
+KDGATMKTFC
 KDGATMKTFC,7
 QFSYSASGTA,2
-TDFGLCKEGIKDGATMKTFCGTPEYLAPEVLEDNDYGRAVDWWGLGVVMYEMMCGRLPFYNQDHEKLFELILMEEIRFPRTLGPEAKSLLSGLLKKDPKQRLGGGSEDAKEIMQHRFFAGIVWQHVYEKKLSPPFKPQVTSETDTRYFDEEFTAQMITITPPDQDDSMECVDSERRPHFPQFSYSASGTA,17;182
 LTEYVATRWY,1;3
 QCEGEEDTEYMTPSSRPLRPLDTSQSSRACDCDQQIDSCTYEAMYNIQSQAPSITESSTFGEGNLAAAHANTGPEESENEDDGYDVPKPPVPAVLARRTL,9;40;83
 ~~~~
 
-### Peptide List with PTM types and sites
+The pathway search will find the candidate proteins containing each peptide. If various peptides are related to the same protein, then all the PTM sites for the different peptides are grouped. Then results will show the proteins in substates where they contain at least one of the PTM sites.
 
+### Peptide List with PTM types and sites
+Command line argument:
+~~~~
+-t peptideListAndModSites
+~~~~
 
 
 # Genetic variants list
