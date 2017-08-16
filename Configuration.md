@@ -9,9 +9,9 @@ It is possible to specify the value of none, some or all variables. PathwayMatch
 | `-i,--input <file>`| Input file path and name relative to the location of the jar file. |
 | `-o,--output <file>` | Output file path and name |
 | `-c,--conf <file>` | config.txt file path and name |
-| `-host <url>` | Url of the Neo4j database |
-| `-username <user>` | Username to access Neo4j with Reactome |
-| `-password <pass>` | Password to access Neo4j with Reactome |
+| `-h,--host <url>` | Url of the Neo4j database |
+| `-u,--username <user>` | Username to access Neo4j with Reactome |
+| `-p,--password <pass>` | Password to access Neo4j with Reactome |
 | `-t,--type <type>` | The type of input: uniprotList, snpList, peptideList...|
 | `-vep,--vepTablesPath <path>` | The path of the folder containing the vep mapping tables.  |
 | `-f,--fastaFile <file>` | Path and name of the FASTA file with the possible protein sequences to search the peptides. |
