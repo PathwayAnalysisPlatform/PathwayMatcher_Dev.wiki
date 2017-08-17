@@ -1,11 +1,11 @@
 The input can be:
 * [Protein lists](#protein-lists), with or without post-translational modifications (PTMs).
 * [Peptide lists](#peptide-lists), with or without post-translational modifications (PTMs).
-* [List of Genetic variant identifiers](#genetic-variants-list).
+* [Genetic variants](#genetic-variants-list)
 
 # Protein lists
 ### Simple Protein list
-File with a one Uniprot Accession [\[1\]](#references) in each line.
+File with a one Uniprot Accession <sup>[\[1\]](#references)</sup> in each line.
  
 Command line argument:
 ~~~~
@@ -191,8 +191,49 @@ rs566371895
 rs375798137
 ~~~~
 
+### Variant Call Format Specification (VCF)
+
+The input will follow the Variant Call Format Specification<sup>[\[4\]](#references)</sup> v4.3.
+It will allow also the possibility to specify only the first 4 columns in the data section of the file: CHROM, POS, ID, REF.
+
+Whenever a value is missing, it is represented by a ".". The value for the columns CHROM, POS and REF are mandatory, only the column for ID can have missing values.
+
+Command line argument:
+~~~~
+-t vcf
+~~~~
+
+Example:
+~~~~
+##fileformat=VCFv4.3
+##fileDate=20090805
+##source=myImputationProgramV3.1
+##reference=file:///seq/references/1000GenomesPilot-NCBI36.fasta
+##contig=<ID=20,length=62435964,assembly=B36,md5=f126cdf8a6e0c7f379d618ff66beb2da,species="Homo sapiens",taxonomy=x>
+##phasing=partial
+##INFO=<ID=NS,Number=1,Type=Integer,Description="Number of Samples With Data">
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Total Depth">
+##INFO=<ID=AF,Number=A,Type=Float,Description="Allele Frequency">
+##INFO=<ID=AA,Number=1,Type=String,Description="Ancestral Allele">
+##INFO=<ID=DB,Number=0,Type=Flag,Description="dbSNP membership, build 129">
+##INFO=<ID=H2,Number=0,Type=Flag,Description="HapMap2 membership">
+##FILTER=<ID=q10,Description="Quality below 10">
+##FILTER=<ID=s50,Description="Less than 50% of samples have data">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##FORMAT=<ID=GQ,Number=1,Type=Integer,Description="Genotype Quality">
+##FORMAT=<ID=DP,Number=1,Type=Integer,Description="Read Depth">
+##FORMAT=<ID=HQ,Number=2,Type=Integer,Description="Haplotype Quality">
+#CHROM POS ID REF ALT QUAL FILTER INFO FORMAT NA00001 NA00002 NA00003
+20 14370 rs6054257 G A 29 PASS NS=3;DP=14;AF=0.5;DB;H2 GT:GQ:DP:HQ 0|0:48:1:51,51 1|0:48:8:51,51 1/1:43:5:.,.
+20 17330 . T A 3 q10 NS=3;DP=11;AF=0.017 GT:GQ:DP:HQ 0|0:49:3:58,50 0|1:3:5:65,3 0/0:41:3
+20 1110696 rs6040355 A G,T 67 PASS NS=2;DP=10;AF=0.333,0.667;AA=T;DB GT:GQ:DP:HQ 1|2:21:6:23,27 2|1:2:0:18,2 2/2:35:4
+20 1230237 . T . 47 PASS NS=3;DP=13;AA=T GT:GQ:DP:HQ 0|0:54:7:56,60 0|0:48:4:51,51 0/0:61:2
+20 1234567 microsat1 GTC G,GTCT 50 PASS NS=3;DP=9;AA=G GT:GQ:DP 0/1:35:4 0/2:17:2 1/1:40:3
+~~~~
+
 # References
 \[1\] [UniProt: the universal protein knowledgebase. Nucleic Acids Res. 45: D158-D169 (2017)](http://dx.doi.org/doi:10.1093/nar/gkw1099) <br>
 \[2\] [The PSI-MOD community standard for representation of protein modification data. Nature Biotechnology 26, 864 - 866 (2008)](http://www.nature.com/nbt/journal/v26/n8/full/nbt0808-864.html) <br>
 \[3\] [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/)
+\[4\] [VCF v4.3](http://samtools.github.io/hts-specs/VCFv4.3.pdf)
 
