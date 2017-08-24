@@ -82,28 +82,32 @@ java -jar PathwayMatcher-1.3.jar -t maxQuantMatrix [options]
 
 # Docker container
 
-Assuming that Docker is installed, you can follow these steps to run a query in PathwayMatcher using a docker container:
-
-* Start the "Docker Quickstart Terminal".
-* Run the PathwayMatcher image:
+* Extract [reactome.graphdb.tgz](http://reactome.org/pages/documentation/developer-guide/graph-database/) to a directory structure: `<some_path>/data/databases/`.
+* Rename the folder `data/databases/reactome.graphdb.61` to `data/databases/graph.db`.
+* Gather the input files in a directory `<input_directory>`. If the use case is for genetic variants, add also the vep/ directory.
+* Choose any directory to get the log files from neo4j `<logs_directory>`.
+* In the Docker Terminal, run the following command to start a new container called pathwaymatcher_container from the pathwaymatcher image:
 ~~~~
 docker run \
-    --volume /c/Users/Username/<path_to_shared_directory>:/data/ \
+    --volume /<some_path>/data/databases/:/data \
+    --volume /<input_directory>:/home/data \
+    --volume /<logs_directory>:/logs \
     --name pathwaymatcher_container \
-    lfhs/pathwaymatcher:v1.3
+lfhs/pathwaymatcher:v1.3
 ~~~~
-This will start a new container called pathwaymatcher_container with the necessary processes to receive queries. The directory specified for the volume will contain the input files to perform queries to Reactome and also get the result files.
 
-The first time you try to run PathwayMatcher, Docker will download the image and create an executable container for you. If you use PathwayMatcher again, Docker will use the image downloaded to your computer.
+* Note that `<some_path>/data/databases/`, `<input_directory>` and `<logs_directory>` are absolute paths. Normally they start: `/c/Users/Username/...`.
 
-* When you see the message "Remote interface available at http://localhost:7474/", press `Ctrl + C` to get out of that process, without killing it. Then, the terminal prompt will be ready to receive a new command.
+* When you see the message "Remote interface available at http://localhost:7474/", the Neo4j will be ready to process queries. 
+
+* Open a new Docker terminal or press `Ctrl + C` to get out of that process, without killing it. 
 
 * Execute a query using the container:
 ### Uniprot list
 ~~~~
 docker exec pathwaymatcher_container \
      java -jar /var/lib/PathwayMatcher-1.3/PathwayMatcher-1.3.jar \
-     -t uniprotList -i data/input/uniprotList.txt \
+     -t uniprotList -i /home/data/uniprotList.txt \
      -o data/output.csv
 ~~~~
 ### Uniprot list with sites
