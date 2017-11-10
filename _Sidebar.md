@@ -12,6 +12,8 @@
 
 ### [Configuration](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Configuration)
 
+### [Test datasets](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Test-datasets)
+
 ***
 
 ### [**Additional Tools**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Tools)
