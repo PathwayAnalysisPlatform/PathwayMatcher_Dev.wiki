@@ -24,3 +24,5 @@ RETURN min(reactionCount) as minReactionCount, avg(reactionCount) as avgReaction
 
 Each compressed file contains a text file _peptides.txt_ with a list of peptides. 
 The utility class used to gather the peptides from all the files is _no.uib.pathwaymatcher.tools.ProteomeTools_PTPListExtractor_. You need to download all the files locally and specify the location in the class.
+
+In total there are 333,784 non-redundant peptides in the reference list used for sampling.
