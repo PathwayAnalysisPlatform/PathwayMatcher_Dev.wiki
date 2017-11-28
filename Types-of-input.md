@@ -106,7 +106,7 @@ P12931;00048:419
 P40763;00000:705,00000:727
 P42229;00048:694
 ~~~~
-* Note: It is a common use to write the identifiers of the post-transnational modifications using the prefix: "MOD:" before the five digits of the term. For practical purposes we allow the user to write the identifier without the prefix, just with the five digits. In any case, the PathwayMatcher can proces the PTMs using both notations:
+* Note: It is a common use to write the identifiers of the post-transnational modifications with the prefix: "MOD:" before the five digits of the ontology term. For practical purposes we allow the user to write the identifier without the prefix, just with the five digits. In any case, the PathwayMatcher can process the PTMs using both notations:
  ~~~~
 P00519;MOD:00000:245,MOD:00000:412
 P31749;MOD:00000:473,MOD:00000:308
@@ -207,6 +207,17 @@ rs187174427
 rs182321900
 rs566371895
 rs375798137
+~~~~
+
+### Chromosome and base pair:
+Genetic variants can also be represented using the chromosome number and the base pair number. The input should be sorted by chromosome number and then by base pair. Example:
+~~~~
+1 210827406
+2 14370
+2 17330
+10 1110696
+18 1230237
+20 1234567
 ~~~~
 
 ### Variant Call Format Specification (VCF)
