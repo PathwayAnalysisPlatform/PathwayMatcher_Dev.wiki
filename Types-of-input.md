@@ -106,6 +106,24 @@ P12931;00048:419
 P40763;00000:705,00000:727
 P42229;00048:694
 ~~~~
+* Note: It is a common use to write the identifiers of the post-transnational modifications using the prefix: "MOD:" before the five digits of the term. For practical purposes we allow the user to write the identifier without the prefix, just with the five digits. In any case, the PathwayMatcher can proces the PTMs using both notations:
+ ~~~~
+P00519;MOD:00000:245,MOD:00000:412
+P31749;MOD:00000:473,MOD:00000:308
+P11274;MOD:00000:177
+P22681;MOD:00000:774
+P22681
+P16220;MOD:00046:133
+P46109;MOD:00000:207
+P27361;MOD:00047:202,MOD:00048:204
+Q9UQC2;MOD:00000:452
+Q15759;MOD:00048:182,MOD:00047:180
+O15530;MOD:00000:241
+P62753;MOD:00000:235,MOD:00000:236,MOD:00000:240
+P12931;MOD:00048:419
+P40763;MOD:00000:705,MOD:00000:727
+P42229;MOD:00048:694
+~~~~
 
 # Peptide lists
 ### Simple list
