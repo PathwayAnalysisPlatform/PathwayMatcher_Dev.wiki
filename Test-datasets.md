@@ -4,15 +4,13 @@ The [Human protein set](http://www.uniprot.org/uniprot/?query=*&fil=organism%3A%
 The list of all annotated proteoforms in Reactome Graph database version 62. 
 The query to obtain the in the Neo4j console is:
 ~~~~
-MATCH (re:ReferenceEntity)<-[:referenceEntity]-(ewas:EntityWithAccessionedSequence)
-WHERE re.databaseName = 'UniProt' AND ewas.speciesName = 'Homo sapiens'
-WITH re, ewas
-OPTIONAL MATCH (ewas)-[:hasModifiedResidue]->(mr)
-WITH re, ewas, collect(mr.coordinate) as ptmSet
-OPTIONAL MATCH (p:Pathway)-[:hasEvent*]->(r:Reaction)-[:input|output|catalystActivity|physicalEntity|regulatedBy|regulator|hasComponent|hasMember|hasCandidate*]->(ewas)
-WHERE p.speciesName = 'Homo sapiens' AND r.speciesName = 'Homo sapiens'
-WITH DISTINCT re.identifier as protein, collect(DISTINCT ewas.stId) as equivalentEwas, ptmSet, size(collect(DISTINCT r.stId)) as reactionCount
-RETURN min(reactionCount) as minReactionCount, avg(reactionCount) as avgReactionCount, max(reactionCount) as maxReactionCount
+MATCH (pe:PhysicalEntity)-[:referenceEntity]->(re:ReferenceEntity) 
+WHERE pe.speciesName = "Homo sapiens" AND re.databaseName = "UniProt" 
+WITH DISTINCT pe, re OPTIONAL MATCH (pe)-[:hasModifiedResidue]->(tm:TranslationalModification)-[:psiMod]->(mod:PsiMod) 
+WITH DISTINCT pe, (CASE WHEN size(re.variantIdentifier) > 0 THEN re.variantIdentifier ELSE re.identifier END) as proteinAccession, tm.coordinate as coordinate, mod.identifier as type ORDER BY type, coordinate 
+WITH DISTINCT pe, proteinAccession, COLLECT(type + ":" + CASE WHEN coordinate IS NOT NULL THEN coordinate ELSE "null" END) AS ptms 
+RETURN DISTINCT proteinAccession,
+(CASE WHEN pe.startCoordinate IS NOT NULL AND pe.startCoordinate <> -1 THEN pe.startCoordinate ELSE "null" END) as startCoordinate, (CASE WHEN pe.endCoordinate IS NOT NULL AND pe.endCoordinate <> -1 THEN pe.endCoordinate ELSE "null" END) as endCoordinate, ptms ORDER BY proteinAccession, startCoordinate, endCoordinate
 ~~~~
 ## Gene variants
 ## Peptides
