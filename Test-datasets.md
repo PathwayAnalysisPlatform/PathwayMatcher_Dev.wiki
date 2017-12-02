@@ -1,7 +1,14 @@
 ## Proteins
-The [Human protein set](http://www.uniprot.org/uniprot/?query=*&fil=organism%3A%22Homo+sapiens+%28Human%29+%5B9606%5D%22+AND+reviewed%3Ayes) from Uniprot/Swiss-Prot which are manually annotated and reviewed (release 2017_10).
+* The [Human protein set](http://www.uniprot.org/uniprot/?query=*&fil=organism%3A%22Homo+sapiens+%28Human%29+%5B9606%5D%22+AND+reviewed%3Ayes) from Uniprot/Swiss-Prot which are manually annotated and reviewed (release 2017_10).
+* The list of all annotated proteins in Reactome version 62
+~~~~
+MATCH (pe:PhysicalEntity)-[:referenceEntity]->(re:ReferenceEntity)
+WHERE pe.speciesName = "Homo sapiens" AND re.databaseName = "UniProt"
+RETURN DISTINCT (CASE WHEN size(re.variantIdentifier) > 0 THEN re.variantIdentifier ELSE re.identifier END) as proteinAccession
+ORDER by proteinAccession
+~~~~
 ## Proteoforms
-The list of all annotated proteoforms in Reactome Graph database version 62. 
+The list of all annotated proteoforms in Reactome version 62. 
 The query to obtain the in the Neo4j console is:
 ~~~~
 MATCH (pe:PhysicalEntity)-[:referenceEntity]->(re:ReferenceEntity) 
