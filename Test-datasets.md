@@ -20,6 +20,8 @@ RETURN DISTINCT proteinAccession,
 (CASE WHEN pe.startCoordinate IS NOT NULL AND pe.startCoordinate <> -1 THEN pe.startCoordinate ELSE "null" END) as startCoordinate, (CASE WHEN pe.endCoordinate IS NOT NULL AND pe.endCoordinate <> -1 THEN pe.endCoordinate ELSE "null" END) as endCoordinate, ptms ORDER BY proteinAccession, startCoordinate, endCoordinate
 ~~~~
 ## Gene variants
+Variants from the [human assembly GRCh37.p13](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.25/).
+
 ## Peptides
 
 * Proteotypic Peptide Set from [ProteomeTools](http://www.proteometools.org/index.php?id=49) available available from the ProteomeXchange Consortium via the PRIDE repository [PXD004732, release date 01/23/2017](http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD004732).  It includes 139,797 non-redundant peptides.
