@@ -75,11 +75,6 @@ java -jar PathwayMatcher-1.3.jar -t rsid -i rs531692 -v ./vep_tables/ -o ./outpu
 java -jar PathwayMatcher-1.3.jar -t rsidList -i ./snpList.txt -v <path/> -o ./output.csv
 ~~~~
 
-### MaxQuant expression matrix
-~~~~
-java -jar PathwayMatcher-1.3.jar -t maxQuantMatrix [options]
-~~~~
-
 # Docker container
 
 * Extract [reactome.graphdb.tgz](http://reactome.org/pages/documentation/developer-guide/graph-database/) to a directory structure: `<some_path>/data/databases/`.
