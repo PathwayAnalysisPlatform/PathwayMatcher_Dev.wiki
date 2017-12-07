@@ -12,7 +12,9 @@
 
 ### [Configuration](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Configuration)
 
-### [Test datasets](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Test-datasets)
+### [Reference datasets](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Test-datasets)
+
+### [Examples](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Examples)
 
 ***
 
