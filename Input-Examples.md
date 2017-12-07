@@ -9,7 +9,7 @@ We provide a set of examples for each type of omics data that can be processed b
 # Genetic Variants
 Each example is a text file with a list of single-nucleotide polymorphisms (SNP) represented with the RsId identifiers defined in [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/)<sup>[\[1\]](#references)</sup>.
 
-The [examples](https://github.com/LuisFranciscoHS/PathwayMatcher/tree/iss11/src/main/resources/input/GeneticVariants/RsId) were obtained from [DisGeNET](https://doi.org/10.1093/nar/gkw943)<sup>[\[1\]](#references)</sup>, using the [curated variant-disease association list](http://www.disgenet.org/ds/DisGeNET/results/curated_variant_disease_associations.tsv.gz).
+The [examples](https://github.com/LuisFranciscoHS/PathwayMatcher/tree/iss11/src/main/resources/input/GeneticVariants/RsId) were obtained from [DisGeNET](http://www.disgenet.org/web/DisGeNET/menu/home)<sup>[\[1\]](#references)</sup>, using the [curated variant-disease association list](http://www.disgenet.org/web/DisGeNET/menu/downloads#vdascurated).
 
 * [Cystic fibrosis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/GeneticVariants/RsId/CysticFibrosis.txt)
 * [Diabetes](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/GeneticVariants/RsId/Diabetes.txt)
