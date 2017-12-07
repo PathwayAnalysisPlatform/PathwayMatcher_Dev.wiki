@@ -225,7 +225,7 @@ Genetic variants can also be represented using the chromosome number and the bas
 The input will follow the Variant Call Format Specification<sup>[\[4\]](#references)</sup> v4.3.
 It will allow also the possibility to specify only the first 4 columns in the data section of the file: CHROM, POS, ID, REF.
 
-Whenever a value is missing, it is represented by a ".". The value for the columns CHROM, POS and REF are mandatory, only the column for ID can have missing values. The  data records do not need to be ordered by chromosome and base.
+Whenever a value is missing, it is represented by a ".". The value for the columns CHROM, POS and REF are mandatory, only the column for ID can have missing values. The  data records do not need to be ordered by chromosome and base. The search will only take into account the Single Nucleotide Polymorphisms present in the [human assembly GRCh37.p13](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.25/).
 
 Command line argument:
 ~~~~
