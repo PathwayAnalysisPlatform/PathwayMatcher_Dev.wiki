@@ -1,0 +1,32 @@
+We provide a set of examples for each type of omics data that can be processed by __PathwayMatcher__:
+
+* [Genetic Variants](#genetic-variants)
+* [Genes](#genes)
+* [Peptides](#peptides)
+* [Proteins](#proteins)
+* [Proteoforms](#proteoforms)
+
+# Genetic Variants
+Each example is a text file with a list of single-nucleotide polymorphisms (SNP) represented with the RsId identifiers defined in [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/)<sup>[\[1\]](#references)</sup>.
+
+The [examples](https://github.com/LuisFranciscoHS/PathwayMatcher/tree/iss11/src/main/resources/input/GeneticVariants/RsId) were obtained from [DisGeNET](https://doi.org/10.1093/nar/gkw943)<sup>[\[1\]](#references)</sup>, using the [curated variant-disease association list](http://www.disgenet.org/ds/DisGeNET/results/curated_variant_disease_associations.tsv.gz).
+
+* [Cystic fibrosis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/GeneticVariants/RsId/CysticFibrosis.txt)
+* [Diabetes](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/GeneticVariants/RsId/Diabetes.txt)
+* [Diabetes in the Youth](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/GeneticVariants/RsId/DiabetesInYouth.txt)
+* [Huntington disease](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/GeneticVariants/RsId/HuntingtonsDisease.txt)
+* [Hypoglycemia](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/GeneticVariants/RsId/Hypoglycemia.txt)
+* [Ulcerative colitis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/GeneticVariants/RsId/UlcerativeColitis.txt)
+
+# Genes
+
+# Peptides
+
+# Proteins
+
+# Proteoforms
+
+# References
+\[1\] [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/) <br>
+\[2\] [Janet Piñero, Àlex Bravo, Núria Queralt-Rosinach, Alba Gutiérrez-Sacristán, Jordi Deu-Pons, Emilio Centeno, Javier García-García, Ferran Sanz, Laura I. Furlong; DisGeNET: a comprehensive platform integrating information on human disease-associated genes and variants, Nucleic Acids Research, Volume 45, Issue D1, 4 January 2017, Pages D833–D839](https://doi.org/10.1093/nar/gkw943) <br>
+\[3\] [VCF v4.3](http://samtools.github.io/hts-specs/VCFv4.3.pdf)
