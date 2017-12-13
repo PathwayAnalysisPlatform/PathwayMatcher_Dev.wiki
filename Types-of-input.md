@@ -25,48 +25,7 @@ P27361
 Q9UQC2
 ~~~~
 
-### Protein list of Proteins with PTM sites
-Each line of the file corresponds to a single protein and has two fields: Uniprot accession and a set of PTM sites. This is used in case the type of the modifications is not known. 
-
-Command line argument:
-~~~~
--t uniprotListAndSites
-~~~~
-
-Each line must follow any of these formats:
-- A protein without modifications.
-~~~~
-P00519
-~~~~
-- A protein with an unkown PTM at a specific site. The two fields are separated by a ','.
-~~~~
-P11274;177
-~~~~
-- A protein with unkonwn type of PTMs at spefici sites separated by ';'. The sites can be ordered randomly.
-~~~~
-P31749;473,308,201,203
-~~~~
-
-Example: 
-~~~~
-P00519;245,412
-P31749;473,308
-P11274;177
-P22681;774
-P22681
-P16220;133
-P46109;207
-P27361;202,204
-Q9UQC2;452
-Q15759;180,182
-O15530;241
-P62753;235,236,240
-P12931;419
-P40763;705,727
-P42229;694
-~~~~
-
-### Protein list with PTM types and sites
+### Proteoforms
 Each line of the file corresponds to a single protein and a set of PTMs. Each PTM is specified using a modification identifier and a site, separated by ':'(semicolon). For example: "00046:133". The identifier is a 5 digit id from the Protein Modification Onthology [\[2\]](#references), which corresponds to [O-phospho-L-serine](https://www.ebi.ac.uk/ols/ontologies/mod/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMOD_00046). The site is an integer number specifying the position of the modified amino acid in the canonical protein sequence defined in Uniprot. 
 
 Command line argument:
