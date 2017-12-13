@@ -7,7 +7,7 @@ The input can be:
 
 # Genetic variants list
 ### SNP rsId list:
-The file contains one rsid identifier as defined in [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/)<sup>[\[3\]](#references)</sup> on each row. The list must be ordered by chromosome and base pair (bp). The list must not have duplicates. All rsids must appear in the [human assembly GRCh37.p13](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.25/).
+The file contains one rsid identifier as defined in [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/)<sup>[\[1\]](#references)</sup> on each row. The list must be ordered by chromosome and base pair (bp). The list must not have duplicates. All rsids must appear in the [human assembly GRCh37.p13](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.25/).
 
 Command line argument: __-t snpList__
 
@@ -36,7 +36,7 @@ Example:
 
 ### Variant Call Format Specification (VCF)
 
-The input will follow the Variant Call Format Specification<sup>[\[4\]](#references)</sup> v4.3.
+The input will follow the Variant Call Format Specification<sup>[\[2\]](#references)</sup> v4.3.
 It will allow also the possibility to specify only the first 4 columns in the data section of the file: CHROM, POS, ID, REF.
 
 Whenever a value is missing, it is represented by a ".". The value for the columns CHROM, POS and REF are mandatory, only the column for ID can have missing values. The  data records do not need to be ordered by chromosome and base. The search will only take into account the Single Nucleotide Polymorphisms present in the [human assembly GRCh37.p13](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.25/).
@@ -73,7 +73,7 @@ Example:
 ~~~~
 
 # Genes
-File with a one gene name in each line. Genes follow the [HUGO gene nomenclature](https://www.genenames.org/)
+File with a one gene name in each line. Genes follow the [HUGO gene nomenclature](https://www.genenames.org/)<sup>[\[3\]](#references)</sup>
 
 Command line argument: __-t geneList__
 
@@ -136,7 +136,7 @@ The pathway search will find the candidate proteins containing each peptide. If 
 
 # Protein lists
 ### UniProt Accession list
-File with a one Uniprot Accession <sup>[\[1\]](#references)</sup> in each line.
+File with a one Uniprot Accession <sup>[\[4\]](#references)</sup> in each line.
  
 Command line argument: __-t uniprotList__
 
@@ -172,7 +172,7 @@ ENSP00000396216
 
 # Proteoforms
 
-Each line of the file corresponds to a single protein and a set of PTMs. Each PTM is specified using a modification identifier and a site, separated by ':'(semicolon). For example: "00046:133". The identifier is a 5 digit id from the Protein Modification Onthology [\[2\]](#references), which corresponds to [O-phospho-L-serine](https://www.ebi.ac.uk/ols/ontologies/mod/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMOD_00046). The site is an integer number specifying the position of the modified amino acid in the canonical protein sequence defined in Uniprot. 
+Each line of the file corresponds to a single protein and a set of PTMs. Each PTM is specified using a modification identifier and a site, separated by ':'(semicolon). For example: "00046:133". The identifier is a 5 digit id from the PSI-MOD Protein Modification Onthology <sup>[\[6\]](#references)</sup>, which corresponds to [O-phospho-L-serine](https://www.ebi.ac.uk/ols/ontologies/mod/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMOD_00046). The site is an integer number specifying the position of the modified amino acid in the canonical protein sequence defined in Uniprot. 
 
 Command line argument: __-t proteoforms__
 
@@ -229,8 +229,10 @@ P42229;MOD:00048:694
 ~~~~
 
 # References
-\[1\] [UniProt: the universal protein knowledgebase. Nucleic Acids Res. 45: D158-D169 (2017)](http://dx.doi.org/doi:10.1093/nar/gkw1099) <br>
-\[2\] [The PSI-MOD community standard for representation of protein modification data. Nature Biotechnology 26, 864 - 866 (2008)](http://www.nature.com/nbt/journal/v26/n8/full/nbt0808-864.html) <br>
-\[3\] [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/) <br>
-\[4\] [VCF v4.3](http://samtools.github.io/hts-specs/VCFv4.3.pdf)
-\[5\] [Ensembl](https://www.ensembl.org/info/genome/stable_ids/index.html)
+\[1\] [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/) <br>
+\[2\] [VCF v4.3](http://samtools.github.io/hts-specs/VCFv4.3.pdf)<br>
+\[3\] [genenames.org: the HGNC resources in 2015. Nucleic Acids Res. 2015 Jan;43(Database issue):D1079-85. doi: 10.1093/nar/gku1071.](https://www.ncbi.nlm.nih.gov/pubmed/25361968)<br>
+\[4\] [UniProt: the universal protein knowledgebase. Nucleic Acids Res. 45: D158-D169 (2017)](http://dx.doi.org/doi:10.1093/nar/gkw1099) <br>
+\[5\] [Ensembl](https://www.ensembl.org/info/genome/stable_ids/index.html)<br>
+\[6\] [The PSI-MOD community standard for representation of protein modification data. Nature Biotechnology 26, 864 - 866 (2008)](http://www.nature.com/nbt/journal/v26/n8/full/nbt0808-864.html) <br>
+
