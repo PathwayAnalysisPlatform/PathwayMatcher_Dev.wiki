@@ -1,8 +1,8 @@
 The input can be:
 * [Genetic variants](#genetic-variants-list)
 * [Genes](#genes)
-* [Peptides](#peptides), with or without post-translational modifications (PTMs).
-* [Protein](#proteins).
+* [Peptides](#peptides)
+* [Protein](#proteins)
 * [Proteoforms](#proteoforms)
 
 # Genetic variants list
@@ -73,7 +73,7 @@ Example:
 ~~~~
 
 # Genes
-File with a one gene name in each line. 
+File with a one gene name in each line. Genes follow the [HUGO gene nomenclature](https://www.genenames.org/)
 
 Command line argument: __-t geneList__
 
