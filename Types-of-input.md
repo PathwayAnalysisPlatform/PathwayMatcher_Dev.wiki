@@ -1,175 +1,9 @@
 The input can be:
-* [Protein lists](#protein-lists), with or without post-translational modifications (PTMs).
-* [Peptide lists](#peptide-lists), with or without post-translational modifications (PTMs).
 * [Genetic variants](#genetic-variants-list)
-
-# Protein lists
-### UniProt Accession list
-File with a one Uniprot Accession <sup>[\[1\]](#references)</sup> in each line.
- 
-Command line argument:
-~~~~
--t uniprotList
-~~~~
-
-Example:
-~~~~
-P00519
-P31749
-P11274
-P22681
-P22681
-P16220
-P46109
-P27361
-Q9UQC2
-~~~~
-
-### Ensembl identifier list
-File with a one Ensembl identifier <sup>[\[5\]](#references)</sup> in each line.
- 
-Command line argument:
-~~~~
--t ensemblList
-~~~~
-
-Example:
-~~~~
-ENSG00000101076
-ENSG00000106633
-ENSP00000223366
-ENSP00000312987
-ENSP00000315180
-ENSP00000379142
-ENSP00000384247
-ENSP00000396216
-~~~~
-
-### Proteoforms
-Each line of the file corresponds to a single protein and a set of PTMs. Each PTM is specified using a modification identifier and a site, separated by ':'(semicolon). For example: "00046:133". The identifier is a 5 digit id from the Protein Modification Onthology [\[2\]](#references), which corresponds to [O-phospho-L-serine](https://www.ebi.ac.uk/ols/ontologies/mod/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMOD_00046). The site is an integer number specifying the position of the modified amino acid in the canonical protein sequence defined in Uniprot. 
-
-Command line argument:
-~~~~
--t uniprotListAndModSites
-~~~~
-Each line must follow any of these formats:
-- A single protein with no modifications
-~~~~
-P00519
-~~~~
-- A protein with one PTM. The two fields are separated by a ','
-~~~~
-P16220;00046:133
-~~~~
-- A protein and a set of PTMs separated by ';'. The PTMs can be ordered randomly
-~~~~
-P62753;00000:235,00000:236,00000:240
-~~~~
-In case the PTM type is not known, the modification id used is "00000". For example: "00000:245".
-
-<br>Example:
-~~~~
-P00519;00000:245,00000:412
-P31749;00000:473,00000:308
-P11274;00000:177
-P22681;00000:774
-P22681
-P16220;00046:133
-P46109;00000:207
-P27361;00047:202,00048:204
-Q9UQC2;00000:452
-Q15759;00048:182,00047:180
-O15530;00000:241
-P62753;00000:235,00000:236,00000:240
-P12931;00048:419
-P40763;00000:705,00000:727
-P42229;00048:694
-~~~~
-* Note: It is a common use to write the identifiers of the post-transnational modifications with the prefix: "MOD:" before the five digits of the ontology term. For practical purposes we allow the user to write the identifier without the prefix, just with the five digits. In any case, the PathwayMatcher can process the PTMs using both notations:
- ~~~~
-P00519;MOD:00000:245,MOD:00000:412
-P31749;MOD:00000:473,MOD:00000:308
-P11274;MOD:00000:177
-P22681;MOD:00000:774
-P22681
-P16220;MOD:00046:133
-P46109;MOD:00000:207
-P27361;MOD:00047:202,MOD:00048:204
-Q9UQC2;MOD:00000:452
-Q15759;MOD:00048:182,MOD:00047:180
-O15530;MOD:00000:241
-P62753;MOD:00000:235,MOD:00000:236,MOD:00000:240
-P12931;MOD:00048:419
-P40763;MOD:00000:705,MOD:00000:727
-P42229;MOD:00048:694
-~~~~
-
-# Peptide lists
-### Simple list
-File with a one peptide in each line. 
-
-Command line argument:
-~~~~
--t peptideList
-~~~~
-
-Example:
-~~~~
-VGENHLVKVA
-MSDVAIVKEG
-GSPGKARPGT
-HHLSPHPPGT
-HHLSPHPPGT
-QNKTLIEELKALKDLYCHKSD
-MSSARFDSSDRSAWYMGPVSRQEAQTRLQGQRHGMFLVRDSSTCPGDYVL
-LTEYVATRWYRAPEIMLNSKGYTKSIDIWSVGCILAEMLSNRPIFPGKHYLDQLNHILGILGSPSQEDLNCIINMKARNYLQSLPSKTKVAWAKLFPKSD
-LPKPSRHNTEFRDSTYDLPRSLASHGHTKG
-EALAHAYFSQ
-SQELRPEAKN
-MKLNISFPATGCQKLIEVDD
-MGSNKSKPKDASQRRRSLEPAENVHGAGGG
-WDQVAEVLSWQFSSTTKRGLSIEQLTTLAEKLLGPGVNYSGCQITWAKFC
-CVMEYHQATGTLSAHFRNMSLKRIKRADRRGAESVTEEKF
-~~~~
-
-### Peptide List with PTM sites
-Each line of the file corresponds to a single peptide and has two fields: peptide sequence and a set of PTM sites. This is used in case we want to indicate a PTM in a specific position of the peptide, but don not know the type of modification.
-
-Command line argument:
-~~~~
--t peptideListAndSites
-~~~~
-
-Each line must follow any of these formats:
-- A protein without modifications.
-~~~~
-KDGATMKTFC
-~~~~
-- A protein with an unknown PTM at a specific site. The two fields are separated by a ','.
-~~~~
-KDGATMKTFC,7
-~~~~
-- A protein with unknown type of PTMs at specific sites separated by ';'. The sites can be ordered randomly.
-~~~~
-LTEYVATRWY,1;3
-~~~~
-Example: 
-~~~~
-KDGATMKTFC
-KDGATMKTFC,7
-QFSYSASGTA,2
-LTEYVATRWY,1;3
-QCEGEEDTEYMTPSSRPLRPLDTSQSSRACDCDQQIDSCTYEAMYNIQSQAPSITESSTFGEGNLAAAHANTGPEESENEDDGYDVPKPPVPAVLARRTL,9;40;83
-~~~~
-
-The pathway search will find the candidate proteins containing each peptide. If various peptides are related to the same protein, then all the PTM sites for the different peptides are grouped. Then results will show the proteins in substates where they contain at least one of the PTM sites.
-
-### Peptide List with PTM types and sites
-Command line argument:
-~~~~
--t peptideListAndModSites
-~~~~
-
+* [Genes](#genes)
+* [Peptides](#peptides), with or without post-translational modifications (PTMs).
+* [Protein](#proteins).
+* [Proteoforms](#proteoforms)
 
 # Genetic variants list
 ### SNP rsId list:
@@ -238,6 +72,179 @@ Example:
 20 1110696 rs6040355 A G,T 67 PASS NS=2;DP=10;AF=0.333,0.667;AA=T;DB GT:GQ:DP:HQ 1|2:21:6:23,27 2|1:2:0:18,2 2/2:35:4
 20 1230237 . T . 47 PASS NS=3;DP=13;AA=T GT:GQ:DP:HQ 0|0:54:7:56,60 0|0:48:4:51,51 0/0:61:2
 20 1234567 microsat1 GTC G,GTCT 50 PASS NS=3;DP=9;AA=G GT:GQ:DP 0/1:35:4 0/2:17:2 1/1:40:3
+~~~~
+
+# Genes
+File with a one gene name in each line. 
+
+Command line argument:
+~~~~
+-t geneList
+~~~~
+
+Example:
+~~~~
+CFTR
+TGFB1
+FCGR2A
+DCTN4
+SCNN1B
+SCNN1G
+SCNN1A
+TNFRSF1A
+CLCA4
+STX1A
+CXCL8
+~~~~
+
+# Peptides
+### Simple list
+File with a one peptide in each line. 
+
+Command line argument:
+~~~~
+-t peptideList
+~~~~
+
+Example:
+~~~~
+VGENHLVKVA
+MSDVAIVKEG
+GSPGKARPGT
+HHLSPHPPGT
+HHLSPHPPGT
+QNKTLIEELKALKDLYCHKSD
+MSSARFDSSDRSAWYMGPVSRQEAQTRLQGQRHGMFLVRDSSTCPGDYVL
+LTEYVATRWYRAPEIMLNSKGYTKSIDIWSVGCILAEMLSNRPIFPGKHYLDQLNHILGILGSPSQEDLNCIINMKARNYLQSLPSKTKVAWAKLFPKSD
+LPKPSRHNTEFRDSTYDLPRSLASHGHTKG
+EALAHAYFSQ
+SQELRPEAKN
+MKLNISFPATGCQKLIEVDD
+MGSNKSKPKDASQRRRSLEPAENVHGAGGG
+WDQVAEVLSWQFSSTTKRGLSIEQLTTLAEKLLGPGVNYSGCQITWAKFC
+CVMEYHQATGTLSAHFRNMSLKRIKRADRRGAESVTEEKF
+~~~~
+
+### Peptide List with PTM types and sites
+
+Each line of the file corresponds to a single peptide with post-translational modifications. It has two fields: peptide sequence and a set of PTMs. Each PTM with a MOD type and the site number.
+
+Command line argument:
+~~~~
+-t peptideListAndModSites
+~~~~
+
+Example: 
+~~~~
+KDGATMKTFC
+KDGATMKTFC,7
+QFSYSASGTA,2
+LTEYVATRWY,1;3
+QCEGEEDTEYMTPSSRPLRPLDTSQSSRACDCDQQIDSCTYEAMYNIQSQAPSITESSTFGEGNLAAAHANTGPEESENEDDGYDVPKPPVPAVLARRTL,9;40;83
+~~~~
+
+The pathway search will find the candidate proteins containing each peptide. If various peptides are related to the same protein, then all the PTM sites for the different peptides are grouped. Then results will show the proteins in substates where they contain at least one of the PTM sites.
+
+# Protein lists
+### UniProt Accession list
+File with a one Uniprot Accession <sup>[\[1\]](#references)</sup> in each line.
+ 
+Command line argument:
+~~~~
+-t uniprotList
+~~~~
+
+Example:
+~~~~
+P00519
+P31749
+P11274
+P22681
+P22681
+P16220
+P46109
+P27361
+Q9UQC2
+~~~~
+
+### Ensembl identifier list
+File with a one Ensembl identifier <sup>[\[5\]](#references)</sup> in each line.
+ 
+Command line argument:
+~~~~
+-t ensemblList
+~~~~
+
+Example:
+~~~~
+ENSG00000101076
+ENSG00000106633
+ENSP00000223366
+ENSP00000312987
+ENSP00000315180
+ENSP00000379142
+ENSP00000384247
+ENSP00000396216
+~~~~
+
+# Proteoforms
+
+Each line of the file corresponds to a single protein and a set of PTMs. Each PTM is specified using a modification identifier and a site, separated by ':'(semicolon). For example: "00046:133". The identifier is a 5 digit id from the Protein Modification Onthology [\[2\]](#references), which corresponds to [O-phospho-L-serine](https://www.ebi.ac.uk/ols/ontologies/mod/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMOD_00046). The site is an integer number specifying the position of the modified amino acid in the canonical protein sequence defined in Uniprot. 
+
+Command line argument:
+~~~~
+-t proteoforms
+~~~~
+Each line must follow any of these formats:
+- A single protein with no modifications
+~~~~
+P00519
+~~~~
+- A protein with one PTM. The two fields are separated by a ','
+~~~~
+P16220;00046:133
+~~~~
+- A protein and a set of PTMs separated by ';'. The PTMs can be ordered randomly
+~~~~
+P62753;00000:235,00000:236,00000:240
+~~~~
+In case the PTM type is not known, the modification id used is "00000". For example: "00000:245".
+
+<br>Example:
+~~~~
+P00519;00000:245,00000:412
+P31749;00000:473,00000:308
+P11274;00000:177
+P22681;00000:774
+P22681
+P16220;00046:133
+P46109;00000:207
+P27361;00047:202,00048:204
+Q9UQC2;00000:452
+Q15759;00048:182,00047:180
+O15530;00000:241
+P62753;00000:235,00000:236,00000:240
+P12931;00048:419
+P40763;00000:705,00000:727
+P42229;00048:694
+~~~~
+* Note: It is a common use to write the identifiers of the post-transnational modifications with the prefix: "MOD:" before the five digits of the ontology term. For practical purposes we allow the user to write the identifier without the prefix, just with the five digits. In any case, the PathwayMatcher can process the PTMs using both notations:
+ ~~~~
+P00519;MOD:00000:245,MOD:00000:412
+P31749;MOD:00000:473,MOD:00000:308
+P11274;MOD:00000:177
+P22681;MOD:00000:774
+P22681
+P16220;MOD:00046:133
+P46109;MOD:00000:207
+P27361;MOD:00047:202,MOD:00048:204
+Q9UQC2;MOD:00000:452
+Q15759;MOD:00048:182,MOD:00047:180
+O15530;MOD:00000:241
+P62753;MOD:00000:235,MOD:00000:236,MOD:00000:240
+P12931;MOD:00048:419
+P40763;MOD:00000:705,MOD:00000:727
+P42229;MOD:00048:694
 ~~~~
 
 # References
