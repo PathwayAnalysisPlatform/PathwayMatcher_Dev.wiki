@@ -41,10 +41,7 @@ It will allow also the possibility to specify only the first 4 columns in the da
 
 Whenever a value is missing, it is represented by a ".". The value for the columns CHROM, POS and REF are mandatory, only the column for ID can have missing values. The  data records do not need to be ordered by chromosome and base. The search will only take into account the Single Nucleotide Polymorphisms present in the [human assembly GRCh37.p13](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.25/).
 
-Command line argument:
-~~~~
--t vcf
-~~~~
+Command line argument: __-t vcf__
 
 Example:
 ~~~~
@@ -78,10 +75,7 @@ Example:
 # Genes
 File with a one gene name in each line. 
 
-Command line argument:
-~~~~
--t geneList
-~~~~
+Command line argument: __-t geneList__
 
 Example:
 ~~~~
@@ -102,12 +96,9 @@ CXCL8
 ### Simple list
 File with a one peptide in each line. 
 
-Command line argument:
-~~~~
--t peptideList
-~~~~
+Command line argument: __-t peptideList__
 
-Example:
+Example: 
 ~~~~
 VGENHLVKVA
 MSDVAIVKEG
@@ -130,14 +121,11 @@ CVMEYHQATGTLSAHFRNMSLKRIKRADRRGAESVTEEKF
 
 Each line of the file corresponds to a single peptide with post-translational modifications. It has two fields: peptide sequence and a set of PTMs. Each PTM with a MOD type and the site number. The site of the modification is relative to the peptide sequence coordinates and not of the full sequence protein.
 
-Command line argument:
-~~~~
--t peptideListAndModSites
-~~~~
+Command line argument: __-t peptideListAndModSites__
 
 Example: 
 ~~~~
-KDGATMKTFC
+KDGATMKTFC  
 KDGATMKTFC,MOD:00048:7
 QFSYSASGTA,MOD:00048:2
 LTEYVATRWY,MOD:031878:3,
@@ -150,10 +138,7 @@ The pathway search will find the candidate proteins containing each peptide. If 
 ### UniProt Accession list
 File with a one Uniprot Accession <sup>[\[1\]](#references)</sup> in each line.
  
-Command line argument:
-~~~~
--t uniprotList
-~~~~
+Command line argument: __-t uniprotList__
 
 Example:
 ~~~~
@@ -171,10 +156,7 @@ Q9UQC2
 ### Ensembl identifier list
 File with a one Ensembl identifier <sup>[\[5\]](#references)</sup> in each line.
  
-Command line argument:
-~~~~
--t ensemblList
-~~~~
+Command line argument: __-t ensemblList__
 
 Example:
 ~~~~
@@ -192,10 +174,8 @@ ENSP00000396216
 
 Each line of the file corresponds to a single protein and a set of PTMs. Each PTM is specified using a modification identifier and a site, separated by ':'(semicolon). For example: "00046:133". The identifier is a 5 digit id from the Protein Modification Onthology [\[2\]](#references), which corresponds to [O-phospho-L-serine](https://www.ebi.ac.uk/ols/ontologies/mod/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMOD_00046). The site is an integer number specifying the position of the modified amino acid in the canonical protein sequence defined in Uniprot. 
 
-Command line argument:
-~~~~
--t proteoforms
-~~~~
+Command line argument: __-t proteoforms__
+
 Each line must follow any of these formats:
 - A single protein with no modifications
 ~~~~
@@ -254,4 +234,3 @@ P42229;MOD:00048:694
 \[3\] [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/) <br>
 \[4\] [VCF v4.3](http://samtools.github.io/hts-specs/VCFv4.3.pdf)
 \[5\] [Ensembl](https://www.ensembl.org/info/genome/stable_ids/index.html)
-
