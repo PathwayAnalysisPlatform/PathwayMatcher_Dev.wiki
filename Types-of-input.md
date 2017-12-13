@@ -4,7 +4,7 @@ The input can be:
 * [Genetic variants](#genetic-variants-list)
 
 # Protein lists
-### Simple Protein list
+### UniProt Accession list
 File with a one Uniprot Accession <sup>[\[1\]](#references)</sup> in each line.
  
 Command line argument:
@@ -23,6 +23,26 @@ P16220
 P46109
 P27361
 Q9UQC2
+~~~~
+
+### Ensembl identifier list
+File with a one Ensembl identifier <sup>[\[5\]](#references)</sup> in each line.
+ 
+Command line argument:
+~~~~
+-t ensemblList
+~~~~
+
+Example:
+~~~~
+ENSG00000101076
+ENSG00000106633
+ENSP00000223366
+ENSP00000312987
+ENSP00000315180
+ENSP00000379142
+ENSP00000384247
+ENSP00000396216
 ~~~~
 
 ### Proteoforms
@@ -225,4 +245,5 @@ Example:
 \[2\] [The PSI-MOD community standard for representation of protein modification data. Nature Biotechnology 26, 864 - 866 (2008)](http://www.nature.com/nbt/journal/v26/n8/full/nbt0808-864.html) <br>
 \[3\] [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/) <br>
 \[4\] [VCF v4.3](http://samtools.github.io/hts-specs/VCFv4.3.pdf)
+\[5\] [Ensembl](https://www.ensembl.org/info/genome/stable_ids/index.html)
 
