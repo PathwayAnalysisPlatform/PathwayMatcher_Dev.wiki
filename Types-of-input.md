@@ -9,10 +9,7 @@ The input can be:
 ### SNP rsId list:
 The file contains one rsid identifier as defined in [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/)<sup>[\[3\]](#references)</sup> on each row. The list must be ordered by chromosome and base pair (bp). The list must not have duplicates. All rsids must appear in the [human assembly GRCh37.p13](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.25/).
 
-Command line argument:
-~~~~
--t rsidList
-~~~~
+Command line argument: __-t snpList__
 
 Example:
 ~~~~
@@ -22,8 +19,12 @@ rs566371895
 rs375798137
 ~~~~
 
-### Chromosome and base pair:
-Genetic variants can also be represented using the chromosome number and the base pair number. The input should be sorted by chromosome number and then by base pair. Example:
+### Chromosome and base pair
+Genetic variants can also be represented using the chromosome number and the base pair number. The input should be sorted by chromosome number and then by base pair. 
+
+Command line argument: __-t snpList__
+
+Example:
 ~~~~
 1 210827406
 2 14370
@@ -127,7 +128,7 @@ CVMEYHQATGTLSAHFRNMSLKRIKRADRRGAESVTEEKF
 
 ### Peptide List with PTM types and sites
 
-Each line of the file corresponds to a single peptide with post-translational modifications. It has two fields: peptide sequence and a set of PTMs. Each PTM with a MOD type and the site number.
+Each line of the file corresponds to a single peptide with post-translational modifications. It has two fields: peptide sequence and a set of PTMs. Each PTM with a MOD type and the site number. The site of the modification is relative to the peptide sequence coordinates and not of the full sequence protein.
 
 Command line argument:
 ~~~~
@@ -137,10 +138,10 @@ Command line argument:
 Example: 
 ~~~~
 KDGATMKTFC
-KDGATMKTFC,7
-QFSYSASGTA,2
-LTEYVATRWY,1;3
-QCEGEEDTEYMTPSSRPLRPLDTSQSSRACDCDQQIDSCTYEAMYNIQSQAPSITESSTFGEGNLAAAHANTGPEESENEDDGYDVPKPPVPAVLARRTL,9;40;83
+KDGATMKTFC,MOD:00048:7
+QFSYSASGTA,MOD:00048:2
+LTEYVATRWY,MOD:031878:3,
+QCEGEEDTEYMTPSSRPLRPLDTSQSSRACDCDQQIDSCTYEAMYNIQSQAPSITESSTFGEGNLAAAHANTGPEESENEDDGYDVPKPPVPAVLARRTL,MOD:00046:9;MOD:00047:40;MOD:00047:83
 ~~~~
 
 The pathway search will find the candidate proteins containing each peptide. If various peptides are related to the same protein, then all the PTM sites for the different peptides are grouped. Then results will show the proteins in substates where they contain at least one of the PTM sites.
@@ -212,38 +213,38 @@ In case the PTM type is not known, the modification id used is "00000". For exam
 
 <br>Example:
 ~~~~
-P00519;00000:245,00000:412
-P31749;00000:473,00000:308
-P11274;00000:177
-P22681;00000:774
+P00519;00046:245,00048:412
+P31749;00047:473,00047:308
+P11274;00187:177
+P22681;0098:774
 P22681
 P16220;00046:133
-P46109;00000:207
+P46109;01192:207
 P27361;00047:202,00048:204
 Q9UQC2;00000:452
 Q15759;00048:182,00047:180
-O15530;00000:241
-P62753;00000:235,00000:236,00000:240
+O15530;00048:241
+P62753;00048:235,00049:236,00126:240
 P12931;00048:419
-P40763;00000:705,00000:727
+P40763;00046:705,00046:727
 P42229;00048:694
 ~~~~
 * Note: It is a common use to write the identifiers of the post-transnational modifications with the prefix: "MOD:" before the five digits of the ontology term. For practical purposes we allow the user to write the identifier without the prefix, just with the five digits. In any case, the PathwayMatcher can process the PTMs using both notations:
  ~~~~
-P00519;MOD:00000:245,MOD:00000:412
-P31749;MOD:00000:473,MOD:00000:308
-P11274;MOD:00000:177
-P22681;MOD:00000:774
+P00519;MOD:00046:245,MOD:00048:412
+P31749;MOD:00047:473,MOD:00047:308
+P11274;MOD:00187:177
+P22681;MOD:0098:774
 P22681
 P16220;MOD:00046:133
-P46109;MOD:00000:207
+P46109;MOD:01192:207
 P27361;MOD:00047:202,MOD:00048:204
 Q9UQC2;MOD:00000:452
 Q15759;MOD:00048:182,MOD:00047:180
-O15530;MOD:00000:241
-P62753;MOD:00000:235,MOD:00000:236,MOD:00000:240
+O15530;MOD:00048:241
+P62753;MOD:00048:235,MOD:00049:236,MOD:00126:240
 P12931;MOD:00048:419
-P40763;MOD:00000:705,MOD:00000:727
+P40763;MOD:00046:705,MOD:00046:727
 P42229;MOD:00048:694
 ~~~~
 
