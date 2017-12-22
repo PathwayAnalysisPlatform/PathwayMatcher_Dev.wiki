@@ -20,7 +20,7 @@ The [examples](https://github.com/LuisFranciscoHS/PathwayMatcher/tree/master/src
 
 # Genes
 * [Cystic fibrosis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Genes/CysticFibrosis.txt)
-* [Diabetes](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/Genes/Diabetes.txt)
+* [Diabetes](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Genes/Diabetes.txt)
 * [Diabetes in the Youth](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Genes/DiabetesInYouth.txt)
 * [Huntington disease](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Genes/HuntingtonsDisease.txt)
 * [Hypoglycemia](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Genes/Hypoglycemia.txt)
@@ -33,7 +33,7 @@ The [examples](https://github.com/LuisFranciscoHS/PathwayMatcher/tree/master/src
 # Proteins
 
 * [Cystic fibrosis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Proteins/CysticFibrosis.txt)
-* [Diabetes](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/Proteins/Diabetes.txt)
+* [Diabetes](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Proteins/Diabetes.txt)
 * [Diabetes in the Youth](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Proteins/DiabetesInYouth.txt)
 * [Huntington disease](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Proteins/HuntingtonsDisease.txt)
 * [Hypoglycemia](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Proteins/Hypoglycemia.txt)
