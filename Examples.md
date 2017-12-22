@@ -9,34 +9,35 @@ We provide a set of examples for each type of omics data that can be processed b
 # Genetic Variants
 Each example is a text file with a list of single-nucleotide polymorphisms (SNP) represented with the RsId identifiers defined in [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/)<sup>[\[1\]](#references)</sup>.
 
-The [examples](https://github.com/LuisFranciscoHS/PathwayMatcher/tree/iss11/src/main/resources/input/GeneticVariants/RsId) were obtained from [DisGeNET](http://www.disgenet.org/web/DisGeNET/menu/home)<sup>[\[1\]](#references)</sup>, using the [curated variant-disease association list](http://www.disgenet.org/web/DisGeNET/menu/downloads#vdascurated).
+The [examples](https://github.com/LuisFranciscoHS/PathwayMatcher/tree/master/src/main/resources/input/GeneticVariants/RsId) were obtained from [DisGeNET](http://www.disgenet.org/web/DisGeNET/menu/home)<sup>[\[1\]](#references)</sup>, using the [curated variant-disease association list](http://www.disgenet.org/web/DisGeNET/menu/downloads#vdascurated).
 
-* [Cystic fibrosis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/GeneticVariants/RsId/CysticFibrosis.txt)
-* [Diabetes](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/GeneticVariants/RsId/Diabetes.txt)
-* [Diabetes in the Youth](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/GeneticVariants/RsId/DiabetesInYouth.txt)
-* [Huntington disease](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/GeneticVariants/RsId/HuntingtonsDisease.txt)
-* [Hypoglycemia](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/GeneticVariants/RsId/Hypoglycemia.txt)
-* [Ulcerative colitis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/GeneticVariants/RsId/UlcerativeColitis.txt)
+* [Cystic fibrosis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/GeneticVariants/RsId/CysticFibrosis.txt)
+* [Diabetes](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/GeneticVariants/RsId/Diabetes.txt)
+* [Diabetes in the Youth](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/GeneticVariants/RsId/DiabetesInYouth.txt)
+* [Huntington disease](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/GeneticVariants/RsId/HuntingtonsDisease.txt)
+* [Hypoglycemia](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/GeneticVariants/RsId/Hypoglycemia.txt)
+* [Ulcerative colitis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/GeneticVariants/RsId/UlcerativeColitis.txt)
 
 # Genes
-* [Cystic fibrosis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/Genes/CysticFibrosis.txt)
+* [Cystic fibrosis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Genes/CysticFibrosis.txt)
 * [Diabetes](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/Genes/Diabetes.txt)
-* [Diabetes in the Youth](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/Genes/DiabetesInYouth.txt)
-* [Huntington disease](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/Genes/HuntingtonsDisease.txt)
-* [Hypoglycemia](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/Genes/Hypoglycemia.txt)
-* [Ulcerative colitis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/Genes/UlcerativeColitis.txt)
+* [Diabetes in the Youth](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Genes/DiabetesInYouth.txt)
+* [Huntington disease](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Genes/HuntingtonsDisease.txt)
+* [Hypoglycemia](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Genes/Hypoglycemia.txt)
+* [Ulcerative colitis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Genes/UlcerativeColitis.txt)
 
 # Peptides
 
+* [Insulin related signaling peptides](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Peptides/insulinRelatedSignalPeptides.txt)
 
 # Proteins
 
-* [Cystic fibrosis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/Proteins/CysticFibrosis.txt)
+* [Cystic fibrosis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Proteins/CysticFibrosis.txt)
 * [Diabetes](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/Proteins/Diabetes.txt)
-* [Diabetes in the Youth](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/Proteins/DiabetesInYouth.txt)
-* [Huntington disease](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/Proteins/HuntingtonsDisease.txt)
-* [Hypoglycemia](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/Proteins/Hypoglycemia.txt)
-* [Ulcerative colitis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/iss11/src/main/resources/input/Proteins/UlcerativeColitis.txt)
+* [Diabetes in the Youth](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Proteins/DiabetesInYouth.txt)
+* [Huntington disease](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Proteins/HuntingtonsDisease.txt)
+* [Hypoglycemia](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Proteins/Hypoglycemia.txt)
+* [Ulcerative colitis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Proteins/UlcerativeColitis.txt)
 
 # Proteoforms
 
