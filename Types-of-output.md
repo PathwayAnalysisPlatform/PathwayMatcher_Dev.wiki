@@ -29,10 +29,10 @@ A csv file with the statistical analysis results of each of the hit pathways. Ea
 * __Entities P-Value__: The probability of finding that number of entities given that the selection of entities in the input would be completely random and each protein was selected independently.
 * __Significant__: If the p-Value is less than or equal to 0.05
 * __Entities FDR__: The false discovery rate
-* __# Reactions Found__: The number of reactions in the 
-* __# Reactions Total__ 
-* __Reactions Ratio__
-* __Entities Found__
-* __Reactions Found__
+* __# Reactions Found__: The number of reactions in the pathway with a participating entity of the input.
+* __# Reactions Total__: The total number of reactions in the pathway.
+* __Reactions Ratio__: The quotient of the number of reactions found divided by the total number of reactions in the pathway.
+* __Entities Found__: The UniProt accession numbers of the entities found in the pathway.
+* __Reactions Found__: The Reactome stable identifiers of the reactions with participating entities found in the pathway.
 
 
