@@ -98,21 +98,14 @@ lfhs/pathwaymatcher:v1.3
 * Open a new Docker terminal or press `Ctrl + C` to get out of that process, without killing it. 
 
 * Execute a query using the container:
-### Uniprot list
+### Proteins
 ~~~~
 docker exec pathwaymatcher_container \
      java -jar /var/lib/PathwayMatcher-1.3/PathwayMatcher-1.3.jar \
      -t uniprotList -i /home/data/uniprotList.txt \
      -o data/output.csv
 ~~~~
-### Uniprot list with sites
-~~~~
-docker exec pathwaymatcher_container \
-     java -jar /var/lib/PathwayMatcher-1.3/PathwayMatcher-1.3.jar \
-     -t uniprotListAndSites -i data/inut/uniprotListAndSites.txt \
-     -o data/output.csv
-~~~~
-### Uniprot list with PTM sites and types
+### Proteoforms
 ~~~~
 docker exec pathwaymatcher_container \
      java -jar /var/lib/PathwayMatcher-1.3/PathwayMatcher-1.3.jar \
