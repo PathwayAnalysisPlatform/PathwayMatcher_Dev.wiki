@@ -7,16 +7,20 @@ We provide a set of examples for each type of omics data that can be processed b
 * [Proteoforms](#proteoforms)
 
 # Genetic Variants
-Each example is a text file with a list of single-nucleotide polymorphisms (SNP) represented with the RsId identifiers defined in [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/)<sup>[\[1\]](#references)</sup>.
 
-The [examples](https://github.com/LuisFranciscoHS/PathwayMatcher/tree/master/src/main/resources/input/GeneticVariants/RsId) were obtained from [DisGeNET](http://www.disgenet.org/web/DisGeNET/menu/home)<sup>[\[1\]](#references)</sup>, using the [curated variant-disease association list](http://www.disgenet.org/web/DisGeNET/menu/downloads#vdascurated).
+The example datasets are lists of single-nucleotide polymorphisms (SNP) represented with the RsId identifiers defined in [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/)<sup>[\[1\]](#references)</sup>. 
 
-* [Cystic fibrosis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/GeneticVariants/RsId/CysticFibrosis.txt)
-* [Diabetes](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/GeneticVariants/RsId/Diabetes.txt)
-* [Diabetes in the Youth](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/GeneticVariants/RsId/DiabetesInYouth.txt)
-* [Huntington disease](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/GeneticVariants/RsId/HuntingtonsDisease.txt)
-* [Hypoglycemia](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/GeneticVariants/RsId/Hypoglycemia.txt)
-* [Ulcerative colitis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/GeneticVariants/RsId/UlcerativeColitis.txt)
+* The [GIANT(Genetic Investigation of ANthropometric Traits) dataset](http://portals.broadinstitute.org/collaboration/giant/index.php/Main_Page).
+
+The BMI Data Files from the Summary Statistics for Models Adjusting for Smoking Status can be downloaded [here](http://portals.broadinstitute.org/collaboration/giant/index.php/GIANT_consortium_data_files).
+
+* Other examples can be obtained from [DisGeNET](http://www.disgenet.org/web/DisGeNET/menu/home)<sup>[\[1\]](#references)</sup>, using the [curated variant-disease association list](http://www.disgenet.org/web/DisGeNET/menu/downloads#vdascurated):
+  * [Cystic fibrosis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/GeneticVariants/RsId/CysticFibrosis.txt)
+   * [Diabetes](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/GeneticVariants/RsId/Diabetes.txt)
+  * [Diabetes in the Youth](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/GeneticVariants/RsId/DiabetesInYouth.txt)
+  * [Huntington disease](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/GeneticVariants/RsId/HuntingtonsDisease.txt)
+  * [Hypoglycemia](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/GeneticVariants/RsId/Hypoglycemia.txt)
+  * [Ulcerative colitis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/GeneticVariants/RsId/UlcerativeColitis.txt)
 
 # Genes
 * [Cystic fibrosis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Genes/CysticFibrosis.txt)
@@ -38,8 +42,6 @@ The [examples](https://github.com/LuisFranciscoHS/PathwayMatcher/tree/master/src
 * [Huntington disease](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Proteins/UniProt/HuntingtonsDisease.txt)
 * [Hypoglycemia](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Proteins/UniProt/Hypoglycemia.txt)
 * [Ulcerative colitis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/Proteins/UniProt/UlcerativeColitis.txt)
-
-# Proteoforms
 
 # References
 \[1\] [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/) <br>
