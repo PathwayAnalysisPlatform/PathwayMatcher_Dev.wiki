@@ -19,22 +19,13 @@ WITH DISTINCT pe.stId AS physicalEntity,
                 tm.coordinate as coordinate, 
                 mod.identifier as type ORDER BY type, coordinate
 WITH DISTINCT 
-				physicalEntity,
-				CASE WHEN isoform IS NOT NULL THEN isoform ELSE protein END as UniProtAcc,
+	        physicalEntity,
+		CASE WHEN isoform IS NOT NULL THEN isoform ELSE protein END as UniProtAcc,
                 COLLECT(CASE WHEN coordinate IS NOT NULL THEN coordinate ELSE "null" END + ":" + type) AS ptms
 RETURN DISTINCT UniProtAcc, ptms
 ORDER BY UniProtAcc
 ~~~~
-Proteoforms with start and end coordinates:
-~~~~
-MATCH (pe:PhysicalEntity)-[:referenceEntity]->(re:ReferenceEntity) 
-WHERE pe.speciesName = "Homo sapiens" AND re.databaseName = "UniProt" 
-WITH DISTINCT pe, re OPTIONAL MATCH (pe)-[:hasModifiedResidue]->(tm:TranslationalModification)-[:psiMod]->(mod:PsiMod) 
-WITH DISTINCT pe, (CASE WHEN size(re.variantIdentifier) > 0 THEN re.variantIdentifier ELSE re.identifier END) as proteinAccession, tm.coordinate as coordinate, mod.identifier as type ORDER BY type, coordinate 
-WITH DISTINCT pe, proteinAccession, COLLECT(type + ":" + CASE WHEN coordinate IS NOT NULL THEN coordinate ELSE "null" END) AS ptms 
-RETURN DISTINCT proteinAccession,
-(CASE WHEN pe.startCoordinate IS NOT NULL AND pe.startCoordinate <> -1 THEN pe.startCoordinate ELSE "null" END) as startCoordinate, (CASE WHEN pe.endCoordinate IS NOT NULL AND pe.endCoordinate <> -1 THEN pe.endCoordinate ELSE "null" END) as endCoordinate, ptms ORDER BY proteinAccession, startCoordinate, endCoordinate
-~~~~
+
 ## Gene variants
 Variants from the [human assembly GRCh37.p13](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.25/).
 
