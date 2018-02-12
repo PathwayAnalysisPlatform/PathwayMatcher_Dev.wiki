@@ -10,7 +10,6 @@ ORDER by proteinAccession
 ## Proteoforms
 The list of all annotated proteoforms in Reactome. Query for Neo4j:
 ~~~~
-## Proteoforms
 MATCH (pe:PhysicalEntity{speciesName:'Homo sapiens'})-[:referenceEntity]->(re:ReferenceEntity{databaseName:'UniProt'})
 WITH DISTINCT pe, re
 OPTIONAL MATCH (pe)-[:hasModifiedResidue]->(tm:TranslationalModification)-[:psiMod]->(mod:PsiMod)
@@ -19,10 +18,13 @@ WITH DISTINCT pe.stId AS physicalEntity,
                 re.variantIdentifier AS isoform,
                 tm.coordinate as coordinate, 
                 mod.identifier as type ORDER BY type, coordinate
-RETURN DISTINCT CASE WHEN isoform IS NOT NULL THEN isoform ELSE protein END as UniProtAcc,
+WITH DISTINCT 
+				physicalEntity,
+				CASE WHEN isoform IS NOT NULL THEN isoform ELSE protein END as UniProtAcc,
                 COLLECT(CASE WHEN coordinate IS NOT NULL THEN coordinate ELSE "null" END + ":" + type) AS ptms
-                ORDER BY UniProtAcc
- ~~~~
+RETURN DISTINCT UniProtAcc, ptms
+ORDER BY UniProtAcc
+~~~~
 Proteoforms with start and end coordinates:
 ~~~~
 MATCH (pe:PhysicalEntity)-[:referenceEntity]->(re:ReferenceEntity) 
