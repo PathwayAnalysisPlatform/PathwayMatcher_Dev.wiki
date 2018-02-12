@@ -20,8 +20,6 @@
 
 ### [**Additional Tools**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Tools)
 
-### [**Reactome statistics**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Reactome-statistics)
-
 ### [**License**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/License)
 
 ### [**Acknowledgements**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Acknowledgements)
