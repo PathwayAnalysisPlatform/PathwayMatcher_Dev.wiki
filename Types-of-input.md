@@ -9,7 +9,7 @@ The input can be:
 ### SNP rsId list:
 The file contains one rsid identifier as defined in [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/)<sup>[\[1\]](#references)</sup> on each row. The list must be ordered by chromosome and base pair (bp). The list must not have duplicates. All rsids must appear in the [human assembly GRCh37.p13](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.25/).
 
-Command line argument: __-t snpList__
+Command line argument: __-t rsids__
 
 Example:
 ~~~~
@@ -22,7 +22,7 @@ rs375798137
 ### Chromosome and base pair
 Genetic variants can also be represented using the chromosome number and the base pair number. The input should be sorted by chromosome number and then by base pair. 
 
-Command line argument: __-t snpList__
+Command line argument: __-t chrbp__
 
 Example:
 ~~~~
@@ -75,7 +75,7 @@ Example:
 # Genes
 File with a one gene name in each line. Genes follow the [HUGO gene nomenclature](https://www.genenames.org/)<sup>[\[3\]](#references)</sup>
 
-Command line argument: __-t geneList__
+Command line argument: __-t genes__
 
 Example:
 ~~~~
@@ -96,7 +96,7 @@ CXCL8
 ### Simple list
 File with a one peptide in each line. 
 
-Command line argument: __-t peptideList__
+Command line argument: __-t peptides__
 
 Example: 
 ~~~~
@@ -121,7 +121,7 @@ CVMEYHQATGTLSAHFRNMSLKRIKRADRRGAESVTEEKF
 
 Each line of the file corresponds to a single peptide with post-translational modifications. It has two fields: peptide sequence and a set of PTMs. Each PTM with a MOD type and the site number. The site of the modification is relative to the peptide sequence coordinates and not of the full sequence protein.
 
-Command line argument: __-t peptideListAndModSites__
+Command line argument: __-t ,modifiedpeptides__
 
 Example: 
 ~~~~
@@ -138,7 +138,7 @@ The pathway search will find the candidate proteins containing each peptide. If 
 ### UniProt Accession list
 File with a one Uniprot Accession <sup>[\[4\]](#references)</sup> in each line.
  
-Command line argument: __-t uniprotList__
+Command line argument: __-t uniprot__
 
 Example:
 ~~~~
@@ -156,7 +156,7 @@ Q9UQC2
 ### Ensembl identifier list
 File with a one Ensembl identifier <sup>[\[5\]](#references)</sup> in each line.
  
-Command line argument: __-t ensemblList__
+Command line argument: __-t ensembl__
 
 Example:
 ~~~~
@@ -174,7 +174,7 @@ ENSP00000396216
 
 Each line of the file corresponds to a single protein and a set of PTMs. Each PTM is specified using a modification identifier and a site, separated by ':'(semicolon). For example: "00046:133". The identifier is a 5 digit id from the PSI-MOD Protein Modification Onthology <sup>[\[6\]](#references)</sup>, which corresponds to [O-phospho-L-serine](https://www.ebi.ac.uk/ols/ontologies/mod/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMOD_00046). The site is an integer number specifying the position of the modified amino acid in the canonical protein sequence defined in Uniprot. 
 
-Command line argument: __-t proteoforms__
+Command line argument: __-t proteoform__
 
 Each line must follow any of these formats:
 - A single protein with no modifications
