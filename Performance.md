@@ -1,5 +1,15 @@
 PathwayMatcher was benchmarked against different reference datasets covering multiple types of omics data.
 
+# Response time
+
+![](https://raw.githubusercontent.com/mvaudel/tutorials/master/Visualization/data_visualization_files/figure-markdown_github/chicken_box_plot_median_2-1.png)
+
+Response time of PathwayMatcher using (A) proteins in blue, (B) proteoforms in green, (C) peptides in yellow, and (D) genetic variants in red. Response time in minutes is plotted against query size. Mean is displayed as solid line and 95% range as ribbon.
+
+---
+
+# Datasets
+
 ## Proteins
 * The [Human protein set](http://www.uniprot.org/uniprot/?query=*&fil=organism%3A%22Homo+sapiens+%28Human%29+%5B9606%5D%22+AND+reviewed%3Ayes) from Uniprot/Swiss-Prot which are manually annotated and reviewed (release 2017_10).
 * The list of all annotated proteins in Reactome version 62
@@ -43,9 +53,3 @@ In total there are 333,784 non-redundant peptides in the reference list used for
 
 ## Genetic Variants
 Variants from the [human assembly GRCh37.p13](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.25/).
-
-## Response time
-
-![](https://raw.githubusercontent.com/mvaudel/tutorials/master/Visualization/data_visualization_files/figure-markdown_github/chicken_box_plot_median_2-1.png)
-
-Response time of PathwayMatcher using (A) proteins in blue, (B) proteoforms in green, (C) peptides in yellow, and (D) genetic variants in red. Response time in minutes is plotted against query size. Mean is displayed as solid line and 95% range as ribbon.
