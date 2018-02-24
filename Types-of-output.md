@@ -1,4 +1,4 @@
-The output of PathwayMatcher is composed of two files, the Reaction and Pathway search result and the over representation analysis analysis of the relevant pathways.
+The output of PathwayMatcher is composed of two files, the Reaction and Pathway search result and the over representation analysis of the pathways matched.
 
 # Search
 
@@ -18,7 +18,7 @@ For the Genes, Genetic variants, Ensembl and proteoforms an extra column is adde
 * __RSID__
 * __Proteoform__: The set of post-translational modifications with their PSI-MOD type and coordinate.
 
-In case the command line argument "-tlp" is not set, then the last two columns about top level pathways are not shown.
+In case the command line argument "-tlp" is not used, then the last two columns about top level pathways are not shown.
 
 # Analysis
 
