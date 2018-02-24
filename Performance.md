@@ -1,4 +1,4 @@
-PathwayMatcher was benchmarked against different reference datasets.
+PathwayMatcher was benchmarked against different reference datasets covering multiple types of omics data.
 
 ## Proteins
 * The [Human protein set](http://www.uniprot.org/uniprot/?query=*&fil=organism%3A%22Homo+sapiens+%28Human%29+%5B9606%5D%22+AND+reviewed%3Ayes) from Uniprot/Swiss-Prot which are manually annotated and reviewed (release 2017_10).
