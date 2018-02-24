@@ -16,13 +16,13 @@
 
 ***
 
-### [Reference datasets](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Performance)
+### [Performance](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Performance)
 
 ### [Examples](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Examples)
 
 ***
 
-### [**Additional Tools**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Tools)
+### [**Utils**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Tools)
 
 ### [**License**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/License)
 
