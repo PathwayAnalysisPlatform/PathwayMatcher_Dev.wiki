@@ -1,4 +1,4 @@
-PathwayMatcher is a java standalone application that interacts with the Reactome graph database<sup>[\[1\]](#references)</sup>. PathwayMatcher can be used on a locally installed Neo4j<sup>[\[3\]](#references)</sup> Reactome database or as an executable Docker container<sup>[\[2\]](#references)</sup> with the Reactome database embedded.
+PathwayMatcher is a java standalone application that interacts with the Reactome graph database<sup>[\[1\]](#references)</sup>. PathwayMatcher can be used on a locally installed Neo4j<sup>[\[3\]](#references)</sup> Reactome database or using our Docker container<sup>[\[2\]](#references)</sup> with the Reactome database embedded.
 
 # Docker Container
 
