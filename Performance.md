@@ -1,3 +1,4 @@
+PathwayMatcher was benchmarked against different reference datasets.
 
 ## Proteins
 * The [Human protein set](http://www.uniprot.org/uniprot/?query=*&fil=organism%3A%22Homo+sapiens+%28Human%29+%5B9606%5D%22+AND+reviewed%3Ayes) from Uniprot/Swiss-Prot which are manually annotated and reviewed (release 2017_10).
@@ -8,6 +9,7 @@ WHERE pe.speciesName = "Homo sapiens" AND re.databaseName = "UniProt"
 RETURN DISTINCT (CASE WHEN size(re.variantIdentifier) > 0 THEN re.variantIdentifier ELSE re.identifier END) as proteinAccession
 ORDER by proteinAccession
 ~~~~
+
 ## Proteoforms
 The list of all annotated proteoforms in Reactome. Query for Neo4j:
 ~~~~
@@ -27,7 +29,7 @@ RETURN DISTINCT UniProtAcc, ptms
 ORDER BY UniProtAcc
 ~~~~
 
-## Gene variants
+## Genetic Variants
 Variants from the [human assembly GRCh37.p13](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.25/).
 
 ## Peptides
