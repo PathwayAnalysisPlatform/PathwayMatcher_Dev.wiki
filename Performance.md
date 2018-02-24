@@ -1,4 +1,4 @@
-*PathwayMatcher* was benchmarked against different reference datasets covering multiple types of omics data.
+__PathwayMatcher__ was benchmarked against different reference datasets covering multiple types of omics data.
 
 ## Response time
 
