@@ -2,11 +2,9 @@ PathwayMatcher was benchmarked against different reference datasets covering mul
 
 ## Response time
 
-![](https://raw.githubusercontent.com/mvaudel/tutorials/master/Visualization/data_visualization_files/figure-markdown_github/chicken_box_plot_median_2-1.png)
+![](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/docs/plots/PerformanceAll_v3.png)
 
 Response time of PathwayMatcher using (A) proteins in blue, (B) proteoforms in green, (C) peptides in yellow, and (D) genetic variants in red. Response time in minutes is plotted against query size. Mean is displayed as solid line and 95% range as ribbon.
-
----
 
 ## Datasets
 
