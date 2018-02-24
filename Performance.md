@@ -2,7 +2,7 @@ __PathwayMatcher__ was benchmarked against different reference datasets covering
 
 ## Response time
 
-![](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/docs/plots/PerformanceAll_v3.png)
+![](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/docs/wiki/PerformanceAll_v3.png)
 
 Response time of PathwayMatcher using (A) proteins in blue, (B) proteoforms in green, (C) peptides in yellow, and (D) genetic variants in red. Response time in minutes is plotted against query size. Mean is displayed as solid line and 95% range as ribbon.
 
