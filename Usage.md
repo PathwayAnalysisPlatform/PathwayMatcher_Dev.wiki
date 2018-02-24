@@ -75,7 +75,7 @@ java -jar PathwayMatcher-1.3.jar -t rsid -i rs531692 -v ./vep_tables/ -o ./outpu
 java -jar PathwayMatcher-1.3.jar -t rsidList -i ./snpList.txt -v <path/> -o ./output.csv
 ~~~~
 
-# Docker container
+# Docker Container
 
 * Extract [reactome.graphdb.tgz](http://reactome.org/pages/documentation/developer-guide/graph-database/) to a directory structure: `<some_path>/data/databases/`.
 * Rename the folder `data/databases/reactome.graphdb.61` to `data/databases/graph.db`.
