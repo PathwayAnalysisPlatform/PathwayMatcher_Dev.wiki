@@ -29,9 +29,6 @@ RETURN DISTINCT UniProtAcc, ptms
 ORDER BY UniProtAcc
 ~~~~
 
-## Genetic Variants
-Variants from the [human assembly GRCh37.p13](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.25/).
-
 ## Peptides
 
 * Proteotypic Peptide Set from [ProteomeTools](http://www.proteometools.org/index.php?id=49) available available from the ProteomeXchange Consortium via the PRIDE repository [PXD004732, release date 01/23/2017](http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD004732).  It includes 139,797 non-redundant peptides.
@@ -43,3 +40,12 @@ Each compressed file contains a text file _peptides.txt_ with a list of peptides
 The utility class used to gather the peptides from all the files is _no.uib.pathwaymatcher.tools.ProteomeTools_PTPListExtractor_. You need to download all the files locally and specify the location in the class.
 
 In total there are 333,784 non-redundant peptides in the reference list used for sampling.
+
+## Genetic Variants
+Variants from the [human assembly GRCh37.p13](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.25/).
+
+## Response time
+
+![](https://raw.githubusercontent.com/mvaudel/tutorials/master/Visualization/data_visualization_files/figure-markdown_github/chicken_box_plot_median_2-1.png)
+
+Response time of PathwayMatcher using (A) proteins in blue, (B) proteoforms in green, (C) peptides in yellow, and (D) genetic variants in red. Response time in minutes is plotted against query size. Mean is displayed as solid line and 95% range as ribbon.
