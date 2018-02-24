@@ -2,10 +2,10 @@ The input can be:
 * [Genetic variants](#genetic-variants-list)
 * [Genes](#genes)
 * [Peptides](#peptides)
-* [Protein](#proteins)
+* [Proteins](#proteins)
 * [Proteoforms](#proteoforms)
 
-# Genetic variants list
+# Genetic Variants
 ### SNP rsId list:
 The file contains one rsid identifier as defined in [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/)<sup>[\[1\]](#references)</sup> on each row. The list must be ordered by chromosome and base pair (bp). The list must not have duplicates. All rsids must appear in the [human assembly GRCh37.p13](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.25/).
 
@@ -20,7 +20,7 @@ rs375798137
 ~~~~
 
 ### Chromosome and base pair
-Genetic variants can also be represented using the chromosome number and the base pair number. The input should be sorted by chromosome number and then by base pair. 
+Genetic variants can also be represented using the chromosome and the base pair numbers. The input should be sorted by chromosome number and then by base pair. 
 
 Command line argument: __-t chrbp__
 
@@ -36,8 +36,8 @@ Example:
 
 ### Variant Call Format Specification (VCF)
 
-The input will follow the Variant Call Format Specification<sup>[\[2\]](#references)</sup> v4.3.
-It will allow also the possibility to specify only the first 4 columns in the data section of the file: CHROM, POS, ID, REF.
+The input follows the Variant Call Format Specification<sup>[\[2\]](#references)</sup> v4.3.
+It also allows the possibility to specify only the first 4 columns in the data section of the file: CHROM, POS, ID, REF.
 
 Whenever a value is missing, it is represented by a ".". The value for the columns CHROM, POS and REF are mandatory, only the column for ID can have missing values. The  data records do not need to be ordered by chromosome and base. The search will only take into account the Single Nucleotide Polymorphisms present in the [human assembly GRCh37.p13](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.25/).
 
@@ -94,7 +94,7 @@ CXCL8
 
 # Peptides
 ### Simple list
-File with a one peptide in each line. 
+File with a one peptide sequence in each line. 
 
 Command line argument: __-t peptides__
 
@@ -119,7 +119,7 @@ CVMEYHQATGTLSAHFRNMSLKRIKRADRRGAESVTEEKF
 
 ### Peptide List with PTM types and sites
 
-Each line of the file corresponds to a single peptide with post-translational modifications. It has two fields: peptide sequence and a set of PTMs. Each PTM with a MOD type and the site number. The site of the modification is relative to the peptide sequence coordinates and not of the full sequence protein.
+Each line of the file corresponds to a single peptide with post-translational modifications. It has two fields: peptide sequence and a set of PTMs. Each PTM with a MOD type and the site number. The site of the modification is relative to the peptide sequence coordinates base 1.
 
 Command line argument: __-t ,modifiedpeptides__
 
@@ -132,7 +132,7 @@ LTEYVATRWY,MOD:031878:3,
 QCEGEEDTEYMTPSSRPLRPLDTSQSSRACDCDQQIDSCTYEAMYNIQSQAPSITESSTFGEGNLAAAHANTGPEESENEDDGYDVPKPPVPAVLARRTL,MOD:00046:9;MOD:00047:40;MOD:00047:83
 ~~~~
 
-The pathway search will find the candidate proteins containing each peptide. If various peptides are related to the same protein, then all the PTM sites for the different peptides are grouped. Then results will show the proteins in substates where they contain at least one of the PTM sites.
+The pathway search finds the candidate proteins containing each peptide. If various peptides are related to the same protein, then all the PTM sites for the different peptides are grouped. Then results show the proteins in substates where they contain at least one of the PTM sites.
 
 # Protein lists
 ### UniProt Accession list
@@ -172,7 +172,7 @@ ENSP00000396216
 
 # Proteoforms
 
-Each line of the file corresponds to a single protein and a set of PTMs. Each PTM is specified using a modification identifier and a site, separated by ':'(semicolon). For example: "00046:133". The identifier is a 5 digit id from the PSI-MOD Protein Modification Onthology <sup>[\[6\]](#references)</sup>, which corresponds to [O-phospho-L-serine](https://www.ebi.ac.uk/ols/ontologies/mod/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMOD_00046). The site is an integer number specifying the position of the modified amino acid in the canonical protein sequence defined in Uniprot. 
+Each line of the file corresponds to a single protein and a set of PTMs. Each PTM is specified using a modification identifier and a site, separated by ':'(semicolon). For example: "00046:133". The identifier is a 5 digit id from the PSI-MOD Protein Modification Onthology <sup>[\[6\]](#references)</sup>, [O-phospho-L-serine](https://www.ebi.ac.uk/ols/ontologies/mod/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMOD_00046) in the example. The site is a number specifying the position of the modified amino acid on the canonical protein sequence as defined by Uniprot. 
 
 Command line argument: __-t proteoform__
 
@@ -209,7 +209,7 @@ P12931;00048:419
 P40763;00046:705,00046:727
 P42229;00048:694
 ~~~~
-* Note: It is a common use to write the identifiers of the post-transnational modifications with the prefix: "MOD:" before the five digits of the ontology term. For practical purposes we allow the user to write the identifier without the prefix, just with the five digits. In any case, the PathwayMatcher can process the PTMs using both notations:
+* Note: It is a common use to write the identifiers of the post-transnational modifications with the prefix: "MOD:" before the five digits of the ontology term. For practical purposes we allow the user to write the identifier without the prefix, just with the five digits. PathwayMatcher supports both notations:
  ~~~~
 P00519;MOD:00046:245,MOD:00048:412
 P31749;MOD:00047:473,MOD:00047:308
