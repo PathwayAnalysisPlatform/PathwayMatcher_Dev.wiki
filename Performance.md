@@ -10,7 +10,7 @@ Response time of PathwayMatcher using (A) proteins in blue, (B) proteoforms in g
 
 ## Datasets
 
-## Proteins
+### Proteins
 * The [Human protein set](http://www.uniprot.org/uniprot/?query=*&fil=organism%3A%22Homo+sapiens+%28Human%29+%5B9606%5D%22+AND+reviewed%3Ayes) from Uniprot/Swiss-Prot which are manually annotated and reviewed (release 2017_10).
 * The list of all annotated proteins in Reactome version 62
 ~~~~
@@ -20,7 +20,7 @@ RETURN DISTINCT (CASE WHEN size(re.variantIdentifier) > 0 THEN re.variantIdentif
 ORDER by proteinAccession
 ~~~~
 
-## Proteoforms
+### Proteoforms
 The list of all annotated proteoforms in Reactome. Query for Neo4j:
 ~~~~
 MATCH (pe:PhysicalEntity{speciesName:'Homo sapiens'})-[:referenceEntity]->(re:ReferenceEntity{databaseName:'UniProt'})
@@ -39,7 +39,7 @@ RETURN DISTINCT UniProtAcc, ptms
 ORDER BY UniProtAcc
 ~~~~
 
-## Peptides
+### Peptides
 
 * Proteotypic Peptide Set from [ProteomeTools](http://www.proteometools.org/index.php?id=49) available available from the ProteomeXchange Consortium via the PRIDE repository [PXD004732, release date 01/23/2017](http://proteomecentral.proteomexchange.org/cgi/GetDataset?ID=PXD004732).  It includes 139,797 non-redundant peptides.
 
@@ -51,5 +51,5 @@ The utility class used to gather the peptides from all the files is _no.uib.path
 
 In total there are 333,784 non-redundant peptides in the reference list used for sampling.
 
-## Genetic Variants
+### Genetic Variants
 Variants from the [human assembly GRCh37.p13](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.25/).
