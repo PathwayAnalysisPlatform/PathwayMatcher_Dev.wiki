@@ -1,16 +1,8 @@
 # PathwayMatcher
 
-**PathwayMatcher** is a standalone tool to query the [Reactome](http://www.reactome.org/) database. Its advanced mapping functions allow query using lists of variants from genomics datasets and lists of peptides including post-translational modifications from proteomics datasets. Importantly, PathwayMatcher maps experimental data to the functional database in an exhaustive and unbiased fashion, it does not compute any pathway analyses, filtering, or statistics.
+**PathwayMatcher** is a standalone command line tool to match human biomedical data data to pathways. Its advanced mapping functions allow matching multiple types of omics data to the [Reactome](http://www.reactome.org/) database: lists of genetic variants, gene or protein identifiers, and lists of peptides including post-translational modifications. 
 
-### [**Installation**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Installation)
-
-### [Types of input](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Types-of-input)
-
-### [Types of output](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Types-of-output)
-
-### [**How to run**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/How-to-use)
-
-### [Configuration](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Configuration)
+Please note that PathwayMatcher maps the experimental data to pathways in an exhaustive and unbiased fashion, without filtering, statistics, or biological inference. It is up to the user to interpret the results using the systems biology method that best suits the experiment and biomedical context.
 
 
 
