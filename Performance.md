@@ -12,7 +12,7 @@ In all cases, response time increases with query size until reaching a plateau i
 
 ### Proteins
 * The [Human protein set](http://www.uniprot.org/uniprot/?query=*&fil=organism%3A%22Homo+sapiens+%28Human%29+%5B9606%5D%22+AND+reviewed%3Ayes) from Uniprot/Swiss-Prot which are manually annotated and reviewed (release 2017_10).
-* The list of all annotated proteins in Reactome version 62
+* The list of all annotated proteins in Reactome version 63
 ~~~~
 MATCH (pe:PhysicalEntity)-[:referenceEntity]->(re:ReferenceEntity)
 WHERE pe.speciesName = "Homo sapiens" AND re.databaseName = "UniProt"
