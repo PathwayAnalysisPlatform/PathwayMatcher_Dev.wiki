@@ -1,12 +1,12 @@
 PathwayMatcher can be used in two ways:
-* [Standalone application](#standalone-application)
-* [Docker container](#docker-container)
+* [Local Installation](#local-installation) - when an instance of the Neo4j Reactome database is installed.
+* [Docker container](#docker-container) - using our container with embedded database.
 
-# Standalone application
+# Local Installation
 
 * Start Neo4j with the Reactome database loaded.
 * Open a command prompt located in the folder that contains the "PathwayQuery-X.X.jar" file.
-* (optionally) Create a file called "config.txt" in the same folder, and set the desired values for the configuration parameters. If the configuration file is not found, then the default values of the configuration will be used.
+* (optional) Create a file called "config.txt" in the same folder, and set the desired values for the configuration parameters. If the configuration file is not found, then the default values of the configuration will be used.
 * Create a file with the input in the same folder as the executable ".jar" file. Or specify the path to the input file configuration file: 
 ~~~~
 inputListFile=./path/to/input/file.txt
@@ -21,7 +21,7 @@ Example 2:
 java -jar PathwayMatcher-1.3.jar -c ../conf.txt
 ~~~~
 
-For the congfiguration options check the [Configuration page](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Configuration).
+For the configuration options check the [Configuration page](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Configuration).
 
 ### Uniprot list
 ~~~~
@@ -91,9 +91,9 @@ docker run \
 lfhs/pathwaymatcher:v1.3
 ~~~~
 
-* Note that `<some_path>/data/databases/`, `<input_directory>` and `<logs_directory>` are absolute paths. Normally they start: `/c/Users/Username/...`.
+* Note that `<some_path>/data/databases/`, `<input_directory>` and `<logs_directory>` are absolute paths.
 
-* When you see the message "Remote interface available at http://localhost:7474/", the Neo4j will be ready to process queries. 
+* When you see the message "Remote interface available at http://localhost:7474/", the Neo4j is ready to process queries. 
 
 * Open a new Docker terminal or press `Ctrl + C` to get out of that process, without killing it. 
 
