@@ -22,7 +22,7 @@
 
 ***
 
-### [**Utils**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Tools)
+### [**Utils**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Utils)
 
 ### [**License**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/License)
 
