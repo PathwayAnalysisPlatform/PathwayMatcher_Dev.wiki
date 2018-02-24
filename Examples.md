@@ -8,11 +8,10 @@ We provide a set of examples for each type of omics data that can be processed b
 
 # Genetic Variants
 
-The example datasets are lists of single-nucleotide polymorphisms (SNP) represented with the RsId identifiers defined in [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/)<sup>[\[1\]](#references)</sup>. 
+Single-nucleotide polymorphisms (SNP) represented with the RsId identifiers defined in [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/)<sup>[\[1\]](#references)</sup> were obtained from the [GIANT (Genetic Investigation of ANthropometric Traits)](http://portals.broadinstitute.org/collaboration/giant/index.php/Main_Page) consortium. BMI Data association results for Models Adjusting for Smoking Status as obtained [here](http://portals.broadinstitute.org/collaboration/giant/index.php/GIANT_consortium_data_files) were downloaded and matched to pathways using __PathwayMatcher__. The results allows categorizing variants at the exome wide scale according to possible effects in pathways. 
 
-* The [GIANT(Genetic Investigation of ANthropometric Traits) dataset](http://portals.broadinstitute.org/collaboration/giant/index.php/Main_Page).
-
-The BMI Data Files from the Summary Statistics for Models Adjusting for Smoking Status can be downloaded [here](http://portals.broadinstitute.org/collaboration/giant/index.php/GIANT_consortium_data_files).
+![](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/docs/wiki/mhs.gif)
+*Manhattan plot of the association results with the markers matched to a specific pathway in blue.*
 
 * Other examples can be obtained from [DisGeNET](http://www.disgenet.org/web/DisGeNET/menu/home)<sup>[\[1\]](#references)</sup>, using the [curated variant-disease association list](http://www.disgenet.org/web/DisGeNET/menu/downloads#vdascurated):
   * [Cystic fibrosis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/src/main/resources/input/GeneticVariants/RsId/CysticFibrosis.txt)
