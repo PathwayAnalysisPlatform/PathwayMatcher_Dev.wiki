@@ -1,13 +1,11 @@
 PathwayMatcher can be used in two ways:
-* [Local Installation](#local-installation) - when an instance of the Neo4j Reactome database is installed.
+* [Executable JAR](#executable-jar) - using the java command line program.
 * [Docker container](#docker-container) - using our container with embedded database.
 
-# Local Installation
+# Executable JAR
 
-* Start Neo4j with the Reactome database loaded.
 * Open a command prompt located in the folder that contains the "PathwayQuery-X.X.jar" file.
-* (optional) Create a file called "config.txt" in the same folder, and set the desired values for the configuration parameters. If the configuration file is not found, then the default values of the configuration will be used.
-* Create a file with the input in the same folder as the executable ".jar" file. Or specify the path to the input file configuration file: 
+* Create a file with the input. Or specify the path to the input file configuration file: 
 ~~~~
 inputListFile=./path/to/input/file.txt
 ~~~~
