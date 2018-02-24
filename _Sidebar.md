@@ -4,7 +4,7 @@
 
 ### [**Installation**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Installation)
 
-### [**Usage**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/How-to-use)
+### [**Usage**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Usage)
 
 ### [Configuration](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Configuration)
 
@@ -16,7 +16,7 @@
 
 ***
 
-### [Reference datasets](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Reference-datasets)
+### [Reference datasets](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Performance)
 
 ### [Examples](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Examples)
 
