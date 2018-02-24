@@ -8,7 +8,7 @@
 
 ### [Types of output](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Types-of-output)
 
-### [**How to run**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/How-to-use)
+### [**Usage**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/How-to-use)
 
 ### [Configuration](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Configuration)
 
