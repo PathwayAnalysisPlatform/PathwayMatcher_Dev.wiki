@@ -20,7 +20,7 @@ It is therefore possible to inspect association results focusing on specific top
 The multiple levels of the pathway database allow zooming in on specific functions and reactions.
 
 ![](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/docs/wiki/mh.png)
-*Manhattan plot of the association results with markers possibly affecting the __Signal Transduction__ pathway in blue and within this top level pathway, markers possibly affecting __cAMP signalling__ in red.
+*Manhattan plot of the association results with markers possibly affecting the __Signal Transduction__ pathway in blue and within this top level pathway, markers possibly affecting __cAMP signalling__ in red.*
 
 * The illustrations can be reproduced using the *BMI* dataset below. Other examples are available as obtained from [DisGeNET](http://www.disgenet.org/web/DisGeNET/menu/home)<sup>[\[1\]](#references)</sup>, using the [curated variant-disease association list](http://www.disgenet.org/web/DisGeNET/menu/downloads#vdascurated):
   * [BMI](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/resources/input/GeneticVariants/RsId/CysticFibrosis.txt)
