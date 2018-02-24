@@ -1,6 +1,6 @@
 PathwayMatcher was benchmarked against different reference datasets covering multiple types of omics data.
 
-# Response time
+## Response time
 
 ![](https://raw.githubusercontent.com/mvaudel/tutorials/master/Visualization/data_visualization_files/figure-markdown_github/chicken_box_plot_median_2-1.png)
 
@@ -8,7 +8,7 @@ Response time of PathwayMatcher using (A) proteins in blue, (B) proteoforms in g
 
 ---
 
-# Datasets
+## Datasets
 
 ## Proteins
 * The [Human protein set](http://www.uniprot.org/uniprot/?query=*&fil=organism%3A%22Homo+sapiens+%28Human%29+%5B9606%5D%22+AND+reviewed%3Ayes) from Uniprot/Swiss-Prot which are manually annotated and reviewed (release 2017_10).
