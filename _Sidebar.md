@@ -10,9 +10,9 @@
 
 ***
 
-### [Input](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Types-of-input)
+### [Input](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Input)
 
-### [Output](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Types-of-output)
+### [Output](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Output)
 
 ***
 
