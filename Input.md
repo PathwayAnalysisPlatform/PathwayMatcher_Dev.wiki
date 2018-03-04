@@ -134,7 +134,7 @@ QCEGEEDTEYMTPSSRPLRPLDTSQSSRACDCDQQIDSCTYEAMYNIQSQAPSITESSTFGEGNLAAAHANTGPEESENE
 
 The pathway search finds the candidate proteins containing each peptide. If various peptides are related to the same protein, then all the PTM sites for the different peptides are grouped. Then results show the proteins in substates where they contain at least one of the PTM sites.
 
-# Protein lists
+# Proteins
 ### UniProt Accession list
 File with a one Uniprot Accession <sup>[\[4\]](#references)</sup> in each line.
  
