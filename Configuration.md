@@ -41,3 +41,4 @@ If the configuration arguments for the PathwayMatcher are not specified in the c
 | --- | --- |
 | `-r,--range` | 0 |
 | `-tlp,--showTopLevelPathways` | False |
+| `-m,--matchType` | SUPERSET |
