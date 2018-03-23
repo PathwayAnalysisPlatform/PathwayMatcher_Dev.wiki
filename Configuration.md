@@ -4,12 +4,12 @@ It is possible to customize the functions of PathwayMatcher using command line a
 
 | Argument | Description | Required
 | --- | --- | -- |
-| `-t,--type <type>` | The type of input: uniprotList, snpList, peptideList...| Yes |
+| `-t,--type <type>` | The [type of input](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Input): uniprot, rsid, peptide...| Yes |
 | `-i,--input <file>`| Input file path and name relative to the location of the jar file. | Yes |
 | `-o,--output <file>` | Output file path and name | No |
 | `-r,--range <int>` | Plus minus positions for the same PTM site | No |
 | `-tlp, --toplevelpathways` | Show the top level pathway column in result | No |
-| `-m, --matchType <type>` | Proteoform match criteria | No |
+| `-m, --matchType <type>` | [Proteoform match criteria](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Proteoform-match) | No |
 | `-g, --graph` | [Create protein connection graph](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Protein-connection-graph) | No |
 
 * The paths to the files can be relative or absolute:
