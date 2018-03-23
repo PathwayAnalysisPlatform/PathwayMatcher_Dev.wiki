@@ -1,5 +1,3 @@
-# Proteins Connection Graph
-
 __PathwayMatcher__ allows the user to generate a protein connection graph as an additional output when executing the pathway search and analysis.
 To obtain this graph just add the command line argument __-g__ or __--graph__.
 
