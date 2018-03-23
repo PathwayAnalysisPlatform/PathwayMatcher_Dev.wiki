@@ -1,7 +1,7 @@
 __PathwayMatcher__ allows the user to generate a protein connection graph as an additional output when executing the pathway search and analysis.
 To obtain this graph just add the command line argument __-g__ or __--graph__.
 
-## Definition
+## Graph Definition
 
 <p>
 The connection graph is defined by a set of vertices and edges, where vertices represent proteins
@@ -43,7 +43,7 @@ Finally, there are two types of edges: internal and external.
 * External edges are connections between a protein in the input list and a protein not in the input list.
 </p>
 
-## Format
+## Graph representation
 
 The graph is defined in three files _vertices.tsv_, _internalEdges.tsv_ and _externalEdges.tsv_.
 By default, they are saved in the same directory where __PathwayMatcher__ is located. To save them in a different directory use the command line argument __-o__.
