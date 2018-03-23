@@ -38,3 +38,9 @@ A csv file with the statistical analysis results of each of the hit pathways. Ea
 * __Entities Found__: The UniProt accession numbers of the entities found in the pathway.
 * __Reactions Found__: The Reactome stable identifiers of the reactions with participating entities found in the pathway.
 
+# Proteins Connection Graph
+
+__PathwayMatcher__ allows the user to generate a [protein connection graph](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Protein-connection-graph) as additional output.
+
+*See [this page](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Protein-connection-graph) for more information.*
+
