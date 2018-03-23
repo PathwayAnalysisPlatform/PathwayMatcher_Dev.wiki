@@ -10,7 +10,7 @@ It is possible to customize the functions of PathwayMatcher using command line a
 | `-r,--range <int>` | Plus minus positions for the same PTM site | No |
 | `-tlp, --toplevelpathways` | Show the top level pathway column in result | No |
 | `-m, --matchType <type>` | Proteoform match criteria | No |
-| `-g, --graph` | Create protein connection graph | No |
+| `-g, --graph` | [Create protein connection graph](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Protein-connection-graph) | No |
 
 * The paths to the files can be relative or absolute:
 ~~~~
