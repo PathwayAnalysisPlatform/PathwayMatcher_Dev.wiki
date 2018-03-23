@@ -9,7 +9,7 @@ The input can be:
 ### SNP rsId list:
 The file contains one rsid identifier as defined in [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/)<sup>[\[1\]](#references)</sup> on each row. The list must be ordered by chromosome and base pair (bp). The list must not have duplicates. All rsids must appear in the [human assembly GRCh37.p13](https://www.ncbi.nlm.nih.gov/assembly/GCF_000001405.25/).
 
-Command line argument: __-t rsids__
+Command line argument: __-t rsid__
 
 Example:
 ~~~~
@@ -75,7 +75,7 @@ Example:
 # Genes
 File with a one gene name in each line. Genes follow the [HUGO gene nomenclature](https://www.genenames.org/)<sup>[\[3\]](#references)</sup>
 
-Command line argument: __-t genes__
+Command line argument: __-t gene__
 
 Example:
 ~~~~
@@ -96,7 +96,7 @@ CXCL8
 ### Simple list
 File with a one peptide sequence in each line. 
 
-Command line argument: __-t peptides__
+Command line argument: __-t peptide__
 
 Example: 
 ~~~~
@@ -121,7 +121,7 @@ CVMEYHQATGTLSAHFRNMSLKRIKRADRRGAESVTEEKF
 
 Each line of the file corresponds to a single peptide with post-translational modifications. It has two fields: peptide sequence and a set of PTMs. Each PTM with a MOD type and the site number. The site of the modification is relative to the peptide sequence coordinates base 1.
 
-Command line argument: __-t ,modifiedpeptides__
+Command line argument: __-t ,modifiedpeptide__
 
 Example: 
 ~~~~
