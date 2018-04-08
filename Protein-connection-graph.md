@@ -1,13 +1,11 @@
-__PathwayMatcher__ allows the user to generate a protein connection graph as an additional output when executing the pathway search and analysis.
-To obtain this graph just add the command line argument __-g__ or __--graph__.
+__PathwayMatcher__ allows the user to generate a connection graph as an additional output when executing the pathway search and analysis. The graph can use genes, proteins or proteoforms as vertices, with the command line arguments __-gg__, __-gu__ and __-gp__ respectively. 
 
 ## Graph Definition
 
-<p>
-The connection graph is defined by a set of vertices and edges, where vertices represent proteins
-and edges represent connections/relations between proteins according to the data model in the Reactome database. <br>
+The connection graph is defined by a set of vertices and edges, where vertices represent genes, proteins or proteoforms.
+The edges represent connections/relations between proteins according to the data model in the Reactome database. <br>
 
-Proteins are referenced only by their UniProt<sup>[\[1\]](#references)</sup> accession. <br></p>
+Proteins are referenced only by their UniProt<sup>[\[1\]](#references)</sup> accession. Genes follow the [HUGO gene nomenclature](https://www.genenames.org/)<sup>[\[3\]](#references)</sup>. The proteoforms follow the Simple format explained [here](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Input/_edit#proteoforms).<br>
 
 There is an connection between two proteins when:
 
@@ -35,6 +33,8 @@ Proteins participate independently or as components of a complex or entity set:
 * (Reaction)--(Complex)--(Set)--(Set)--(Complex)--(Protein)
 * ...
 </p>
+
+For the genes and proteoforms, the connections function in a simmilar way, replacing the protein by the respective gene or proteoform.
 
 <p>
 Finally, there are two types of edges: internal and external.
