@@ -4,109 +4,76 @@ PathwayMatcher can be used in two ways:
 
 # Executable JAR
 
-* Open a command prompt located in the folder that contains the "PathwayQuery-X.X.jar" file.
-* Create a file with the input. Or specify the path to the input file configuration file: 
-~~~~
-inputListFile=./path/to/input/file.txt
-~~~~
-* Execute the following instruction in the command prompt: 
-~~~~
-java -jar PathwayQuery-X.X.jar
-~~~~
+* Open a command prompt located in the folder that contains the "PathwayQuery.jar" file.
+* Create a file with the input.
+* Execute the _jar_ file.
 
-Example 2:
-~~~~
-java -jar PathwayMatcher-1.3.jar -c ../conf.txt
-~~~~
+## Examples:
 
-For the configuration options check the [Configuration page](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Configuration).
-
-### Uniprot list
+### Protein list
 ~~~~
-java -jar PathwayMatcher-1.3.jar -t uniprotList [options]
+java -jar PathwayMatcher.jar -t uniprot [options]
 ~~~~
 Example:
 ~~~~
-java -jar PathwayMatcher-1.3.jar -t uniprotList -i <path/file_name> -o <path/file_name> -u neo4j -p neo4j
+java -jar PathwayMatcher.jar -t ensembl -i <path/file_name> -o <path/file_name>
 ~~~~
 
-### Uniprot list with PTM sites
-List of proteins identified by Uniprot Accession number with associated post-translational modifications indicating the sites in the protein sequence.
-~~~~
-java -jar PathwayMatcher-1.3.jar -t uniprotListAndSites [options]
-~~~~
-
-### Uniprot list with PTM types and sites
+### Proteoforms
 List of proteins identified by Uniprot Accession number with associated post-translational modifications indicating the the MOD onthology ids and sites in the protein sequence.
 ~~~~
-java -jar PathwayMatcher-1.3.jar -t uniprotListAndModSites [options]
+java -jar PathwayMatcher.jar -t proteoforms [options]
 ~~~~
 
 ### Peptide list
 ~~~~
-java -jar PathwayMatcher-1.3.jar -t peptideList [options]
+java -jar PathwayMatcher.jar -t peptideList [options]
 ~~~~
 Example:
 ~~~~
-java -jar PathwayMatcher-1.3.jar -t peptideList -i <path/file_name> -o <path/file_name> -u neo4j -p neo4j
+java -jar PathwayMatcher.jar -t peptideList -i <path/file_name> -o <path/file_name>
 ~~~~
 
-### Peptide list with PTM sites
-List of peptides with associated post-translational modifications indicating the sites in the protein sequence.
-~~~~
-java -jar PathwayMatcher-1.3.jar -t peptideListAndSites [options]
-~~~~
-
-### Peptide list with PTM types and sites
+### Peptide list with PTMs
 List of peptides with associated post-translational modifications indicating the the MOD onthology ids and sites in the protein sequence.
 ~~~~
-java -jar PathwayMatcher-1.3.jar -t peptideListAndModSites [options]
+java -jar PathwayMatcher.jar -t peptideListAndModSites [options]
 ~~~~
 
 ### SNPs
-* Single rsId
-~~~~
-java -jar PathwayMatcher-1.3.jar -t rsid -i rs531692 -v ./vep_tables/ -o ./output.csv [options]
-~~~~
 * List of rsId
 ~~~~
-java -jar PathwayMatcher-1.3.jar -t rsidList -i ./snpList.txt -v <path/> -o ./output.csv
+java -jar PathwayMatcher.jar -t rsid -i ./snpList.txt -o ./output.csv [options]
+~~~~
+* List of chromosome and base pairs
+~~~~
+java -jar PathwayMatcher.jar --t chrbp -i ./variantList.txt -o ./output.csv [options]
 ~~~~
 
 # Docker Container
 
-* Extract [reactome.graphdb.tgz](http://reactome.org/pages/documentation/developer-guide/graph-database/) to a directory structure: `<some_path>/data/databases/`.
-* Rename the folder `data/databases/reactome.graphdb.61` to `data/databases/graph.db`.
-* Gather the input files in a directory `<input_directory>`. If the use case is for genetic variants, add also the vep/ directory.
-* Choose any directory to get the log files from neo4j `<logs_directory>`.
-* In the Docker Terminal, run the following command to start a new container called pathwaymatcher_container from the pathwaymatcher image:
+In the Docker Terminal, run the command to start a new container _myContainer_ from the PathwayMatcher image:
 ~~~~
 docker run \
-    --volume /<some_path>/data/databases/:/data \
-    --volume /<input_directory>:/home/data \
-    --volume /<logs_directory>:/logs \
-    --name pathwaymatcher_container \
-lfhs/pathwaymatcher:v1.3
+    --v /<local_input_path>/:/<container_path/ \
+    --v /<local_output_path>/:/<container_path>/ \
+    --name myContainer \
+    lfhs/pathwaymatcher:v1.7 <arguments>
 ~~~~
 
-* Note that `<some_path>/data/databases/`, `<input_directory>` and `<logs_directory>` are absolute paths.
+* Note that `<local_input_path>` and `<local_output_path>` are absolute paths starting from "/".
 
-* When you see the message "Remote interface available at http://localhost:7474/", the Neo4j is ready to process queries. 
+The docker image is publicly available [here](https://hub.docker.com/r/lfhs/pathwaymatcher/). It gets downloaded at the moment of running in the Docker Terminal.
 
-* Open a new Docker terminal or press `Ctrl + C` to get out of that process, without killing it. 
+## Example:
 
-* Execute a query using the container:
-### Proteins
 ~~~~
-docker exec pathwaymatcher_container \
-     java -jar /var/lib/PathwayMatcher-1.3/PathwayMatcher-1.3.jar \
-     -t uniprotList -i /home/data/uniprotList.txt \
-     -o data/output.csv
-~~~~
-### Proteoforms
-~~~~
-docker exec pathwaymatcher_container \
-     java -jar /var/lib/PathwayMatcher-1.3/PathwayMatcher-1.3.jar \
-     -t uniprotListAndModSites -i data/input/uniprotListAndModSites.txt \
-     -o data/output.csv
+docker run \
+    -v /c/Users/MyUser/input/:/home/input/ \
+    -v /c/Users/MyUser/output/:/home/output/ \
+ --name myContainer pathwaymatcher \
+ -t uniprot \
+ -i /home/input/inputFile.txt \
+ -o /home/output/ \
+ -tlp - g 
 ~~~~
