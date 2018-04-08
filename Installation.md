@@ -11,7 +11,7 @@ Pathwaymatcher can be executed as a standalone Java application as a command lin
 ~~~~
 docker pull lfhs/pathwaymatcher
 ~~~~
-Continue to [execute PathwayMatcher](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/How-to-use#docker-container). 
+Continue to [execute PathwayMatcher](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Usage). 
 
 # References
 \[1\] [Fabregat et al., _BMC Bioinformatics_, 2017](https://www.ncbi.nlm.nih.gov/pubmed/28249561)<br>
