@@ -1,11 +1,11 @@
-__PathwayMatcher__ allows the user to generate a connection graph as an additional output when executing the pathway search and analysis. The graph can use genes, proteins or proteoforms as vertices, with the command line arguments __-gg__, __-gu__ and __-gp__ respectively. 
+__PathwayMatcher__ allows the user to generate a connection graph as an additional output when executing the pathway search and analysis. The graph can use genes, proteins or proteoforms as vertices, with the command line arguments __-gg__, __-gu__ and __-gp__ respectively.
 
 ## Graph Definition
 
 The connection graph is defined by a set of vertices and edges, where vertices represent genes, proteins or proteoforms.
 The edges represent connections/relations between proteins according to the data model in the Reactome database. <br>
 
-Proteins are referenced only by their UniProt<sup>[\[1\]](#references)</sup> accession. Genes follow the [HUGO gene nomenclature](https://www.genenames.org/)<sup>[\[3\]](#references)</sup>. The proteoforms follow the Simple format explained [here](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Input/_edit#proteoforms).<br>
+Proteins are referenced only by their UniProt<sup>[\[1\]](#references)</sup> accession. Genes follow the [HUGO gene nomenclature](https://www.genenames.org/)<sup>[\[2\]](#references)</sup>. The proteoforms follow the Simple format explained [here](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Input/_edit#proteoforms).<br>
 
 There is an connection between two proteins when:
 
@@ -34,7 +34,7 @@ Proteins participate independently or as components of a complex or entity set:
 * ...
 </p>
 
-For the genes and proteoforms, the connections function in a simmilar way, replacing the protein by the respective gene or proteoform.
+For the genes and proteoforms, the connections function in a similar way, replacing the protein by the respective gene or proteoform.
 
 <p>
 Finally, there are two types of edges: internal and external.
@@ -45,7 +45,7 @@ Finally, there are two types of edges: internal and external.
 
 ## Graph representation
 
-The graph is defined in three files _vertices.tsv_, _internalEdges.tsv_ and _externalEdges.tsv_.
+The graph is defined in three files _vertices.tsv_, _internalEdges.tsv_ and _externalEdges.tsv_. The format chosen to represent these graphs is compatible with the [iGraph System](https://link.springer.com/chapter/10.1007/11795018_25) notation <sup>[\[3\]](#references)</sup> for graphs.
 By default, they are saved in the same directory where __PathwayMatcher__ is located. To save them in a different directory use the command line argument __-o__.
 
 ### Vertices file
@@ -84,4 +84,7 @@ O43524	 P84022	 Complex  R-HSA-1535906	component component
 ~~~~
 
 # References
+
 \[1\] [UniProt: the universal protein knowledgebase. Nucleic Acids Res. 45: D158-D169 (2017)](http://dx.doi.org/doi:10.1093/nar/gkw1099) <br>
+\[2\] [HUGO gene nomenclature](https://www.genenames.org/) <br>
+\[3\] [Ferres L., Parush A., Li Z., Oppacher Y., Lindgaard G. (2006) Representing and Querying Line Graphs in Natural Language: The iGraph System. In: Butz A., Fisher B., Krüger A., Olivier P. (eds) Smart Graphics. SG 2006. Lecture Notes in Computer Science, vol 4073. Springer, Berlin, Heidelberg](https://doi.org/10.1007/11795018_25) <br>
