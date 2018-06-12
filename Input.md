@@ -96,7 +96,7 @@ CXCL8
 ### Simple list
 File with a one peptide sequence in each line. 
 
-Command line argument: __-t peptide__
+Command line argument: __-t peptide__. It is also necessary to set a __-f__ argument for the fasta file with the proteins that serve as search space for the peptides.
 
 Example: 
 ~~~~
