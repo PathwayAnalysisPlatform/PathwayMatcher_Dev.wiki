@@ -22,22 +22,22 @@ java -jar PathwayMatcher.jar -t ensembl -i <path/file_name> -o <path/file_name>
 ### Proteoforms
 List of proteins identified by Uniprot Accession number with associated post-translational modifications indicating the the MOD onthology ids and sites in the protein sequence.
 ~~~~
-java -jar PathwayMatcher.jar -t proteoforms [options]
+java -jar PathwayMatcher.jar -t proteoforms -m <match_type> [options]
 ~~~~
 
 ### Peptide list
 ~~~~
-java -jar PathwayMatcher.jar -t peptideList [options]
+java -jar PathwayMatcher.jar -t peptideList -f <path/fasta_file.fasta> [options]
 ~~~~
 Example:
 ~~~~
-java -jar PathwayMatcher.jar -t peptideList -i <path/file_name> -o <path/file_name>
+java -jar PathwayMatcher.jar -t peptideList -i <path/file_name> -f <path/fasta_file.fasta> -o <path/file_name>
 ~~~~
 
 ### Peptide list with PTMs
 List of peptides with associated post-translational modifications indicating the the MOD onthology ids and sites in the protein sequence.
 ~~~~
-java -jar PathwayMatcher.jar -t peptideListAndModSites [options]
+java -jar PathwayMatcher.jar -t peptideListAndModSites -f <path/fasta_file.fasta> -m <match_type> [options]
 ~~~~
 
 ### SNPs
