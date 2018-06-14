@@ -34,7 +34,7 @@ WITH DISTINCT pe.stId AS physicalEntity,
 WITH DISTINCT 
 	        physicalEntity,
 		CASE WHEN isoform IS NOT NULL THEN isoform ELSE protein END as UniProtAcc,
-                COLLECT(CASE WHEN coordinate IS NOT NULL THEN coordinate ELSE "null" END + ":" + type) AS ptms
+                COLLECT(type + ":" + CASE WHEN coordinate IS NOT NULL THEN coordinate ELSE "null" END ) AS ptms
 RETURN DISTINCT UniProtAcc, ptms
 ORDER BY UniProtAcc
 ~~~~
