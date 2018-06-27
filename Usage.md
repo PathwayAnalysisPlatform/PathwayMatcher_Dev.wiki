@@ -1,12 +1,25 @@
-PathwayMatcher can be used in two ways:
-* [Executable JAR](#executable-jar) - using the java command line program.
-* [Docker container](#docker-container) - using our container with embedded database.
+PathwayMatcher can be used in different ways:
+* [Bioconda](#bioconda) - using the [Bioconda](http://bioconda.github.io/) package manager
+* [Galaxy](#galaxy) - using the [Galaxy](galaxyproject.org) scientific workflow, data integration, and data and analysis persistence and publishing platform
+* [Executable jar](#executable-jar) - using the java command line
+* [Docker container](#docker-container) - using our Docker container
+
+# Bioconda
+
+* Navigate to the folder where Bioconda installed PathwayMatcher.
+* Execute the PathwayMatcher command. 
+
+The commands are the same as with the [executable jar](#executable-jar) after replacing `java -jar PathwayMatcher.jar` by `pathwaymatcher`.
+
+Example with a protein list:
+~~~~
+pathwaymatcher -t uniprot [options]
+~~~~
 
 # Executable JAR
 
-* Open a command prompt located in the folder that contains the "PathwayQuery.jar" file.
-* Create a file with the input.
-* Execute the _jar_ file.
+* Navigate to the folder containing the PathwayMatcher _.jar_ file.
+* Execute command on the _.jar_ file.
 
 ## Examples:
 
