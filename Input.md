@@ -239,9 +239,9 @@ P42229;MOD:00048:694
 # References
 \[1\] [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/) <br>
 \[2\] [VCF v4.3](http://samtools.github.io/hts-specs/VCFv4.3.pdf)<br>
-\[3\] [genenames.org: the HGNC resources in 2015. Nucleic Acids Res. 2015 Jan;43(Database issue):D1079-85. doi: 10.1093/nar/gku1071.](https://www.ncbi.nlm.nih.gov/pubmed/25361968)<br>
-\[4\] [Interpretation of Shotgun Proteomic Data The Protein Inference Problem. MCP. 2005. doi: 10.1074/mcp.R500012-MCP200.](http://www.mcponline.org/content/4/10/1419)
-\[5\] [UniProt: the universal protein knowledgebase. Nucleic Acids Res. 45: D158-D169 (2017)](http://dx.doi.org/doi:10.1093/nar/gkw1099) <br>
+\[3\] [Gray _et al._, _Genenames.org: the HGNC resources in 2015_. NAR (2015)](https://doi.org/10.1093/nar/gku1071)<br>
+\[4\] [Nesvizhskii and Aebersold, _Interpretation of Shotgun Proteomic Data The Protein Inference Problem_. MCP (2005)](https://doi.org/10.1074/mcp.R500012-MCP200)<br>
+\[5\] [The UniProt Consortium, _UniProt: the universal protein knowledgebase_. NAR (2017)](http://dx.doi.org/doi:10.1093/nar/gkw1099) <br>
 \[6\] [Ensembl](https://www.ensembl.org/info/genome/stable_ids/index.html)<br>
-\[7\] [The PSI-MOD community standard for representation of protein modification data. Nature Biotechnology 26, 864 - 866 (2008)](http://www.nature.com/nbt/journal/v26/n8/full/nbt0808-864.html) <br>
+\[7\] [Montecchi-Palazzi _et el._, _The PSI-MOD community standard for representation of protein modification data_. Nature Biotechnology (2008)](https://doi.org/10.1038/nbt0808-864)<br>
 
