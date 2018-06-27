@@ -1,8 +1,22 @@
 PathwayMatcher is a java standalone application that interacts with the Reactome pathway database<sup>[\[1\]](#references)</sup>. PathwayMatcher can be used as an [executable jar application](#executable-jar-application) or as a [Docker container](#docker-container)<sup>[\[2\]](#references)</sup>. The reactions and pathways of Reactome are embedded into PathwayMatcher and matching is performed internally. Therefore, there is no need for an external database or web service, keeping the execution local in case of handling sensitive information.
 
+# Bioconda
+
+PathwayMatcher is available in [Bioconda](bioconda.github.io/recipes/pathwaymatcher/README.html). Install with:
+
+```bash
+conda install -c bioconda pathwaymatcher
+```
+
+and update with:
+
+```bash
+conda update -c bioconda pathwaymatcher
+```
+
 # Executable Jar application
 Pathwaymatcher can be executed as a standalone Java application as a command line program. In order to set up follow these steps:
-* Make sure java is installed as stated [here](https://www.java.com/en/download/help/version_manual.xml). Java 64 bits is recommended.
+* Make sure java is installed as stated [here](https://www.java.com/en/download/help/version_manual.xml). Java 1.8 is required, 64 bits is recommended.
 * Download the latest [release](https://github.com/LuisFranciscoHS/PathwayMatcher/releases) of PathwayMatcher. Once downloaded, simply unzip the folder.
 
 # Docker Container
