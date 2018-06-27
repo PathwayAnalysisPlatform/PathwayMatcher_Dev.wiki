@@ -94,9 +94,11 @@ CXCL8
 
 # Peptides
 ### Simple list
-File with a one peptide sequence in each line. 
+File with one peptide sequence per line. 
 
 Command line argument: __-t peptide__. It is also necessary to set a __-f__ argument for the fasta file with the proteins that serve as search space for the peptides.
+
+_Note: for a better handling of the protein inference problem<sup>[\[4\]](#references)</sup>, it is recommended to build proteins from the given peptide list._
 
 Example: 
 ~~~~
@@ -134,9 +136,11 @@ QCEGEEDTEYMTPSSRPLRPLDTSQSSRACDCDQQIDSCTYEAMYNIQSQAPSITESSTFGEGNLAAAHANTGPEESENE
 
 The pathway search finds the candidate proteins containing each peptide. If various peptides are related to the same protein, then all the PTM sites for the different peptides are grouped. Then results show the proteins in substates where they contain at least one of the PTM sites.
 
+_Note: for a better handling of the protein inference problem<sup>[\[4\]](#references)</sup>, it is recommended to build proteoforms from modified peptides list._
+
 # Proteins
 ### UniProt Accession list
-File with a one Uniprot Accession <sup>[\[4\]](#references)</sup> in each line.
+File with a one Uniprot Accession <sup>[\[5\]](#references)</sup> in each line.
  
 Command line argument: __-t uniprot__
 
@@ -154,7 +158,7 @@ Q9UQC2
 ~~~~
 
 ### Ensembl identifier list
-File with a one Ensembl identifier <sup>[\[5\]](#references)</sup> in each line.
+File with a one Ensembl identifier <sup>[\[6\]](#references)</sup> in each line.
  
 Command line argument: __-t ensembl__
 
@@ -176,7 +180,7 @@ A proteoform defines a specific state of a protein. It is composed by the protei
 
  In order to map the proteoforms to reactions and pathways, it is necessary to decide if the proteoforms in the input are equivalent to the proteoforms annotated in the Reactome database. You can read more about this criteria [here](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Proteoform-matching).<br>
 
-The input file contains one line for each proteoform. Each PTM is specified using a modification identifier and a site, separated by ':'(semicolon). For example: "00046:133". The identifier is a 5 digit id from the PSI-MOD Protein Modification Onthology <sup>[\[6\]](#references)</sup>, [O-phospho-L-serine](https://www.ebi.ac.uk/ols/ontologies/mod/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMOD_00046) in the example. The site is a number specifying the position of the modified amino acid on the canonical protein sequence as defined by Uniprot. 
+The input file contains one line for each proteoform. Each PTM is specified using a modification identifier and a site, separated by ':'(semicolon). For example: "00046:133". The identifier is a 5 digit id from the PSI-MOD Protein Modification Onthology <sup>[\[7\]](#references)</sup>, [O-phospho-L-serine](https://www.ebi.ac.uk/ols/ontologies/mod/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMOD_00046) in the example. The site is a number specifying the position of the modified amino acid on the canonical protein sequence as defined by Uniprot. 
 
 Command line argument: __-t proteoform__
 
@@ -236,7 +240,8 @@ P42229;MOD:00048:694
 \[1\] [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/) <br>
 \[2\] [VCF v4.3](http://samtools.github.io/hts-specs/VCFv4.3.pdf)<br>
 \[3\] [genenames.org: the HGNC resources in 2015. Nucleic Acids Res. 2015 Jan;43(Database issue):D1079-85. doi: 10.1093/nar/gku1071.](https://www.ncbi.nlm.nih.gov/pubmed/25361968)<br>
-\[4\] [UniProt: the universal protein knowledgebase. Nucleic Acids Res. 45: D158-D169 (2017)](http://dx.doi.org/doi:10.1093/nar/gkw1099) <br>
-\[5\] [Ensembl](https://www.ensembl.org/info/genome/stable_ids/index.html)<br>
-\[6\] [The PSI-MOD community standard for representation of protein modification data. Nature Biotechnology 26, 864 - 866 (2008)](http://www.nature.com/nbt/journal/v26/n8/full/nbt0808-864.html) <br>
+\[4\] [Interpretation of Shotgun Proteomic Data The Protein Inference Problem. MCP. 2005. doi: 10.1074/mcp.R500012-MCP200.](http://www.mcponline.org/content/4/10/1419)
+\[5\] [UniProt: the universal protein knowledgebase. Nucleic Acids Res. 45: D158-D169 (2017)](http://dx.doi.org/doi:10.1093/nar/gkw1099) <br>
+\[6\] [Ensembl](https://www.ensembl.org/info/genome/stable_ids/index.html)<br>
+\[7\] [The PSI-MOD community standard for representation of protein modification data. Nature Biotechnology 26, 864 - 866 (2008)](http://www.nature.com/nbt/journal/v26/n8/full/nbt0808-864.html) <br>
 
