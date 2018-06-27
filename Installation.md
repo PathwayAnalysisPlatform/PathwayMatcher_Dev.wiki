@@ -14,6 +14,10 @@ and update with:
 conda update -c bioconda pathwaymatcher
 ```
 
+# Galaxy
+
+PathwayMatcher is available in the [Galaxy Tool Shed](toolshed.g2.bx.psu.edu) under [reactome_pathwaymatcher](https://toolshed.g2.bx.psu.edu/view/galaxyp/reactome_pathwaymatcher/f66af2b04a98).
+
 # Executable Jar application
 Pathwaymatcher can be executed as a standalone Java application as a command line program. In order to set up follow these steps:
 * Make sure java is installed as stated [here](https://www.java.com/en/download/help/version_manual.xml). Java 1.8 is required, 64 bits is recommended.
