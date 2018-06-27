@@ -9,12 +9,16 @@ PathwayMatcher can be used in different ways:
 * Navigate to the folder where Bioconda installed PathwayMatcher.
 * Execute the PathwayMatcher command. 
 
-The commands are the same as with the [executable jar](#executable-jar) after replacing `java -jar PathwayMatcher.jar` by `pathwaymatcher`.
+The commands are the same as with the [executable jar](#executable-jar) after replacing `java -jar PathwayMatcher.jar` with `pathwaymatcher`.
 
 Example with a protein list:
 ~~~~
 pathwaymatcher -t uniprot [options]
 ~~~~
+
+# Galaxy
+
+PathwayMatcher is available in the [Galaxy Tool Shed](toolshed.g2.bx.psu.edu) under [reactome_pathwaymatcher](https://toolshed.g2.bx.psu.edu/view/galaxyp/reactome_pathwaymatcher/f66af2b04a98).
 
 # Executable JAR
 
