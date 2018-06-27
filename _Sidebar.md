@@ -6,7 +6,7 @@
 
 ### [**Usage**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Usage)
 
-### [Configuration](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Configuration)
+### [Options](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Options)
 
 ***
 
