@@ -243,5 +243,5 @@ P42229;MOD:00048:694
 \[4\] [Nesvizhskii and Aebersold, _Interpretation of Shotgun Proteomic Data The Protein Inference Problem_. MCP (2005)](https://doi.org/10.1074/mcp.R500012-MCP200)<br>
 \[5\] [The UniProt Consortium, _UniProt: the universal protein knowledgebase_. NAR (2017)](http://dx.doi.org/doi:10.1093/nar/gkw1099) <br>
 \[6\] [Ensembl](https://www.ensembl.org/info/genome/stable_ids/index.html)<br>
-\[7\] [Montecchi-Palazzi _et el._, _The PSI-MOD community standard for representation of protein modification data_. Nature Biotechnology (2008)](https://doi.org/10.1038/nbt0808-864)<br>
+\[7\] [Montecchi-Palazzi _et al._, _The PSI-MOD community standard for representation of protein modification data_. Nature Biotechnology (2008)](https://doi.org/10.1038/nbt0808-864)<br>
 
