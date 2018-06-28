@@ -9,7 +9,7 @@ PathwayMatcher can be used in different ways:
 * Navigate to the folder where Bioconda installed PathwayMatcher.
 * Execute the PathwayMatcher command. 
 
-The commands are the same as with the [executable jar](#executable-jar) after replacing `java -jar PathwayMatcher.jar` with `pathwaymatcher`.
+The commands are the same as with the [executable jar](#executable-jar) after replacing `java -jar PathwayMatcher-X.Y.Z.jar` with `pathwaymatcher`.
 
 Example with a protein list:
 ~~~~
@@ -22,49 +22,49 @@ PathwayMatcher is available in the [Galaxy Tool Shed](toolshed.g2.bx.psu.edu) un
 
 # Executable JAR
 
-* Navigate to the folder containing the PathwayMatcher _.jar_ file.
+* Navigate to the folder containing the PathwayMatcher _.jar_ file. The file is name _PathwayMatcher-X.Y.Z.jar_, where X.Y.Z corresponds to the version number. 
 * Execute command on the _.jar_ file.
 
 ## Examples:
 
 ### Protein list
 ~~~~
-java -jar PathwayMatcher.jar -t uniprot [options]
+java -jar PathwayMatcher-X.Y.Z.jar -t uniprot [options]
 ~~~~
 Example:
 ~~~~
-java -jar PathwayMatcher.jar -t ensembl -i <path/file_name> -o <path/file_name>
+java -jar PathwayMatcher-X.Y.Z.jar -t ensembl -i <path/file_name> -o <path/file_name>
 ~~~~
 
 ### Proteoforms
 List of proteins identified by Uniprot Accession number with associated post-translational modifications indicating the the MOD onthology ids and sites in the protein sequence.
 ~~~~
-java -jar PathwayMatcher.jar -t proteoforms -m <match_type> [options]
+java -jar PathwayMatcher-X.Y.Z.jar -t proteoforms -m <match_type> [options]
 ~~~~
 
 ### Peptide list
 ~~~~
-java -jar PathwayMatcher.jar -t peptideList -f <path/fasta_file.fasta> [options]
+java -jar PathwayMatcher-X.Y.Z.jar -t peptideList -f <path/fasta_file.fasta> [options]
 ~~~~
 Example:
 ~~~~
-java -jar PathwayMatcher.jar -t peptideList -i <path/file_name> -f <path/fasta_file.fasta> -o <path/file_name>
+java -jar PathwayMatcher-X.Y.Z.jar -t peptideList -i <path/file_name> -f <path/fasta_file.fasta> -o <path/file_name>
 ~~~~
 
 ### Peptide list with PTMs
 List of peptides with associated post-translational modifications indicating the the MOD onthology ids and sites in the protein sequence.
 ~~~~
-java -jar PathwayMatcher.jar -t peptideListAndModSites -f <path/fasta_file.fasta> -m <match_type> [options]
+java -jar PathwayMatcher-X.Y.Z.jar -t peptideListAndModSites -f <path/fasta_file.fasta> -m <match_type> [options]
 ~~~~
 
 ### SNPs
 * List of rsId
 ~~~~
-java -jar PathwayMatcher.jar -t rsid -i ./snpList.txt -o ./output.csv [options]
+java -jar PathwayMatcher-X.Y.Z.jar -t rsid -i ./snpList.txt -o ./output.csv [options]
 ~~~~
 * List of chromosome and base pairs
 ~~~~
-java -jar PathwayMatcher.jar --t chrbp -i ./variantList.txt -o ./output.csv [options]
+java -jar PathwayMatcher-X.Y.Z.jar --t chrbp -i ./variantList.txt -o ./output.csv [options]
 ~~~~
 
 # Docker Container
