@@ -20,6 +20,8 @@
 
 ### [Examples](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Examples)
 
+### [Networks](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Networks)
+
 ***
 
 ### [**Utils**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Utils)
