@@ -15,7 +15,8 @@ It is possible to customize the functions of PathwayMatcher using command line a
 | `-gu, --graphProtein` | [Create protein connection graph](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Protein-connection-graph) | No |
 | `-gp, --graphProteoform` | [Create proteoform connection graph](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Protein-connection-graph) | No |
 | `-f, --fasta` | Fasta file with proteins where to find the peptides | No |
-
+| `-h, --help` | Print usage and available arguments | No |
+| `-v, --version` | Print version of PathwayMatcher | No |
 
 * The paths to the files can be relative or absolute:
 ~~~~
