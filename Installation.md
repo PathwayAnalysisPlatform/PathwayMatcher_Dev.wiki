@@ -2,7 +2,7 @@ PathwayMatcher is a java standalone application that interacts with the Reactome
 
 # Bioconda
 
-PathwayMatcher is available in [Bioconda](bioconda.github.io/recipes/pathwaymatcher/README.html). Install with:
+PathwayMatcher is available in [Bioconda](https://bioconda.github.io/recipes/pathwaymatcher/README.html). Install with:
 
 ```bash
 conda install -c bioconda pathwaymatcher
