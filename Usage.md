@@ -20,6 +20,9 @@ pathwaymatcher -t uniprot [options]
 
 PathwayMatcher is available as the [*reactome_pathwaymatcher*](https://toolshed.g2.bx.psu.edu/repository?repository_id=6d75f02b86acc421) Galaxy Tool in the [Galaxy Tool Shed](https://toolshed.g2.bx.psu.edu/).
 
+PathwayMatcher is already installed into the official [European Galaxy Instance] (https://usegalaxy.eu/). You can [try it](https://usegalaxy.eu/?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Freactome_pathwaymatcher%2Freactome_pathwaymatcher%2F1.8.0&version=1.8.0). 
+
+
 # Executable JAR
 
 * Navigate to the folder containing the PathwayMatcher _.jar_ file. The file is name _PathwayMatcher-X.Y.Z.jar_, where X.Y.Z corresponds to the version number. 
