@@ -27,7 +27,7 @@ In order to use *reactome_pathwaymatcher* in a Galaxy instance, you only need to
 * Upload a file (using the little button on the top left with an arrow pointing up) with data according to the input type chosen. It will be displayed on top of the history panel (on the right) in green when the upload finishes correctly.
 * Click *insert input* if you want to add more inputs to PathwayMatcher.
 
-When finish adding input files, click *Execute* to run PathwayMatcher. Result files will be displayed in yellow in the history panel and (after a variable time depending on the complexity of the inputs) they will change to green when finish.
+When finish adding input files (and, if it is the case, *output options*), click *Execute* to run PathwayMatcher. Result files will be displayed in yellow in the history panel and (after a variable time depending on the complexity of the inputs) they will change to green when finish.
 
 # Executable JAR
 
