@@ -1,5 +1,5 @@
 PathwayMatcher can be used in different ways:
-* [Bioconda](#bioconda) - using the [Bioconda](http://bioconda.github.io/) package manager
+* [Bioconda](#bioconda) - using the [Conda](http://bioconda.github.io/) package manager
 * [Galaxy](#galaxy) - using the [Galaxy](https://www.galaxyproject.org/) scientific workflow, data integration, data and analysis persistence and publishing platform
 * [Executable jar](#executable-jar) - using the java command line
 * [Docker container](#docker-container) - using our Docker container
