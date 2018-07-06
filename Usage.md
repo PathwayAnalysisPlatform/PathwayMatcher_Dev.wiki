@@ -1,6 +1,6 @@
 PathwayMatcher can be used in different ways:
 * [Bioconda](#bioconda) - using the [Bioconda](http://bioconda.github.io/) package manager
-* [Galaxy](#galaxy) - using the [Galaxy](galaxyproject.org) scientific workflow, data integration, and data and analysis persistence and publishing platform
+* [Galaxy](#galaxy) - using the [Galaxy](https://www.galaxyproject.org/) scientific workflow, data integration, data and analysis persistence and publishing platform
 * [Executable jar](#executable-jar) - using the java command line
 * [Docker container](#docker-container) - using our Docker container
 
@@ -18,7 +18,7 @@ pathwaymatcher -t uniprot [options]
 
 # Galaxy
 
-PathwayMatcher is available in the [Galaxy Tool Shed](toolshed.g2.bx.psu.edu) under [reactome_pathwaymatcher](https://toolshed.g2.bx.psu.edu/view/galaxyp/reactome_pathwaymatcher/f66af2b04a98).
+PathwayMatcher is available as the [reactome_pathwaymatcher] Galaxy Tool in the [Galaxy Tool Shed](toolshed.g2.bx.psu.edu) under (https://toolshed.g2.bx.psu.edu/view/galaxyp/reactome_pathwaymatcher/f66af2b04a98).
 
 # Executable JAR
 
