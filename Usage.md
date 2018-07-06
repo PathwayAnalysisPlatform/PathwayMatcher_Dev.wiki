@@ -22,6 +22,11 @@ PathwayMatcher is available as the [*reactome_pathwaymatcher*](https://toolshed.
 
 PathwayMatcher is already installed and ready to use into the official [European Galaxy Instance](https://usegalaxy.eu/?tool_id=toolshed.g2.bx.psu.edu%2Frepos%2Fgalaxyp%2Freactome_pathwaymatcher%2Freactome_pathwaymatcher%2F1.8.0&version=1.8.0). 
 
+In order to use *reactome_pathwaymatcher* in a Galaxy instance, you only need to:
+* Choose the input type 
+* Upload a file with data according to the input type chosen. It will be displayed in the history panel (on the right) in green when the upload finishes correctly.
+* Click *insert input* if you want to add more inputs to PathwayMatcher.
+When finish adding input files, click *Execute* to run PathwayMatcher. Result files will be displayed in yellow in the history panel and they will change to green when they finish.
 
 # Executable JAR
 
