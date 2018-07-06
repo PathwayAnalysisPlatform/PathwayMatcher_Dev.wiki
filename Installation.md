@@ -16,7 +16,7 @@ conda update -c bioconda pathwaymatcher
 
 # Galaxy
 
-PathwayMatcher is available in the [Galaxy Tool Shed](toolshed.g2.bx.psu.edu) under [reactome_pathwaymatcher](https://toolshed.g2.bx.psu.edu/view/galaxyp/reactome_pathwaymatcher/f66af2b04a98).
+PathwayMatcher is available as the [*reactome_pathwaymatcher*](https://toolshed.g2.bx.psu.edu/repository?repository_id=6d75f02b86acc421) Galaxy Tool in the [Galaxy Tool Shed](https://toolshed.g2.bx.psu.edu/).
 
 # Executable Jar application
 Pathwaymatcher can be executed as a standalone Java application as a command line program. In order to set up follow these steps:
