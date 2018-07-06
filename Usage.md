@@ -18,7 +18,7 @@ pathwaymatcher -t uniprot [options]
 
 # Galaxy
 
-PathwayMatcher is available as the [*reactome_pathwaymatcher*](https://toolshed.g2.bx.psu.edu/view/galaxyp/reactome_pathwaymatcher/f66af2b04a98/) Galaxy Tool in the [Galaxy Tool Shed](toolshed.g2.bx.psu.edu).
+PathwayMatcher is available as the [*reactome_pathwaymatcher*](https://toolshed.g2.bx.psu.edu/repository?repository_id=6d75f02b86acc421) Galaxy Tool in the [Galaxy Tool Shed](https://toolshed.g2.bx.psu.edu/).
 
 # Executable JAR
 
