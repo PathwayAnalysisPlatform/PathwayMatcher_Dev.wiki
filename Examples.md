@@ -52,6 +52,10 @@ The multiple levels of the pathway database allow zooming in on specific functio
 * [Hypoglycemia](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/resources/input/Proteins/UniProt/Hypoglycemia.txt)
 * [Ulcerative colitis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/resources/input/Proteins/UniProt/UlcerativeColitis.txt)
 
+# Proteoforms
+* [Cystic fibrosis](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/resources/input/Proteoforms/Simple/CysticFibrosis.txt)
+* [Insulin](https://github.com/LuisFranciscoHS/PathwayMatcher/blob/master/resources/input/Proteoforms/Simple/Insulin.txt)
+
 # References
 \[1\] [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/) <br>
 \[2\] [Janet Piñero, Àlex Bravo, Núria Queralt-Rosinach, Alba Gutiérrez-Sacristán, Jordi Deu-Pons, Emilio Centeno, Javier García-García, Ferran Sanz, Laura I. Furlong; DisGeNET: a comprehensive platform integrating information on human disease-associated genes and variants, Nucleic Acids Research, Volume 45, Issue D1, 4 January 2017, Pages D833–D839](https://doi.org/10.1093/nar/gkw943) <br>
