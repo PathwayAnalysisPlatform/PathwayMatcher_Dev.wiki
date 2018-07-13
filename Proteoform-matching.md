@@ -42,7 +42,7 @@ Command line argument: __-m superset__ or __-m superset_no_types__ <br>
       * If chosen _superset_no_types_ the type is not considered
    * The coordinates match if any this happens:
       * Both are known (positive integer) coordinates and are the same.
-      *	Both are known (positive integer) coordinates and they are different, but the absolute difference between the two coordinates is less than or equal to a predefined margin, see _-r_ option.
+      *	Both are known (positive integer) coordinates and they are different, but the absolute difference between the two coordinates is less than or equal to a user-defined margin (‘range’ option in command line).
       * One of the coordinates is unknown ("null", empty, "?", “-1”). 
 
 
@@ -65,7 +65,7 @@ Command line argument: __-m subset__ or __-m subset_no_types__ <br>
          * If chosen _subset_no_types_ the type is not considered
    * The coordinates match if any this happens:
       * Both are known (positive integer) coordinates and are the same.
-      *	Both are known (positive integer) coordinates and they are different, but the absolute difference between the two coordinates is less than or equal to a predefined margin, see _-r_ option.
+      *	Both are known (positive integer) coordinates and they are different, but the absolute difference between the two coordinates is less than or equal to a user-defined margin (‘range’ option in command line).
       * One of the coordinates is unknown ("null", empty, "?", “-1”). 
 
 ### One
@@ -85,7 +85,7 @@ Command line argument: __-m one__ or __-m one_no_types__ <br>
       * If chosen _one_no_types_ the type is not considered
    * The coordinates match if any this happens:
       * Both are known (positive integer) coordinates and are the same.
-      *	Both are known (positive integer) coordinates and they are different, but the absolute difference between the two coordinates is less than or equal to a predefined margin, see _-r_ option.
+      *	Both are known (positive integer) coordinates and they are different, but the absolute difference between the two coordinates is less than or equal to a user-defined margin (‘range’ option in command line).
       * One of the coordinates is unknown ("null", empty, "?", “-1”). 
 
 ### Strict
