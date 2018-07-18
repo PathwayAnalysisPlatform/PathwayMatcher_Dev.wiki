@@ -1,9 +1,9 @@
 The input can be:
 * [Genetic variants](#genetic-variants-list)
 * [Genes](#genes)
-* [Peptides](#peptides)
 * [Proteins](#proteins)
 * [Proteoforms](#proteoforms)
+* [Peptides](#peptides)
 
 # Genetic Variants
 ### SNP rsId list:
@@ -91,52 +91,6 @@ CLCA4
 STX1A
 CXCL8
 ~~~~
-
-# Peptides
-### Simple list
-File with one peptide sequence per line. 
-
-Command line argument: __-t peptide__. It is also necessary to set a __-f__ argument for the fasta file with the proteins that serve as search space for the peptides.
-
-_Note: for a better handling of the protein inference problem<sup>[\[4\]](#references)</sup>, it is recommended to build proteins from the given peptide list._
-
-Example: 
-~~~~
-VGENHLVKVA
-MSDVAIVKEG
-GSPGKARPGT
-HHLSPHPPGT
-HHLSPHPPGT
-QNKTLIEELKALKDLYCHKSD
-MSSARFDSSDRSAWYMGPVSRQEAQTRLQGQRHGMFLVRDSSTCPGDYVL
-LTEYVATRWYRAPEIMLNSKGYTKSIDIWSVGCILAEMLSNRPIFPGKHYLDQLNHILGILGSPSQEDLNCIINMKARNYLQSLPSKTKVAWAKLFPKSD
-LPKPSRHNTEFRDSTYDLPRSLASHGHTKG
-EALAHAYFSQ
-SQELRPEAKN
-MKLNISFPATGCQKLIEVDD
-MGSNKSKPKDASQRRRSLEPAENVHGAGGG
-WDQVAEVLSWQFSSTTKRGLSIEQLTTLAEKLLGPGVNYSGCQITWAKFC
-CVMEYHQATGTLSAHFRNMSLKRIKRADRRGAESVTEEKF
-~~~~
-
-### Peptide List with PTM types and sites
-
-Each line of the file corresponds to a single peptide with post-translational modifications. It has two fields: peptide sequence and a set of PTMs. Each PTM with a MOD type and the site number. The site of the modification is relative to the peptide sequence coordinates base 1.
-
-Command line argument: __-t ,modifiedpeptide__
-
-Example: 
-~~~~
-KDGATMKTFC  
-KDGATMKTFC,MOD:00048:7
-QFSYSASGTA,MOD:00048:2
-LTEYVATRWY,MOD:031878:3,
-QCEGEEDTEYMTPSSRPLRPLDTSQSSRACDCDQQIDSCTYEAMYNIQSQAPSITESSTFGEGNLAAAHANTGPEESENEDDGYDVPKPPVPAVLARRTL,MOD:00046:9;MOD:00047:40;MOD:00047:83
-~~~~
-
-The pathway search finds the candidate proteins containing each peptide. If various peptides are related to the same protein, then all the PTM sites for the different peptides are grouped. Then results show the proteins in substates where they contain at least one of the PTM sites.
-
-_Note: for a better handling of the protein inference problem<sup>[\[4\]](#references)</sup>, it is recommended to build proteoforms from modified peptides list._
 
 # Proteins
 ### UniProt Accession list
@@ -235,6 +189,52 @@ P12931;MOD:00048:419
 P40763;MOD:00046:705,MOD:00046:727
 P42229;MOD:00048:694
 ~~~~
+
+# Peptides
+### Simple list
+File with one peptide sequence per line. 
+
+Command line argument: __-t peptide__. It is also necessary to set a __-f__ argument for the fasta file with the proteins that serve as search space for the peptides.
+
+_Note: for a better handling of the protein inference problem<sup>[\[4\]](#references)</sup>, it is recommended to build proteins from the given peptide list._
+
+Example: 
+~~~~
+VGENHLVKVA
+MSDVAIVKEG
+GSPGKARPGT
+HHLSPHPPGT
+HHLSPHPPGT
+QNKTLIEELKALKDLYCHKSD
+MSSARFDSSDRSAWYMGPVSRQEAQTRLQGQRHGMFLVRDSSTCPGDYVL
+LTEYVATRWYRAPEIMLNSKGYTKSIDIWSVGCILAEMLSNRPIFPGKHYLDQLNHILGILGSPSQEDLNCIINMKARNYLQSLPSKTKVAWAKLFPKSD
+LPKPSRHNTEFRDSTYDLPRSLASHGHTKG
+EALAHAYFSQ
+SQELRPEAKN
+MKLNISFPATGCQKLIEVDD
+MGSNKSKPKDASQRRRSLEPAENVHGAGGG
+WDQVAEVLSWQFSSTTKRGLSIEQLTTLAEKLLGPGVNYSGCQITWAKFC
+CVMEYHQATGTLSAHFRNMSLKRIKRADRRGAESVTEEKF
+~~~~
+
+### Peptide List with PTM types and sites
+
+Each line of the file corresponds to a single peptide with post-translational modifications. It has two fields: peptide sequence and a set of PTMs. Each PTM with a MOD type and the site number. The site of the modification is relative to the peptide sequence coordinates base 1.
+
+Command line argument: __-t ,modifiedpeptide__
+
+Example: 
+~~~~
+KDGATMKTFC  
+KDGATMKTFC;MOD:00048:7
+QFSYSASGTA;MOD:00048:2
+LTEYVATRWY;MOD:031878:3,
+QCEGEEDTEYMTPSSRPLRPLDTSQSSRACDCDQQIDSCTYEAMYNIQSQAPSITESSTFGEGNLAAAHANTGPEESENEDDGYDVPKPPVPAVLARRTL;MOD:00046:9,MOD:00047:40,MOD:00047:83
+~~~~
+
+The pathway search finds the candidate proteins containing each peptide. If various peptides are related to the same protein, then all the PTM sites for the different peptides are grouped. Then results show the proteins in substates where they contain at least one of the PTM sites.
+
+_Note: for a better handling of the protein inference problem<sup>[\[4\]](#references)</sup>, it is recommended to build proteoforms from modified peptides list._
 
 # References
 \[1\] [dbSNP](https://www.ncbi.nlm.nih.gov/projects/SNP/) <br>
