@@ -21,7 +21,7 @@ PathwayMatcher is available as the [*reactome_pathwaymatcher*](https://toolshed.
 # Executable Jar application
 Pathwaymatcher can be executed as a standalone Java application as a command line program. In order to set up follow these steps:
 * Make sure java is installed as stated [here](https://www.java.com/en/download/help/version_manual.xml). Java 1.8 is required, 64 bits is recommended.
-* Download the latest [release](https://github.com/LuisFranciscoHS/PathwayMatcher/releases) of PathwayMatcher. Once downloaded, simply unzip the folder.
+* Download the latest [release](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/releases) of PathwayMatcher. Once downloaded, simply unzip the folder.
 
 # Docker Container
 * [Install Docker](https://docs.docker.com/engine/installation/).
@@ -29,7 +29,7 @@ Pathwaymatcher can be executed as a standalone Java application as a command lin
 ~~~~
 docker pull lfhs/pathwaymatcher
 ~~~~
-Continue to [execute PathwayMatcher](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Usage). 
+Continue to [execute PathwayMatcher](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Usage). 
 
 # References
 \[1\] [Fabregat et al., _BMC Bioinformatics_, 2017](https://www.ncbi.nlm.nih.gov/pubmed/28249561)<br>
