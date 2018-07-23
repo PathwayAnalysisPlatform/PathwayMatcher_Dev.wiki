@@ -5,7 +5,7 @@ __PathwayMatcher__ allows the user to generate a connection graph as an addition
 The connection graph is defined by a set of vertices and edges, where vertices represent genes, proteins or proteoforms.
 The edges represent connections/relations between proteins according to the data model in the Reactome database. <br>
 
-Proteins are referenced only by their UniProt<sup>[\[1\]](#references)</sup> accession. Genes follow the [HUGO gene nomenclature](https://www.genenames.org/)<sup>[\[2\]](#references)</sup>. The proteoforms follow the Simple format explained [here](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Input#proteoforms).<br>
+Proteins are referenced only by their UniProt<sup>[\[1\]](#references)</sup> accession. Genes follow the [HUGO gene nomenclature](https://www.genenames.org/)<sup>[\[2\]](#references)</sup>. The proteoforms follow the Simple format explained [here](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Input#proteoforms).<br>
 
 There is an connection between two proteins when:
 
