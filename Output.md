@@ -1,6 +1,6 @@
 The output of PathwayMatcher is composed of two files, the Reaction and Pathway search result and the over representation analysis of the pathways matched.
 
-Additionally, PathwayMatcher allows the user to generate a [protein connection graph](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Protein-connection-graph).
+Additionally, PathwayMatcher allows the user to generate a [protein connection graph](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Protein-connection-graph).
 
 # Search
 
@@ -42,7 +42,7 @@ A csv file with the statistical analysis results of each of the hit pathways. Ea
 
 # Proteins Connection Graph
 
-[Protein connection graph](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Protein-connection-graph) represents the relations of proteins in the Reactome database according to the data model. 
+[Protein connection graph](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Protein-connection-graph) represents the relations of proteins in the Reactome database according to the data model. 
 
-*See [this page](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Protein-connection-graph) for more information.*
+*See [this page](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Protein-connection-graph) for more information.*
 
