@@ -4,16 +4,16 @@ It is possible to customize the functions of PathwayMatcher using command line a
 
 | Argument | Description | Required
 | --- | --- | -- |
-| `-t,--type <type>` | The [type of input](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Input): uniprot, rsid, peptide...| Yes |
+| `-t,--type <type>` | The [type of input](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Input): uniprot, rsid, peptide...| Yes |
 | `-i,--input <file>`| Input file path and name relative to the location of the jar file. | Yes |
 | `-o,--output <file>` | Output file path and name | No |
 | `-r,--range <int>` | Plus minus positions for the same PTM site | No |
 | `-tlp, --toplevelpathways` | Show the top level pathway column in result | No |
-| `-m, --matchType <type>` | [Proteoform match criteria](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Proteoform-matching) | No |
-| `-g, --graph` | [Create default connection graph](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Protein-connection-graph) | No |
-| `-gg, --graphGene` | [Create gene connection graph](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Protein-connection-graph) | No |
-| `-gu, --graphProtein` | [Create protein connection graph](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Protein-connection-graph) | No |
-| `-gp, --graphProteoform` | [Create proteoform connection graph](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Protein-connection-graph) | No |
+| `-m, --matchType <type>` | [Proteoform match criteria](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Proteoform-matching) | No |
+| `-g, --graph` | [Create default connection graph](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Protein-connection-graph) | No |
+| `-gg, --graphGene` | [Create gene connection graph](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Protein-connection-graph) | No |
+| `-gu, --graphProtein` | [Create protein connection graph](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Protein-connection-graph) | No |
+| `-gp, --graphProteoform` | [Create proteoform connection graph](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Protein-connection-graph) | No |
 | `-f, --fasta` | Fasta file with proteins where to find the peptides | No |
 | `-h, --help` | Print usage and available arguments | No |
 | `-v, --version` | Print version of PathwayMatcher | No |
