@@ -1,31 +1,31 @@
-### [**Wiki Home**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki)
+### [**Wiki Home**](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki)
 
 ***
 
-### [**Installation**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Installation)
+### [**Installation**](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Installation)
 
-### [**Usage**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Usage)
+### [**Usage**](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Usage)
 
-### [Options](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Options)
-
-***
-
-### [Input](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Input)
-
-### [Output](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Output)
+### [Options](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Options)
 
 ***
 
-### [Performance](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Performance)
+### [Input](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Input)
 
-### [Examples](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Examples)
-
-### [Networks](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Networks)
+### [Output](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Output)
 
 ***
 
-### [**Utils**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Utils)
+### [Performance](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Performance)
 
-### [**License**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/License)
+### [Examples](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Examples)
 
-### [**Acknowledgements**](https://github.com/LuisFranciscoHS/PathwayMatcher/wiki/Acknowledgements)
+### [Networks](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Networks)
+
+***
+
+### [**Utils**](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Utils)
+
+### [**License**](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/License)
+
+### [**Acknowledgements**](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Acknowledgements)
