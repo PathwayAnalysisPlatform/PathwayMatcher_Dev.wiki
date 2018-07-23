@@ -1,1 +1,1 @@
-PathwayMatcher is open-source, distributed under the license [Apache 2.0](https://github.com/PathwayAnalysisPlatform/PathwaySearch/blob/master/LICENSE.txt "Apache Licence"). 
+PathwayMatcher is open-source, distributed under the license [Apache 2.0](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/blob/master/LICENSE.txt "Apache Licence"). 
