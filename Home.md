@@ -10,6 +10,6 @@ Please note that PathwayMatcher maps the experimental data to pathways in a syst
 
 PathwayMatcher is described [here](https://doi.org/10.1101/375097), please use this reference to refer to the tool. The scripts used to generate the figures of the manuscript are available [here](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/tree/master/docs/figures/scripts). We welcome comments and questions on our manuscript, please do not hesitate to contact us via the [issue tracker](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/issues).
 
-PathwayMatcher was presented at the ASHG 2017, the poster can be found [here](https://figshare.com/articles/PathwayMatcher_direct_mapping_of_omics_data_to_the_Reactome_pathway_knowledgebase_ASHG_2017/5491342/1).
+PathwayMatcher was presented at the ASHG 2017, the corresponding poster can be found [here](https://figshare.com/articles/PathwayMatcher_direct_mapping_of_omics_data_to_the_Reactome_pathway_knowledgebase_ASHG_2017/5491342/1).
 
 
