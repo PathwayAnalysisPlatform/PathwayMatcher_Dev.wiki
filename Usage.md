@@ -48,22 +48,22 @@ java -jar PathwayMatcher-X.Y.Z.jar -t ensembl -i <path/file_name> -o <path/file_
 ### Proteoforms
 List of proteins identified by Uniprot Accession number with associated post-translational modifications indicating the the MOD onthology ids and sites in the protein sequence.
 ~~~~
-java -jar PathwayMatcher-X.Y.Z.jar -t proteoforms -m <match_type> [options]
+java -jar PathwayMatcher-X.Y.Z.jar -t proteoform -m <match_type> [options]
 ~~~~
 
 ### Peptide list
 ~~~~
-java -jar PathwayMatcher-X.Y.Z.jar -t peptideList -f <path/fasta_file.fasta> [options]
+java -jar PathwayMatcher-X.Y.Z.jar -t peptide -f <path/fasta_file.fasta> [options]
 ~~~~
 Example:
 ~~~~
-java -jar PathwayMatcher-X.Y.Z.jar -t peptideList -i <path/file_name> -f <path/fasta_file.fasta> -o <path/file_name>
+java -jar PathwayMatcher-X.Y.Z.jar -t peptide -i <path/file_name> -f <path/fasta_file.fasta> -o <path/file_name>
 ~~~~
 
 ### Peptide list with PTMs
 List of peptides with associated post-translational modifications indicating the the MOD onthology ids and sites in the protein sequence.
 ~~~~
-java -jar PathwayMatcher-X.Y.Z.jar -t peptideListAndModSites -f <path/fasta_file.fasta> -m <match_type> [options]
+java -jar PathwayMatcher-X.Y.Z.jar -t modifiedpeptide -f <path/fasta_file.fasta> -m <match_type> [options]
 ~~~~
 
 ### SNPs
@@ -73,7 +73,7 @@ java -jar PathwayMatcher-X.Y.Z.jar -t rsid -i ./snpList.txt -o ./output.csv [opt
 ~~~~
 * List of chromosome and base pairs
 ~~~~
-java -jar PathwayMatcher-X.Y.Z.jar --t chrbp -i ./variantList.txt -o ./output.csv [options]
+java -jar PathwayMatcher-X.Y.Z.jar -t chrbp -i ./variantList.txt -o ./output.csv [options]
 ~~~~
 
 # Docker Container
