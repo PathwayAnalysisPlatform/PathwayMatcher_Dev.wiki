@@ -35,7 +35,7 @@ In order to execute bigger queries in PathwayMatcher, it is recommended to use t
 
 For example: 
 ~~~~
-java -d64 -Xmx10g -jar PathwayMatcher-1.2.jar -t uniprotList -i data/uniprotList.txt -o data/output.csv
+java -d64 -Xmx10g -jar PathwayMatcher-1.2.jar -t uniprot -i data/uniprotList.txt -o data/output.csv
 ~~~~
 This will make sure that you use the 64-bit data model instead of the 32-bit model if possible. And will set the maximum Java heap size memory to 10 GB so that the program does not run out of memory during the execution. 
 
