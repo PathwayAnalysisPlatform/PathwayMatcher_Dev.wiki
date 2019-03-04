@@ -40,6 +40,25 @@ A csv file with the statistical analysis results of each of the hit pathways. Ea
 * __Entities Found__: The UniProt accession numbers of the entities found in the pathway.
 * __Reactions Found__: The Reactome stable identifiers of the reactions with participating entities found in the pathway.
 
+# Console output
+
+While PathwayMatcher is running it displays messages at the main steps of the process. As for the entities,
+it calls them differently depending the stage where they are and the type of input.
+
+### Proteins: UniProt
+
+* Input: accessions in the input that follow the UniProt accession format description
+* Matched: accessions in the input that appear in the database
+* Hit: accessions matched that participate in at least one reaction
+* Vertices: 
+
+### Proteoforms
+
+* Input: proteoforms in the input file that follow the [SIMPLE format for proteoforms](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/tree/master/docs/figures/proteoform_simple_format.png)
+* Matched: proteoforms in the input which had an equivalent proteoform in the database 
+* Hit: proteoforms matched that participate in at least a reaction
+* Vertices:
+
 # Proteins Connection Graph
 
 [Protein connection graph](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Protein-connection-graph) represents the relations of proteins in the Reactome database according to the data model. 

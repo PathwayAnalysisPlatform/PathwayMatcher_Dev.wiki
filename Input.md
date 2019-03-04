@@ -132,13 +132,21 @@ ENSP00000396216
 
 A proteoform defines a specific state of a protein. It is composed by the protein UniProt accession, isoform and set of post translational modifications. This allows to narrow down the search for reactions and pathways finding only those places where the proteins participate in that proteoform state.<br>
 
- In order to map the proteoforms to reactions and pathways, it is necessary to decide if the proteoforms in the input are equivalent to the proteoforms annotated in the Reactome database. You can read more about this criteria [here](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Proteoform-matching).<br>
+Since there is no universally accepted standard way to represent proteoforms we employ a simple custom representation as shown in the following image. It comprises a section for accession with an isoform and a section PTM set. The only mandatory part is the protein accession. The isoform and the PTMs are optional. When no isoform is specified, the default UniProt<sup>[\[5\]](#references)</sup> sequence is taken by default, also known as isoform 1.
 
-The input file contains one line for each proteoform. Each PTM is specified using a modification identifier and a site, separated by ':'(semicolon). For example: "00046:133". The identifier is a 5 digit id from the PSI-MOD Protein Modification Onthology <sup>[\[7\]](#references)</sup>, [O-phospho-L-serine](https://www.ebi.ac.uk/ols/ontologies/mod/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMOD_00046) in the example. The site is a number specifying the position of the modified amino acid on the canonical protein sequence as defined by Uniprot. 
+![Image of the proteoform simple format explanation.](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/blob/master/docs/figures/proteoform_simple_format.png)
+
+ Each PTM is specified using a modification identifier and a site, separated by ':'(semicolon). For example: "00046:133". The identifier is a 5 digit id from the PSI-MOD Protein Modification Onthology <sup>[\[7\]](#references)</sup>, [O-phospho-L-serine](https://www.ebi.ac.uk/ols/ontologies/mod/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FMOD_00046) in the example. The site is a number specifying the position of the modified amino acid on the canonical protein sequence as defined by Uniprot. 
+
+ 
+
+The input file contains one line for each proteoform.
+
+ In order to map the proteoforms to reactions and pathways, it is necessary to decide if the proteoforms in the input are equivalent to the proteoforms annotated in the Reactome database. You can read more about this criteria [here](https://github.com/PathwayAnalysisPlatform/PathwayMatcher/wiki/Proteoform-matching).<br>
 
 Command line argument: __-t proteoform__
 
-Each line must follow any of these formats:
+Each line must follow any of these patterns:
 - A single protein with no modifications
 ~~~~
 P00519
@@ -189,6 +197,8 @@ P12931;MOD:00048:419
 P40763;MOD:00046:705,MOD:00046:727
 P42229;MOD:00048:694
 ~~~~
+
+Note: One goal of PathwayMatcher is to show a proof of concept tool that performs pathway search and analysis with proteoforms. Therefore, the selected proteoform format is provisional and other formats for proteoforms may be implemented by request. 
 
 # Peptides
 ### Simple list
